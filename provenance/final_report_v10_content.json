@@ -1,0 +1,299 @@
+{
+  "title": "Interpreting immune RNA after a mosquito bloodmeal",
+  "author": "Haotian Tang",
+  "date": "18 December 2026",
+  "blocks": [
+    {
+      "kind": "h1",
+      "text": "Abstract"
+    },
+    {
+      "kind": "p",
+      "text": "An increase in a tissue-level immune RNA signal can reflect a different mixture of cells, higher expression within cell types, or both. I examined these alternatives using public single-cell counts from Aedes aegypti midgut and abdominal fat-body preparations collected two and seven days after a bloodmeal. The four pooled libraries contain 42,173 publication-retained cells. I normalized each cell's captured host RNA counts to 10,000 (CP10K) and compared observed means with means recalculated using the same cell-type proportions on both days. In the shared fat-body compartment, the NimB2 increase of 4.87 CP10K separates into a 3.09 composition term and a 1.78 within-type term. VLG-1 shows a different pattern: its increase is mainly retained within types. Midgut Lipase 1 declines strongly even after composition is held constant. Molecular-depth matching preserves these main distinctions. The analysis extends the atlas through a quantitative comparison of mixture and expression effects, but one pooled library per tissue and day prevents biological time-effect inference."
+    },
+    {
+      "kind": "h1",
+      "text": "Introduction"
+    },
+    {
+      "kind": "p",
+      "text": "A bloodmeal changes the demands placed on a female mosquito. The midgut processes blood, absorbs nutrients and forms a barrier against microbes. The fat body helps distribute nutrients, supports egg production and contributes to systemic defense. These functions overlap: the midgut also expresses immune genes, and the fat body is not exclusively an immune organ. Understanding a post-bloodmeal RNA pattern therefore requires both tissue context and information about the cells producing the signal [1]."
+    },
+    {
+      "kind": "p",
+      "text": "A tissue average can change without every cell changing its expression. For example, a sample containing a larger fraction of cells with high NimB2 expression can have a higher overall NimB2 mean even if expression within each type stays constant. Conversely, similar proportions can accompany higher expression within the same reference types. The abdominal fat-body preparation is useful for this question because it contains nutrient-associated trophocytes alongside hemocytes, including granulocytes [1]."
+    },
+    {
+      "kind": "p",
+      "text": "My research question is: between days 2 and 7 after feeding, how much of the observed RNA difference is associated with captured cell composition, and how much remains when the same composition is used for both days? I focus on NimB2 (AAEL019650), a mosquito hemocyte marker, and VLG-1 (AAEL000200), a Vago-like gene linked to stress and mosquito-virus interactions [1,2]. I compare them with midgut Lipase 1 (AAEL012340), annotated as a lipase involved in lipid breakdown. These selected examples explain a changing tissue average; they are not an unbiased transcriptome-wide screen."
+    },
+    {
+      "kind": "h1",
+      "text": "Methods"
+    },
+    {
+      "kind": "h2",
+      "text": "Source experiment and sampling design"
+    },
+    {
+      "kind": "p",
+      "text": "Vial and colleagues used a laboratory Aedes aegypti colony originating from Kumasi, Ghana. Females aged five to seven days received an artificial bloodmeal through a Hemotek membrane feeder at 37°C. The meal contained washed rabbit red blood cells and supplemented L-15 medium in a 2:1 ratio, with ATP added. Feeding lasted 15 minutes. At each sampling day, seven females provided paired midguts and abdominal fat-body preparations. Organs were pooled separately by tissue, producing four libraries from fourteen mosquitoes (Figure 1). Thus, each tissue-day combination has one independently prepared pool, not seven biological replicates [1]."
+    },
+    {
+      "kind": "p",
+      "text": "The authors selected day 2 around the end of digestion and declining production of egg-yolk proteins, and day 7 as a later homeostatic stage. Both groups had already fed. There was no unfed control, and females could not lay eggs. The fat-body dissection retained associated tissues, so it was not a purified trophocyte sample. Cold enzymatic dissociation preceded 10x Genomics 5-prime v2 library preparation. Institut Pasteur platforms supported library preparation and quality control; Macrogen performed NovaSeq 6000 sequencing [1]."
+    },
+    {
+      "kind": "figure",
+      "text": "fig1"
+    },
+    {
+      "kind": "h2",
+      "text": "Data, software and reference populations"
+    },
+    {
+      "kind": "p",
+      "text": "I recovered the publication-retained cells from the public unfiltered integer UMI count matrices in GEO GSE281673, using the author atlas barcode whitelist. FASTQ reads were not realigned. The retained dataset contains 19,763 host genes and 42,173 cells: midgut day 2/day 7, 7,512/6,935; fat body, 13,400/14,326. Recovered UMI totals and detected-gene counts match the atlas for every cell. This checks data recovery; it does not independently repeat cell calling, doublet removal or ambient-RNA correction. Median UMIs per cell differ between days: 759 versus 2,707 in midgut and 2,320 versus 3,373.5 in fat body. This motivates normalization and explicit depth checks."
+    },
+    {
+      "kind": "p",
+      "text": "The authors' thirteen midgut and sixteen fat-body labels define the reference populations. The main fat-body calculation includes eleven original types with at least 100 cells on each day, retaining 13,233 day-2 and 13,915 day-7 cells. Proportions are recalculated within this shared compartment. The Lipase 1 comparison uses six qualifying midgut types, containing 6,876 and 6,497 cells. Types missing a reliable endpoint are excluded rather than assigned zero expression."
+    },
+    {
+      "kind": "p",
+      "text": "The fat-body UMAP displays all 27,726 retained fat-body cells. I calculated this unintegrated embedding in Scanpy from log-normalized expression, using highly variable genes with mitochondrial features excluded, 30 principal components, a 20-neighbor graph and random seed 42 [3]. Later figures reuse the saved coordinates. Sixteen source labels are combined into nine display groups for readability only; the quantitative analysis still uses the original labels. This is a project-generated visualization, not the paper's integrated UMAP."
+    },
+    {
+      "kind": "p",
+      "text": "Analyses used Python 3.12 [11], Scanpy 1.12.4 [3], NumPy 2.5.3 [6], pandas 3.0.6 [7], SciPy 1.18.1 [8], AnnData 0.13.3.post0 [9] and Matplotlib 3.11.2 [10]. The repository records the full environment, additional dependencies, random seeds and source-file hashes. Report figures can be rebuilt from the included numerical tables; complete recomputation requires the public count matrices."
+    },
+    {
+      "kind": "h2",
+      "text": "Relative expression and the meaning of a tissue mean"
+    },
+    {
+      "kind": "p",
+      "text": "A unique molecular identifier (UMI) approximates one captured RNA molecule after duplicate reads are collapsed. For each cell, I divided a gene's host UMI count by that cell's total host UMIs and multiplied by 10,000. This gives counts per 10,000 host UMIs, abbreviated CP10K:"
+    },
+    {
+      "kind": "eq",
+      "text": "cp10k"
+    },
+    {
+      "kind": "p",
+      "text": "Here c is the gene count and L is the cell's total host UMI count. CP10K adjusts for each cell's captured total, but does not remove all detection noise or technical differences. It measures relative RNA abundance, not absolute mRNA per cell. A zero means that no UMI for that gene was observed; it is not a resting-state baseline. Log1p values support visualization, but all decomposition calculations use linear CP10K from the integer count layer, with zeros included in the arithmetic means."
+    },
+    {
+      "kind": "p",
+      "text": "For type k on day t, n is its captured cell count, N is the total count within the shared compartment, p = n/N is its proportion, and μ is its mean CP10K. The overall mean M can be written either using cell counts or using proportions:"
+    },
+    {
+      "kind": "eq",
+      "text": "actual"
+    },
+    {
+      "kind": "p",
+      "text": "Weighting by cell counts and dividing by the total is equivalent to weighting by proportions. For example, a type containing 10 of 100 cells with a mean of 20 CP10K contributes 0.10 × 20 = 2 CP10K to the overall mean. The overall mean describes an average captured cell, not the total RNA in an entire mosquito."
+    },
+    {
+      "kind": "h2",
+      "text": "Holding cell composition constant"
+    },
+    {
+      "kind": "p",
+      "text": "The actual-mix mean uses the observed proportions separately on each day. For the same-mix mean S, I gave each reference type the average of its day-2 and day-7 proportions, denoted q, and used that same weight on both days:"
+    },
+    {
+      "kind": "eq",
+      "text": "same"
+    },
+    {
+      "kind": "p",
+      "text": "This is computational reweighting. It neither changes measured counts nor generates cells, and it does not give every type equal weight. For granulocytes, the observed proportions are 8.53% and 18.35%, so both standardized means use 13.44%. Each of the other ten types receives its own midpoint proportion. Using the midpoint treats the two days symmetrically; choosing day 2 or day 7 as the reference would produce a different allocation."
+    },
+    {
+      "kind": "p",
+      "text": "The difference between the same-mix means is the within-type term W. Subtracting W from the actual difference Δ gives the composition term C. Equivalently, C weights each change in proportion by that type's average expression across the two days:"
+    },
+    {
+      "kind": "eq",
+      "text": "decomposition"
+    },
+    {
+      "kind": "p",
+      "text": "The identity Δ = C + W is exact on the linear mean scale. W describes changes in type-level mean relative expression; C describes the contribution associated with changing captured proportions. Neither is a causal estimate. W may still contain unresolved cell-state mixtures and library differences. The calculation compares populations at two endpoints, not the same cells followed over time."
+    },
+    {
+      "kind": "h2",
+      "text": "Depth sensitivity and statistical scope"
+    },
+    {
+      "kind": "p",
+      "text": "I repeated the calculations after sampling exactly 500 or 1,000 host UMIs without replacement from each eligible cell, using five random seeds per depth. Cells must initially contain at least the target number of UMIs, and each type-day must retain at least thirty eligible cells. Counts are then rescaled to CP10K. All 27,148 cells in the shared fat-body compartment qualify at both depths. This tests sensitivity to captured molecule depth, not biological reproducibility."
+    },
+    {
+      "kind": "p",
+      "text": "There is one pooled library per tissue and day, so day and library effects cannot be separated. Thousands of cells do not provide thousands of independent mosquito samples. I therefore report descriptive means and contrasts, without biological time-effect p-values, FDR claims or confidence intervals [4,5]. Cell-level t-tests or a DESeq2 comparison without independent pools would not resolve this design limitation. A UMAP or an effect-size plot remains useful descriptively, but it does not supply the missing replication."
+    },
+    {
+      "kind": "h1",
+      "text": "Results"
+    },
+    {
+      "kind": "h2",
+      "text": "Captured composition differs between the fat-body samples"
+    },
+    {
+      "kind": "p",
+      "text": "Within the eleven shared types, granulocytes account for 1,129/13,233 cells (8.53%) on day 2 and 2,554/13,915 (18.35%) on day 7. The full UMAP places the two day/library samples largely in separate regions, with day 7 predominantly on the left and day 2 on the right (Figure 2). This separation does not establish differentiation or a temporal trajectory. It also cannot tell whether differences in recovery reflect tissue abundance, dissection, dissociation or capture."
+    },
+    {
+      "kind": "figure",
+      "text": "fig2"
+    },
+    {
+      "kind": "h2",
+      "text": "Within-type expression gives the two immune examples different contexts"
+    },
+    {
+      "kind": "p",
+      "text": "NimB2 is much more highly expressed in granulocytes than in the two displayed trophocyte types. Its granulocyte mean rises from 26.45 to 36.86 CP10K, while trophocyte 1 rises from 0.19 to 0.85 and trophocyte 2 from 0.23 to 0.44. VLG-1 increases in all three displayed types: 1.63 to 4.13 in granulocytes, 2.00 to 5.15 in trophocyte 1, and 3.66 to 12.31 in trophocyte 2 (Figure 3). These values explain why a higher granulocyte fraction affects the two overall means differently. The displayed types provide context; all eleven types remain in the calculation."
+    },
+    {
+      "kind": "figure",
+      "text": "fig3"
+    },
+    {
+      "kind": "h2",
+      "text": "Similar overall increases have different composition and within-type terms"
+    },
+    {
+      "kind": "p",
+      "text": "For NimB2, the actual-mix mean increases from 2.48 to 7.35 CP10K, a difference of 4.87. With the same proportions on both days, the means are 3.80 and 5.58, leaving a difference of 1.78. Thus W = 1.78 and C = 4.87 - 1.78 = 3.09 (Figure 4). Reweighting raises the day-2 mean and lowers the day-7 mean. Assigning granulocytes an intermediate weight drives most of this shift. Other types contribute partly offsetting terms, so the net composition term cannot be assigned entirely to granulocytes."
+    },
+    {
+      "kind": "p",
+      "text": "VLG-1 increases from 2.02 to 6.40 CP10K, a difference of 4.38. Its same-mix means are 2.15 and 5.92, giving W = 3.77 and C = 0.61. The two genes therefore have similarly sized overall increases but different decompositions: NimB2 has the larger composition term, whereas VLG-1 mainly retains a within-type difference. Both positive contrasts and these relative component sizes persist in all ten molecular-depth draws for each gene. This supports the descriptive distinction without establishing immune activation or a causal transcriptional response."
+    },
+    {
+      "kind": "figure",
+      "text": "fig4"
+    },
+    {
+      "kind": "h2",
+      "text": "Lipase 1 declines within shared midgut types"
+    },
+    {
+      "kind": "p",
+      "text": "Lipase 1 provides a digestive comparison. Across the six shared midgut types, its actual-mix mean falls from 11.38 to 0.011 CP10K. The same-mix mean falls from 11.16 to 0.012. The total difference of -11.37 separates into C = -0.23 and W = -11.14 (Figure 5). All six types show lower means, with the largest within-type contribution from enterocyte-like 1. Under this standardization, captured composition contributes only a small net term to the observed decline."
+    },
+    {
+      "kind": "p",
+      "text": "The predominant within-type decline persists in all ten depth draws, but the eligible day-2 subset changes: 6,699 cells qualify at 500 UMIs and only 1,664 at 1,000, compared with 6,497 day-7 cells at both depths. The small composition term changes sign at 1,000 UMIs. The appropriate conclusion is that the main decline persists, not that every component estimate is unchanged. Lower lipase RNA is compatible with the later post-digestion sampling point; enzyme activity was not measured."
+    },
+    {
+      "kind": "figure",
+      "text": "fig5"
+    },
+    {
+      "kind": "h1",
+      "text": "Discussion"
+    },
+    {
+      "kind": "p",
+      "text": "Composition and within-type relative expression contribute differently across the selected genes. The larger granulocyte fraction affects NimB2 more strongly, while VLG-1 retains a larger difference after proportions are fixed. Lipase 1 shows a strong within-type decline. These patterns describe different cellular sources of RNA change; they do not establish stronger mosquito immunity."
+    },
+    {
+      "kind": "p",
+      "text": "The contribution beyond atlas recovery is the explicit comparison of observed and standardized means, followed by an exact decomposition and molecule-depth checks. The source experiment, retained cells and cell identities are inherited from the published study. The selected examples also cannot establish a general rule for every immune or digestive gene."
+    },
+    {
+      "kind": "p",
+      "text": "The main limits are biological replication and what the measurements represent. Captured proportions are not absolute tissue cell counts. Relative RNA can change when other transcripts change, and broad reference types can conceal finer states. Host-only counts do not assess viral RNA. The source study reported more endogenous Phasi Charoen-like virus RNA on day 7; viral status was not modeled here [1]. No new ambient-RNA correction was performed. Depth matching addresses one technical difference but cannot separate day from library. Consequently, the decomposition is an interpretation of these particular libraries, not an estimate of how much blood feeding causally changes cell numbers or transcription."
+    },
+    {
+      "kind": "p",
+      "text": "A follow-up should collect independently prepared pools at both days, balance preparation across batches, and add an unfed control and intermediate timepoints. At least three pools per day would be a starting design, with pilot between-pool variation guiding sample size. Imaging or flow cytometry could measure absolute hemocyte abundance, while cell-resolved RNA imaging could test NimB2 and VLG-1 expression within identified cells. Lipase protein or activity assays would test the digestive interpretation. These measurements would distinguish cell recovery, cell abundance and transcription more directly than tissue averages alone."
+    },
+    {
+      "kind": "h1",
+      "text": "Conclusion"
+    },
+    {
+      "kind": "p",
+      "text": "The three examples show why a tissue-level RNA difference needs cellular context. NimB2 has a larger captured-composition term, VLG-1 retains a larger within-type difference, and midgut Lipase 1 declines mainly within types. These are descriptive results from two post-bloodmeal endpoints. Replicated pools and separate measurements of cell abundance and expression are needed to test their biological causes."
+    },
+    {
+      "kind": "h1",
+      "text": "Data and code availability"
+    },
+    {
+      "kind": "p",
+      "text": "Counts: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281673. Reference annotations: https://aedes-cell-atlas.pasteur.cloud/ [1]. All project code, dependency files, data-download instructions, source manifests and figure-reproduction commands are available at https://github.com/Haotian-Tang/mosquito-bloodmeal-single-cell. The analysis version is recorded as commit 3a18048737eda883744ee03f00a531cf1a06886d. Large public count matrices are downloaded from their source rather than stored in GitHub."
+    },
+    {
+      "kind": "h1",
+      "text": "Author Contributions"
+    },
+    {
+      "kind": "p",
+      "text": "CRediT roles [12], Haotian Tang: Conceptualization; Project administration; Data curation (AI-assisted); Formal analysis (AI-assisted); Software (AI-assisted); Validation (AI-assisted); Visualization (AI-assisted); Writing - original draft (AI-assisted); Writing - review & editing. These contributions concern the course reanalysis; Vial et al. performed the original experiments and produced the reference atlas."
+    },
+    {
+      "kind": "h1",
+      "text": "Use of generative AI"
+    },
+    {
+      "kind": "p",
+      "text": "OpenAI ChatGPT/Codex [13] assisted literature and data discovery, analysis planning, code generation and debugging, result checks, initial report drafting, text revision and grammar polishing, and figure layout. Figure 1 uses AI-assisted vector schematics; quantitative figures display observed data or calculated summaries. Outputs were checked against data and primary sources during preparation. Haotian Tang is responsible for final review and interpretation."
+    }
+  ],
+  "references": [
+    "1. Vial T, Lopez-Maestre H, Couderc E, et al. Single-cell transcriptional landscapes of Aedes aegypti midgut and fat body after a bloodmeal. Cell Genomics. 2025;5(8):100924. https://doi.org/10.1016/j.xgen.2025.100924",
+    "2. Couderc E, Crist AB, Daron J, et al. Aedes aegypti VLG-1 challenges the assumed antiviral nature of Vago genes. BMC Biology. 2025;23:223. https://doi.org/10.1186/s12915-025-02325-5",
+    "3. Wolf FA, Angerer P, Theis FJ. SCANPY: large-scale single-cell gene expression data analysis. Genome Biology. 2018;19:15. https://doi.org/10.1186/s13059-017-1382-0",
+    "4. Zimmerman KD, Espeland MA, Langefeld CD. A practical solution to pseudoreplication bias in single-cell studies. Nature Communications. 2021;12:738. https://doi.org/10.1038/s41467-021-21038-1",
+    "5. Squair JW, et al. Confronting false discoveries in single-cell differential expression. Nature Communications. 2021;12:5692. https://doi.org/10.1038/s41467-021-25960-2",
+    "6. Harris CR, Millman KJ, van der Walt SJ, et al. Array programming with NumPy. Nature. 2020;585:357-362. https://doi.org/10.1038/s41586-020-2649-2",
+    "7. McKinney W. Data structures for statistical computing in Python. Proceedings of the 9th Python in Science Conference. 2010:56-61. https://doi.org/10.25080/Majora-92bf1922-00a",
+    "8. Virtanen P, Gommers R, Oliphant TE, et al. SciPy 1.0: fundamental algorithms for scientific computing in Python. Nature Methods. 2020;17:261-272. https://doi.org/10.1038/s41592-019-0686-2",
+    "9. Virshup I, Rybakov S, Theis FJ, Angerer P, Wolf FA. anndata: Access and store annotated data matrices. Journal of Open Source Software. 2024;9(101):4371. https://doi.org/10.21105/joss.04371",
+    "10. Hunter JD. Matplotlib: A 2D graphics environment. Computing in Science & Engineering. 2007;9(3):90-95. https://doi.org/10.1109/MCSE.2007.55",
+    "11. Python Software Foundation. Python 3.12 documentation. https://docs.python.org/3.12/. Accessed 18 December 2026.",
+    "12. NISO. CRediT contributor roles. https://credit.niso.org/contributor-roles-defined/. Accessed 18 December 2026.",
+    "13. OpenAI. ChatGPT and Codex. https://openai.com/. Used October-December 2026."
+  ],
+  "figures": {
+    "fig1": {
+      "path": "results/report_v9/figure1_experimental_design.png",
+      "width": 6.7,
+      "alt": "Figure 1. Source experiment [1]. Seven females per day provided paired midgut and abdominal fat-body tissues, pooled separately (one pool per tissue and day, four libraries). Numbers are publication-retained cells. Feeder drawings are conceptual schematics, not exact Hemotek hardware; illustrated feeder insects are not additional sampled animals. Both days follow feeding, with no unfed control.",
+      "caption": "Figure 1. Source experiment [1]. Seven females per day provided paired midgut and abdominal fat-body tissues, pooled separately (one pool per tissue and day, four libraries). Numbers are publication-retained cells. Feeder drawings are conceptual schematics, not exact Hemotek hardware; illustrated feeder insects are not additional sampled animals. Both days follow feeding, with no unfed control."
+    },
+    "fig2": {
+      "path": "results/report_v9/figure2_fatbody_atlas_composition.png",
+      "width": 6.7,
+      "alt": "Figure 2. (A) All 27,726 fat-body cells in the project-generated, unintegrated UMAP. Sixteen author labels form nine display groups; orange outlines highlight granulocytes. Left is predominantly day 7, right day 2; day and library are confounded. (B) Granulocyte fractions within eleven shared types (at least 100 cells per day): 1,129/13,233 and 2,554/13,915. Captured proportions and the full UMAP have different scopes.",
+      "caption": "Figure 2. (A) All 27,726 fat-body cells in the project-generated, unintegrated UMAP. Sixteen author labels form nine display groups; orange outlines highlight granulocytes. Left is predominantly day 7, right day 2; day and library are confounded. (B) Granulocyte fractions within eleven shared types (at least 100 cells per day): 1,129/13,233 and 2,554/13,915. Captured proportions and the full UMAP have different scopes."
+    },
+    "fig3": {
+      "path": "results/report_v9/figure3_within_type_expression.png",
+      "width": 6.7,
+      "alt": "Figure 3. Linear mean CP10K, including zeros, for NimB2 and VLG-1 in three selected reference types. Panels use different scales. All eleven shared types enter the decomposition. Bars describe one pooled library per day.",
+      "caption": "Figure 3. Linear mean CP10K, including zeros, for NimB2 and VLG-1 in three selected reference types. Panels use different scales. All eleven shared types enter the decomposition. Bars describe one pooled library per day."
+    },
+    "fig4": {
+      "path": "results/report_v9/figure4_expression_components.png",
+      "width": 6.7,
+      "alt": "Figure 4. (A) NimB2 actual- and same-mix means, using each type's midpoint proportion. (B) Decomposition into C (composition) and W (within-type), across all eleven types. Components describe observed differences and may include library effects. Values are rounded; calculations use full precision.",
+      "caption": "Figure 4. (A) NimB2 actual- and same-mix means, using each type's midpoint proportion. (B) Decomposition into C (composition) and W (within-type), across all eleven types. Components describe observed differences and may include library effects. Values are rounded; calculations use full precision."
+    },
+    "fig5": {
+      "path": "results/report_v9/figure5_midgut_lipase1.png",
+      "width": 6.7,
+      "alt": "Figure 5. Lipase 1 midgut (A) actual- and same-mix means and (B) six shared types (6,876 day-2 and 6,497 day-7 cells). EC, enterocyte; EE, enteroendocrine; ISC/EB, intestinal stem cell/enteroblast; Muscle 1, visceral muscle 1. The total decline is -11.37 = -0.23 (C) -11.14 (W) CP10K. Values are rounded from full precision. RNA does not measure enzyme activity.",
+      "caption": "Figure 5. Lipase 1 midgut (A) actual- and same-mix means and (B) six shared types (6,876 day-2 and 6,497 day-7 cells). EC, enterocyte; EE, enteroendocrine; ISC/EB, intestinal stem cell/enteroblast; Muscle 1, visceral muscle 1. The total decline is -11.37 = -0.23 (C) -11.14 (W) CP10K. Values are rounded from full precision. RNA does not measure enzyme activity."
+    }
+  },
+  "course": "CBIO 7102 Final Project"
+}

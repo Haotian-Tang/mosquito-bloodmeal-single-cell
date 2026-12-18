@@ -1,0 +1,24 @@
+{
+  "course": "CBIO 7102",
+  "date": "2026-12-18",
+  "analysis_commit": "3a18048737eda883744ee03f00a531cf1a06886d",
+  "pdf": "report/CBIO7102_Final_Report.pdf",
+  "word_count_excluding_figures_and_references": 2700,
+  "word_count_including_captions_excluding_references": 2961,
+  "pages": 8,
+  "figures": 5,
+  "required_scientific_sections": [
+    "Abstract",
+    "Introduction",
+    "Methods",
+    "Results",
+    "Discussion",
+    "Conclusion"
+  ],
+  "additional_sections": [
+    "Data and code availability",
+    "Author Contributions",
+    "Use of generative AI"
+  ],
+  "ai_disclosure": "Includes code, debugging, analysis checks, report drafting/revision and vector schematics."
+}

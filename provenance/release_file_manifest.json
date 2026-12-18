@@ -1,7 +1,7 @@
 {
   "release": "1.0.0",
   "repository": "https://github.com/Haotian-Tang/mosquito-bloodmeal-single-cell",
-  "scope": "Prepared core analysis release before Git publication and subsequent report-commit citation update.",
+  "scope": "Analysis release plus final CBIO 7102 PDF and its authoring source; numerical analysis is pinned to commit 3a18048737eda883744ee03f00a531cf1a06886d.",
   "validation": "provenance/release_validation.json",
   "figure_reproduction": "provenance/release_figure_reproduction.json",
   "files": [
@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7893,
-      "sha256": "07dc5ec90cf67ee5b02f7daa701e30ed12b4cc9be2ef6292472f4331651eb2c5"
+      "bytes": 8435,
+      "sha256": "e7fef4829ac02ba2261bd199e3056ef8b181abaab7293184df350d7545021145"
     },
     {
       "path": "Reported_Results_Walkthrough.ipynb",
@@ -471,6 +471,11 @@
       "sha256": "e87911369d4c6450c8bc9ea5e8abf7ee10b4c62425958830614a814607d67975"
     },
     {
+      "path": "provenance/final_report_v10_content.json",
+      "bytes": 26656,
+      "sha256": "38e23cdcdbc9ea995d57e6624e11623a895311783c876af672722e0d738b8b70"
+    },
+    {
       "path": "provenance/final_report_v9_content.json",
       "bytes": 26402,
       "sha256": "ef1325e14250bbb894cf1f48bf19c49d96b1a7b4d0db90c544dd4d66f1ac3692"
@@ -557,8 +562,13 @@
     },
     {
       "path": "provenance/release_validation.json",
-      "bytes": 19411,
-      "sha256": "387719582d1a17e68b9a00c0e13511192940fa3448b0df330c9be4ffa5718860"
+      "bytes": 19505,
+      "sha256": "20cb6ee5a1e9271df0bebc122353a28078c5cc3202cc851f3960f6673e47e761"
+    },
+    {
+      "path": "provenance/report_submission.json",
+      "bytes": 685,
+      "sha256": "f51edcc0804cad74d065e588550ba663ee25aca80bd5a50932a715fcb085c580"
     },
     {
       "path": "provenance/revision_cell_states_associations.json",
@@ -671,9 +681,14 @@
       "sha256": "aa49245b48bd410b2c80bd2d85ea18f30bc0ae4f74d0f40069a8534b8c474c43"
     },
     {
+      "path": "report/CBIO7102_Final_Report.pdf",
+      "bytes": 1013899,
+      "sha256": "d325a3d1a2510903a625305c34d036aff8cd64e62827a8f654754dded91f4bd2"
+    },
+    {
       "path": "reproduce.py",
       "bytes": 1742,
-      "sha256": "6d4fcad7be9efe545d00f90d1a824a62555a2048359f5f940e0a5afcf7ea71af"
+      "sha256": "c20f2103abd60fd96e954d73c3fe338dc90258dd3bce301cd08152b97e346c37"
     },
     {
       "path": "requirements-artifacts.txt",
@@ -1089,6 +1104,11 @@
       "path": "scripts/54_build_final_report_v9.py",
       "bytes": 9302,
       "sha256": "d7e49c46258ebe7fc8c8c53567d4a228d9e8168df52802e33e4c241a6d5b5575"
+    },
+    {
+      "path": "scripts/55_build_cbio7102_report.py",
+      "bytes": 10064,
+      "sha256": "cb4405a41dc4ea788a6b61c8db01b57db1305ef8a7eb2e1ee19a86959595d3db"
     },
     {
       "path": "scripts/atlas_decode.py",

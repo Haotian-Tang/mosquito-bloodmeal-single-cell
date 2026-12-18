@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "checks": 208,
+  "checks": 209,
   "results": [
     {
       "check": "fatbody common type count",
@@ -716,6 +716,10 @@
     },
     {
       "check": "Python syntax 26_gene_associations.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 55_build_cbio7102_report.py",
       "passed": true
     },
     {

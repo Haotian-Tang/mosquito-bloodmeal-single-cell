@@ -20,7 +20,7 @@ plans={
    ['scripts/53_prepare_report_figures.py'],check],
  'atlas':[['scripts/47_prepare_full_atlas_view.py'],['scripts/50_prepare_labeled_atlas.py'],
    ['scripts/53_prepare_report_figures.py'],check],
- 'report':[check,['scripts/53_prepare_report_figures.py'],['scripts/54_build_final_report_v9.py']],
+ 'report':[check,['scripts/53_prepare_report_figures.py'],['scripts/55_build_cbio7102_report.py']],
 }
 if a.mode=='analysis' and not a.list:
  if not (ROOT/'data/source_audit/raw_counts').exists():

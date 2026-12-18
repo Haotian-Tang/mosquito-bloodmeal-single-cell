@@ -4,6 +4,8 @@ This CBIO7102 course project asks whether an observed RNA difference between day
 
 Repository: https://github.com/Haotian-Tang/mosquito-bloodmeal-single-cell
 
+[Final CBIO 7102 report (PDF)](report/CBIO7102_Final_Report.pdf). Reported numerical results are pinned to [analysis commit 3a18048737ed](https://github.com/Haotian-Tang/mosquito-bloodmeal-single-cell/tree/3a18048737eda883744ee03f00a531cf1a06886d).
+
 The current report focuses on **composition versus within-type expression**, with NimB2 and VLG-1 in fat body and Lipase 1 in midgut. The earlier granulocyte-state and gene-association analyses remain supporting exploration. The source paper already described cuticle-associated granulocytes; this project does not claim to discover that population.
 
 There is **one pooled library per tissue and day**. Cells and molecular subsampling draws are not biological replicates. All temporal contrasts are descriptive; the project does not call FDR-significant temporal DEGs or infer causal immune activation.
@@ -67,6 +69,6 @@ Full count-level recovery was executed during the original project. The clean re
 - `docs/SOFTWARE.md`: actual tested software versions and earlier execution environment distinction.
 - `archive/artifact_recipes/`: older report/slide/guide source recipes and text inputs, without old exported versions or private presentation templates. See its README for dependencies and restoration instructions.
 
-The latest report recipe retained here is `scripts/54_build_final_report_v9.py`. It uses `python-docx`, installed with `requirements-artifacts.txt`; after that, `python reproduce.py --mode report` builds DOCX/HTML. PDF export requires a separate document renderer. Old slide recipes require the optional authorized Artifact Tool runtime. Neither Word authoring nor that runtime is an analysis dependency. Newer report revisions can cite this repository without changing the scientific calculations.
+The current report recipe is `scripts/55_build_cbio7102_report.py`, using `provenance/final_report_v10_content.json`. After setting up the figure environment, install `requirements-artifacts.txt` for `python-docx`; `python reproduce.py --mode report` then builds the current DOCX/HTML in `deliverables/`. The earlier v9 recipe is retained for history. To export a PDF, use LibreOffice (`libreoffice --headless --convert-to pdf --outdir deliverables deliverables/CBIO7102_Final_Report_Dec18.docx`) or Word PDF export; typesetting depends on installed fonts. Old slide recipes require the optional authorized Artifact Tool runtime. Neither Word authoring nor that runtime is an analysis dependency. Newer report revisions can cite this repository without changing the scientific calculations.
 
 See [AI_ASSISTANCE.md](AI_ASSISTANCE.md) for the AI contribution disclosure and [docs/DATA_AND_ATTRIBUTION.md](docs/DATA_AND_ATTRIBUTION.md) for source attribution and licensing distinctions. Cite the original researchers for data and the project author for this analysis; `CITATION.cff` provides project metadata.
