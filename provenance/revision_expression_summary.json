@@ -1,0 +1,458 @@
+{
+  "research_question": "Are day-associated digestive and immune expression changes shared across reference cell types or gene/cell-type dependent, after distinguishing composition from within-type contrasts?",
+  "MA_compartments": [
+    {
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_1",
+      "detected_genes": 12050,
+      "eligible_genes": 1805,
+      "direction_checked_higher_day2": 270,
+      "direction_checked_higher_day7": 44
+    },
+    {
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_2",
+      "detected_genes": 14092,
+      "eligible_genes": 4094,
+      "direction_checked_higher_day2": 511,
+      "direction_checked_higher_day7": 219
+    },
+    {
+      "tissue": "fatbody",
+      "cell_type": "Hemocyte_Granulocyte",
+      "detected_genes": 14319,
+      "eligible_genes": 4800,
+      "direction_checked_higher_day2": 229,
+      "direction_checked_higher_day7": 247
+    }
+  ],
+  "gene_panel_rows": 66,
+  "dotplot_rows": 132,
+  "notable_effects": [
+    {
+      "gene_id": "AAEL012340",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte",
+      "mean_CP10K_day2": 9.3429365,
+      "mean_CP10K_day7": 0.019957397,
+      "log2_CPM_ratio_7_vs_2": -8.205876960506362,
+      "log2_mean_normalized_ratio": -3.342065,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL017132",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte",
+      "mean_CP10K_day2": 0.030703194,
+      "mean_CP10K_day7": 0.0739854,
+      "log2_CPM_ratio_7_vs_2": 1.2917721668884916,
+      "log2_mean_normalized_ratio": 0.059345286,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL002360",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte",
+      "mean_CP10K_day2": 63.310997,
+      "mean_CP10K_day7": 0.20661643,
+      "log2_CPM_ratio_7_vs_2": -8.103950794408684,
+      "log2_mean_normalized_ratio": -5.7360263,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL004522",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte",
+      "mean_CP10K_day2": 0.68583226,
+      "mean_CP10K_day7": 1.9553417,
+      "log2_CPM_ratio_7_vs_2": 1.4166236147033824,
+      "log2_mean_normalized_ratio": 0.809864,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL008658",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte",
+      "mean_CP10K_day2": 0.0830689,
+      "mean_CP10K_day7": 0.029773684,
+      "log2_CPM_ratio_7_vs_2": -0.597711002333283,
+      "log2_mean_normalized_ratio": -0.07279758,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL000200",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte",
+      "mean_CP10K_day2": 0.021584328,
+      "mean_CP10K_day7": 0.0,
+      "log2_CPM_ratio_7_vs_2": -1.422713435680304,
+      "log2_mean_normalized_ratio": -0.030808223,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL012340",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_1",
+      "mean_CP10K_day2": 12.088799,
+      "mean_CP10K_day7": 0.013789269,
+      "log2_CPM_ratio_7_vs_2": -8.847585190113062,
+      "log2_mean_normalized_ratio": -3.690503,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL017132",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_1",
+      "mean_CP10K_day2": 0.08828536,
+      "mean_CP10K_day7": 0.098327056,
+      "log2_CPM_ratio_7_vs_2": -0.094599471852048,
+      "log2_mean_normalized_ratio": 0.013250762,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL002360",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_1",
+      "mean_CP10K_day2": 84.347595,
+      "mean_CP10K_day7": 0.20787287,
+      "log2_CPM_ratio_7_vs_2": -8.662072887744094,
+      "log2_mean_normalized_ratio": -6.14281,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL004522",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_1",
+      "mean_CP10K_day2": 0.8253564,
+      "mean_CP10K_day7": 3.114614,
+      "log2_CPM_ratio_7_vs_2": 1.7150113774799287,
+      "log2_mean_normalized_ratio": 1.1725789,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL008658",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_1",
+      "mean_CP10K_day2": 0.09794941,
+      "mean_CP10K_day7": 0.0389213,
+      "log2_CPM_ratio_7_vs_2": -1.3509789321956385,
+      "log2_mean_normalized_ratio": -0.07972512,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL000200",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_1",
+      "mean_CP10K_day2": 0.010379358,
+      "mean_CP10K_day7": 0.0099392645,
+      "log2_CPM_ratio_7_vs_2": -0.1553368603918046,
+      "log2_mean_normalized_ratio": -0.0006283895,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL012340",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_2",
+      "mean_CP10K_day2": 12.437904,
+      "mean_CP10K_day7": 0.0027513653,
+      "log2_CPM_ratio_7_vs_2": -9.944014929764752,
+      "log2_mean_normalized_ratio": -3.7442722,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL017132",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_2",
+      "mean_CP10K_day2": 0.051324442,
+      "mean_CP10K_day7": 0.056551196,
+      "log2_CPM_ratio_7_vs_2": 0.1813053258691078,
+      "log2_mean_normalized_ratio": 0.0071547655,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL002360",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_2",
+      "mean_CP10K_day2": 79.957245,
+      "mean_CP10K_day7": 0.12126481,
+      "log2_CPM_ratio_7_vs_2": -9.137723390941932,
+      "log2_mean_normalized_ratio": -6.173961,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL004522",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_2",
+      "mean_CP10K_day2": 0.3213265,
+      "mean_CP10K_day7": 0.8115134,
+      "log2_CPM_ratio_7_vs_2": 1.5969164839375851,
+      "log2_mean_normalized_ratio": 0.45520854,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL008658",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_2",
+      "mean_CP10K_day2": 0.03909658,
+      "mean_CP10K_day7": 0.07237824,
+      "log2_CPM_ratio_7_vs_2": 0.6709647371186291,
+      "log2_mean_normalized_ratio": 0.04548406,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL000200",
+      "tissue": "midgut",
+      "cell_type": "Enterocyte_like_2",
+      "mean_CP10K_day2": 0.020001281,
+      "mean_CP10K_day7": 0.0,
+      "log2_CPM_ratio_7_vs_2": -0.8852867312523036,
+      "log2_mean_normalized_ratio": -0.028570993,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL012340",
+      "tissue": "fatbody",
+      "cell_type": "Hemocyte_Granulocyte",
+      "mean_CP10K_day2": 0.0,
+      "mean_CP10K_day7": 0.0,
+      "log2_CPM_ratio_7_vs_2": 0.0,
+      "log2_mean_normalized_ratio": 0.0,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL017132",
+      "tissue": "fatbody",
+      "cell_type": "Hemocyte_Granulocyte",
+      "mean_CP10K_day2": 1.6539222,
+      "mean_CP10K_day7": 0.5235879,
+      "log2_CPM_ratio_7_vs_2": -1.6859638273081452,
+      "log2_mean_normalized_ratio": -0.8006533,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL002360",
+      "tissue": "fatbody",
+      "cell_type": "Hemocyte_Granulocyte",
+      "mean_CP10K_day2": 0.0028526236,
+      "mean_CP10K_day7": 0.01018181,
+      "log2_CPM_ratio_7_vs_2": 0.7985536452404524,
+      "log2_mean_normalized_ratio": 0.010505227,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL004522",
+      "tissue": "fatbody",
+      "cell_type": "Hemocyte_Granulocyte",
+      "mean_CP10K_day2": 0.004678663,
+      "mean_CP10K_day7": 0.027307218,
+      "log2_CPM_ratio_7_vs_2": 1.131658744548641,
+      "log2_mean_normalized_ratio": 0.032133695,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL008658",
+      "tissue": "fatbody",
+      "cell_type": "Hemocyte_Granulocyte",
+      "mean_CP10K_day2": 8.24726,
+      "mean_CP10K_day7": 9.580858,
+      "log2_CPM_ratio_7_vs_2": 0.2876393629351081,
+      "log2_mean_normalized_ratio": 0.19435875,
+      "eligible_gene": true,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL000200",
+      "tissue": "fatbody",
+      "cell_type": "Hemocyte_Granulocyte",
+      "mean_CP10K_day2": 1.6326914,
+      "mean_CP10K_day7": 4.1250243,
+      "log2_CPM_ratio_7_vs_2": 1.2863117844963607,
+      "log2_mean_normalized_ratio": 0.9610204,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL012340",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_1",
+      "mean_CP10K_day2": 0.0,
+      "mean_CP10K_day7": 0.0,
+      "log2_CPM_ratio_7_vs_2": 0.0,
+      "log2_mean_normalized_ratio": 0.0,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL017132",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_1",
+      "mean_CP10K_day2": 2.0065594,
+      "mean_CP10K_day7": 0.73027635,
+      "log2_CPM_ratio_7_vs_2": -1.447455848731509,
+      "log2_mean_normalized_ratio": -0.7971109,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL002360",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_1",
+      "mean_CP10K_day2": 0.012195343,
+      "mean_CP10K_day7": 0.023835752,
+      "log2_CPM_ratio_7_vs_2": 0.6128023671507689,
+      "log2_mean_normalized_ratio": 0.016496662,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL004522",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_1",
+      "mean_CP10K_day2": 0.0077035623,
+      "mean_CP10K_day7": 0.018061433,
+      "log2_CPM_ratio_7_vs_2": 0.7280703985841445,
+      "log2_mean_normalized_ratio": 0.014753339,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL008658",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_1",
+      "mean_CP10K_day2": 0.14994335,
+      "mean_CP10K_day7": 0.27300867,
+      "log2_CPM_ratio_7_vs_2": 0.892132124553159,
+      "log2_mean_normalized_ratio": 0.14667945,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL000200",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_1",
+      "mean_CP10K_day2": 1.9996549,
+      "mean_CP10K_day7": 5.153549,
+      "log2_CPM_ratio_7_vs_2": 1.3073997474162429,
+      "log2_mean_normalized_ratio": 1.0366222,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL012340",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_2",
+      "mean_CP10K_day2": 0.0,
+      "mean_CP10K_day7": 0.0007429676,
+      "log2_CPM_ratio_7_vs_2": 0.0840296608945645,
+      "log2_mean_normalized_ratio": 0.0010713979,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL017132",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_2",
+      "mean_CP10K_day2": 11.565486,
+      "mean_CP10K_day7": 1.5055671,
+      "log2_CPM_ratio_7_vs_2": -3.184999903289526,
+      "log2_mean_normalized_ratio": -2.3262575,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    },
+    {
+      "gene_id": "AAEL002360",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_2",
+      "mean_CP10K_day2": 0.011099777,
+      "mean_CP10K_day7": 0.0041406746,
+      "log2_CPM_ratio_7_vs_2": -0.5856711343563361,
+      "log2_mean_normalized_ratio": -0.009964092,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL004522",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_2",
+      "mean_CP10K_day2": 0.0025362377,
+      "mean_CP10K_day7": 0.0004897145,
+      "log2_CPM_ratio_7_vs_2": -0.2496154225811163,
+      "log2_mean_normalized_ratio": -0.002948127,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL008658",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_2",
+      "mean_CP10K_day2": 0.10109099,
+      "mean_CP10K_day7": 0.1358291,
+      "log2_CPM_ratio_7_vs_2": 0.3929760917278725,
+      "log2_mean_normalized_ratio": 0.044811986,
+      "eligible_gene": false,
+      "technically_consistent_candidate": false
+    },
+    {
+      "gene_id": "AAEL000200",
+      "tissue": "fatbody",
+      "cell_type": "Trophocyte_2",
+      "mean_CP10K_day2": 3.6568897,
+      "mean_CP10K_day7": 12.307187,
+      "log2_CPM_ratio_7_vs_2": 1.710803640011854,
+      "log2_mean_normalized_ratio": 1.5147669,
+      "eligible_gene": true,
+      "technically_consistent_candidate": true
+    }
+  ],
+  "immune_screen_passes_preserved": 9,
+  "interpretations": [
+    "Lipase1 and CHYM decline and GAM1 rises across the three displayed enterocyte references; these are known markers, now placed in a whole-transcriptome and cross-type context.",
+    "In displayed trophocytes and granulocytes, lysozyme and SRPN20 decline while VLG-1 rises. Thus an aggregate immune-associated increase is not equivalent to uniform induction of immune-set genes.",
+    "NimB2/LRIM16 expression is concentrated in hemocyte references, while VLG-1/lysozyme also occur in trophocytes; captured mixture and within-type effects must be interpreted separately.",
+    "The MA displays use all detected genes and label only a purposeful annotated panel. Colored points represent effect/technical criteria, not significant DEGs.",
+    "Within-type day contrasts still contain library and unresolved-state effects; causal time, immune activity, or antiviral mechanism cannot be inferred."
+  ],
+  "figures": [
+    "expression_granulocyte_MA_slide.png",
+    "expression_granulocyte_MA_main.png",
+    "expression_immune_effect_heatmap_main.png",
+    "expression_landscape_MA.png",
+    "expression_gene_effect_heatmap.png",
+    "expression_gene_celltype_dotplot.png"
+  ],
+  "volcano_recommendation": "Use the MA/effect landscape instead of a volcano significance axis, because no replicated time-effect p values are available. A synthetic or cell-pseudoreplicate significance axis would misrepresent the experimental unit.",
+  "inputs": {
+    "results/tables/midgut_all_temporal_effects.csv.gz": "0fe2d4bf9859cf375ef59089065f389e61599c974a4d62faf60872c9ebde164b",
+    "results/tables/fatbody_all_temporal_effects.csv.gz": "6e187909af187dd97c10e6b95feae4f4ceb5989653abd9b03015b84306179722",
+    "data/gene_sets.json": "cd7a98b812a8393e5a61408f2ada55baea3c4b978302512337b13adc022fcf52",
+    "data/gene_annotation.csv": "d89823b6fee4cb17848dc6f080027a4865d10a45c611f229ed37cf376c86b9e5",
+    "results/immune_candidates/immune_candidate_ranked.csv": "1a92606b7c087214057b43fc92851781ffd7ba3a9284265fc988b16178e93e1b"
+  },
+  "sources": {
+    "MA_and_no_replication": "https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html",
+    "pseudoreplication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7854630/",
+    "mosquito_source": "https://doi.org/10.1016/j.xgen.2025.100924"
+  }
+}

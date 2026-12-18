@@ -1,0 +1,122 @@
+[
+  {
+    "path": "data/author_fatbody_cells.csv",
+    "sha256": "8be8a21ea957b494166845cd46ce47e7dad37242f16740dda4f3a1dcaf579bd4",
+    "bytes": 2404854
+  },
+  {
+    "path": "data/author_midgut_cells.csv",
+    "sha256": "d44b7943925c1e369216f6368e4854424c55f2c8d258b69392491c7f92821108",
+    "bytes": 1235951
+  },
+  {
+    "path": "data/author_midgut_genes.csv",
+    "sha256": "339bf96d7d9ac87e07cd3f1ea969ddc7643bdf43b3f045086ffc1258132fbb6d",
+    "bytes": 2426255
+  },
+  {
+    "path": "data/gene_annotation.csv",
+    "sha256": "d89823b6fee4cb17848dc6f080027a4865d10a45c611f229ed37cf376c86b9e5",
+    "bytes": 1572014
+  },
+  {
+    "path": "data/gene_set_membership.csv",
+    "sha256": "90d84358b9e8035ac384bef0208dc66e697663693de2e9db26e03b801f3a94f9",
+    "bytes": 239852
+  },
+  {
+    "path": "data/gene_sets.json",
+    "sha256": "cd7a98b812a8393e5a61408f2ada55baea3c4b978302512337b13adc022fcf52",
+    "bytes": 62990
+  },
+  {
+    "path": "data/processed/fatbody_counts.h5ad",
+    "sha256": "3c170da8be59e9d4991c05b2047cc9bcd0166a9eba148c72bc5cdbaeb5743fc4",
+    "bytes": 97529643
+  },
+  {
+    "path": "data/processed/midgut_counts.h5ad",
+    "sha256": "333f1be9de1f2c5fd9f6f0558595d0f5e6a6715c64a1c7d055454cdc70bb0c87",
+    "bytes": 22564422
+  },
+  {
+    "path": "data/source_audit/atlas_repository_tree.json",
+    "sha256": "ffb9944562668def664cd8f9859cbe5ad9dc7bbc956b9b6e2fe5dde24d72e73f",
+    "bytes": 401
+  },
+  {
+    "path": "data/source_audit/author_code/README.md",
+    "sha256": "73f4460c69d97e631bcd6e7bb4d025a03d4ba3f3d34f3fbf4f82adfa819cd22b",
+    "bytes": 269
+  },
+  {
+    "path": "data/source_audit/author_code/fatbody_integration.R",
+    "sha256": "c7886202251ea887b7e3442610ffb86ad98cc2b6d4cf7283e6792c343c59460e",
+    "bytes": 11469
+  },
+  {
+    "path": "data/source_audit/author_code/midgut_integration.R",
+    "sha256": "9fed4dfd55865d7d05eb289fa083a6bc5bc4f383a6423e8789f0904b171e70e3",
+    "bytes": 11319
+  },
+  {
+    "path": "data/source_audit/code_record.json",
+    "sha256": "d82a143f72a06ea4457eeb701601d8f544683c8fbdab8c31894565b7e6299d2d",
+    "bytes": 3681
+  },
+  {
+    "path": "data/source_audit/fastq_manifest.tsv",
+    "sha256": "446de64399b1fe30b7a8dddd5f62b04a0fc286aa63bcea8a15a7adc9cc1323a1",
+    "bytes": 2605
+  },
+  {
+    "path": "data/source_audit/fatbody_obs.bin",
+    "sha256": "fa0993bc766a0804b9fb51f7c392572111e9528c252f147ff9cf4f4ad9c6718d",
+    "bytes": 1781584
+  },
+  {
+    "path": "data/source_audit/fatbody_schema.json",
+    "sha256": "6ce9edb24afca9b4c4fc3a0c786f17b2a7a145064924ec0ac54ec0ba832eebd9",
+    "bytes": 28282
+  },
+  {
+    "path": "data/source_audit/fatbody_var.bin",
+    "sha256": "43d8f1d87037494916be14798e27853ffed3a33bbf6bd26bf1fa3915f87d2d3b",
+    "bytes": 1400328
+  },
+  {
+    "path": "data/source_audit/filelist.txt",
+    "sha256": "2edab19f5ec4e72807c003ecfb5b9dad6d08751831a4f1a263064190a76c37c6",
+    "bytes": 1918
+  },
+  {
+    "path": "data/source_audit/matrix_dimensions.tsv",
+    "sha256": "6efa4b8ccce4c792a34dac15e5d61841c192a183d8c0c65246c9070897923969",
+    "bytes": 317
+  },
+  {
+    "path": "data/source_audit/midgut_config.json",
+    "sha256": "12d5165539491ef3b2f93084b89ef2cb3c27c3f5b66c0c5fc4027f9a6809ed48",
+    "bytes": 909
+  },
+  {
+    "path": "data/source_audit/midgut_obs.bin",
+    "sha256": "3cc07baa81593d0f0e6d802d733a4ce14b831aba03a09c55cb07ab05d0b2c43e",
+    "bytes": 971276
+  },
+  {
+    "path": "data/source_audit/midgut_schema.json",
+    "sha256": "042104d3e7f02bf54423b6bfa0c89dfc5e4f97ac57b31e8ead9060cb0ed25c18",
+    "bytes": 28268
+  },
+  {
+    "path": "data/source_audit/midgut_var.bin",
+    "sha256": "8c689d34b42fff59b7da1dc962ead3bf85f42a4a889aed44e9d50df92b920014",
+    "bytes": 1400328
+  },
+  {
+    "path": "data/source_audit/sample_manifest.tsv",
+    "sha256": "880ff7330ac5c6faa32ba28bfca0f238c9d5652f0fb4c52c6ea4363c8bd98420",
+    "bytes": 150
+  }
+]

@@ -1,0 +1,230 @@
+{
+  "cells": 3683,
+  "days": {
+    "2": 1129,
+    "7": 2554
+  },
+  "states": 3,
+  "primary_resolution": 0.4,
+  "seed": 42,
+  "HVGs_after_mito_exclusion": 1495,
+  "state_counts": {
+    "G0": 1129,
+    "G1": 1464,
+    "G2": 1090
+  },
+  "selected_markers": [
+    {
+      "state": "G0",
+      "gene_id": "AAEL006138",
+      "abbreviation": "Vg",
+      "description": "",
+      "mean_CP10K_state": 44.429491459188036,
+      "fraction_detected_state": 0.9999999999999885,
+      "state_vs_other_log2_ratio": 5.3631378952096735,
+      "positive_within_both_days": false
+    },
+    {
+      "state": "G0",
+      "gene_id": "AAEL010434",
+      "abbreviation": "vit-A",
+      "description": "vitellogenin-A1 precursor",
+      "mean_CP10K_state": 31.20721125123966,
+      "fraction_detected_state": 0.9946855624446298,
+      "state_vs_other_log2_ratio": 4.82100256448602,
+      "positive_within_both_days": false
+    },
+    {
+      "state": "G1",
+      "gene_id": "AAEL001098",
+      "abbreviation": "",
+      "description": "clip-domain serine protease, putative",
+      "mean_CP10K_state": 2.9390212161584635,
+      "fraction_detected_state": 0.25546448087431695,
+      "state_vs_other_log2_ratio": 1.4624077960058322,
+      "positive_within_both_days": false
+    },
+    {
+      "state": "G1",
+      "gene_id": "AAEL001964",
+      "abbreviation": "",
+      "description": "protein serine/threonine kinase, putative",
+      "mean_CP10K_state": 35.26447549993846,
+      "fraction_detected_state": 0.9993169398907216,
+      "state_vs_other_log2_ratio": 0.9814859001383286,
+      "positive_within_both_days": false
+    },
+    {
+      "state": "G2",
+      "gene_id": "AAEL015163",
+      "abbreviation": "",
+      "description": "cuticle protein, putative",
+      "mean_CP10K_state": 132.06707503916465,
+      "fraction_detected_state": 0.9926605504586932,
+      "state_vs_other_log2_ratio": 4.949773240441923,
+      "positive_within_both_days": false
+    },
+    {
+      "state": "G2",
+      "gene_id": "AAEL001704",
+      "abbreviation": "CPLCA3",
+      "description": "",
+      "mean_CP10K_state": 22.51728017292637,
+      "fraction_detected_state": 0.9119266055045672,
+      "state_vs_other_log2_ratio": 4.019751167249963,
+      "positive_within_both_days": false
+    }
+  ],
+  "within_day_recurrent_selected_markers": 0,
+  "selected_markers_positive_in_at_least_four_depth_draws": 6,
+  "total_selected_markers": 6,
+  "clustering_sensitivity": [
+    {
+      "comparison": "resolution_0.3",
+      "clusters": 3,
+      "ARI_to_original": 0.9669829256434436,
+      "scope": "Same original graph; operational sensitivity, not biological validation"
+    },
+    {
+      "comparison": "resolution_0.5",
+      "clusters": 3,
+      "ARI_to_original": 0.96774565959697,
+      "scope": "Same original graph; operational sensitivity, not biological validation"
+    },
+    {
+      "comparison": "seed_17",
+      "clusters": 3,
+      "ARI_to_original": 0.9767544275002719,
+      "scope": "Same original graph; operational sensitivity, not biological validation"
+    },
+    {
+      "comparison": "exact_1000_seed17_refit_graph",
+      "clusters": 3,
+      "ARI_to_original": 0.7964296283394237,
+      "scope": "Re-fit PCA/neighbors/Leiden with original HVGs on one exact-depth draw; not biological replication"
+    }
+  ],
+  "day_and_depth_associations": {
+    "state_day_NMI": 0.72259353855114,
+    "state_day_Cramers_V": 0.9999999999999999,
+    "log_UMI_between_state_variance_fraction": 0.042024852844583245,
+    "PC1_log_UMI_correlation": -0.2039747140359293,
+    "PC2_log_UMI_correlation": 0.15248968272974264,
+    "interpretation": "Descriptive associations in captured cells; day and library cannot be separated. No p-values."
+  },
+  "all_cells_qualify_at_1000_UMI": true,
+  "minimum_original_host_UMIs": 1528,
+  "one_pool_per_day": true,
+  "validated_states": false,
+  "pvalues_computed": false,
+  "trajectory_inferred": false,
+  "inputs": {
+    "data/processed/fatbody_counts.h5ad": "3c170da8be59e9d4991c05b2047cc9bcd0166a9eba148c72bc5cdbaeb5743fc4",
+    "data/gene_annotation.csv": "d89823b6fee4cb17848dc6f080027a4865d10a45c611f229ed37cf376c86b9e5"
+  },
+  "limitation": "Operational expression clusters can reflect day/library and depth. Technical stability and same-data marker ranking do not validate cell identities.",
+  "state_temporal_mixture": {
+    "minimum_cells_per_state_day": 30,
+    "common_states": [],
+    "coverage": {
+      "2": 0.0,
+      "7": 0.0
+    },
+    "temporal_state_mixture_estimable": false,
+    "unobserved_state_means_imputed": false,
+    "reason": "No state is represented in both libraries."
+  },
+  "within_Day7_G2_vs_G1": [
+    {
+      "gene_id": "AAEL000200",
+      "median_exact1000_log2_ratio": -0.0605886659243213,
+      "exact1000_direction_agreement": 0.8,
+      "contrast": "Day7 G2 versus G1 only",
+      "method": "Original",
+      "seed": 0,
+      "n_G1": 1464,
+      "n_G2": 1090,
+      "mean_CP10K_G1": 4.2920895599392335,
+      "mean_CP10K_G2": 3.9006346438404247,
+      "fraction_detected_G1": 0.6618852459016393,
+      "fraction_detected_G2": 0.6834862385321101,
+      "log2_ratio_G2_vs_G1": -0.11086888330626699
+    },
+    {
+      "gene_id": "AAEL001704",
+      "median_exact1000_log2_ratio": 3.832009990818132,
+      "exact1000_direction_agreement": 1.0,
+      "contrast": "Day7 G2 versus G1 only",
+      "method": "Original",
+      "seed": 0,
+      "n_G1": 1464,
+      "n_G2": 1090,
+      "mean_CP10K_G1": 0.6195974725028233,
+      "mean_CP10K_G2": 22.51728017292635,
+      "fraction_detected_G1": 0.1598360655737705,
+      "fraction_detected_G2": 0.9119266055045872,
+      "log2_ratio_G2_vs_G1": 3.860014017037853
+    },
+    {
+      "gene_id": "AAEL008658",
+      "median_exact1000_log2_ratio": -0.7478701106541913,
+      "exact1000_direction_agreement": 1.0,
+      "contrast": "Day7 G2 versus G1 only",
+      "method": "Original",
+      "seed": 0,
+      "n_G1": 1464,
+      "n_G2": 1090,
+      "mean_CP10K_G1": 11.764465825143548,
+      "mean_CP10K_G2": 6.648036022989131,
+      "fraction_detected_G1": 0.860655737704918,
+      "fraction_detected_G2": 0.7220183486238532,
+      "log2_ratio_G2_vs_G1": -0.7389719405791699
+    },
+    {
+      "gene_id": "AAEL015163",
+      "median_exact1000_log2_ratio": 4.444219677678163,
+      "exact1000_direction_agreement": 1.0,
+      "contrast": "Day7 G2 versus G1 only",
+      "method": "Original",
+      "seed": 0,
+      "n_G1": 1464,
+      "n_G2": 1090,
+      "mean_CP10K_G1": 5.074408330708274,
+      "mean_CP10K_G2": 132.06707503916473,
+      "fraction_detected_G1": 0.6844262295081968,
+      "fraction_detected_G2": 0.9926605504587156,
+      "log2_ratio_G2_vs_G1": 4.453265945395755
+    },
+    {
+      "gene_id": "AAEL017132",
+      "median_exact1000_log2_ratio": -0.05854260393203597,
+      "exact1000_direction_agreement": 1.0,
+      "contrast": "Day7 G2 versus G1 only",
+      "method": "Original",
+      "seed": 0,
+      "n_G1": 1464,
+      "n_G2": 1090,
+      "mean_CP10K_G1": 0.5387655741779211,
+      "mean_CP10K_G2": 0.5032022236675826,
+      "fraction_detected_G1": 0.148224043715847,
+      "fraction_detected_G2": 0.15871559633027524,
+      "log2_ratio_G2_vs_G1": -0.033734352578706134
+    },
+    {
+      "gene_id": "AAEL019650",
+      "median_exact1000_log2_ratio": -1.2163397590558036,
+      "exact1000_direction_agreement": 1.0,
+      "contrast": "Day7 G2 versus G1 only",
+      "method": "Original",
+      "seed": 0,
+      "n_G1": 1464,
+      "n_G2": 1090,
+      "mean_CP10K_G1": 49.01721604346552,
+      "mean_CP10K_G2": 20.5356434615071,
+      "fraction_detected_G1": 0.9836065573770492,
+      "fraction_detected_G2": 0.9146788990825688,
+      "log2_ratio_G2_vs_G1": -1.2156983290209284
+    }
+  ],
+  "program_annotation_caution": "Vitellogenin- and cuticle-associated transcripts motivate checks for biological expression, ambient RNA or co-isolation; these data do not diagnose their source or establish a new subtype."
+}

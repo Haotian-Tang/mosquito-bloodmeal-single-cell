@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "question": "Are day-associated digestive and immune expression changes shared across reference cell types or gene/cell-type dependent, after distinguishing composition from within-type contrasts?",
+  "analysis_timing": "Final-project revision after inspection of baseline temporal and immune-candidate outputs; exploratory, not preregistered",
+  "primary_effect": "log2[(summed-count CPM day7 + 1)/(summed-count CPM day2 + 1)] from frozen baseline tables",
+  "MA_abundance": "Arithmetic mean of the two summed-count CPM profiles, displayed on a log x-axis",
+  "MA_background": "All genes with nonzero combined raw counts in each illustrated reference type; zero-count genes retained in full exported table",
+  "MA_highlight": "Existing original eligibility, absolute log2 CPM ratio >=1, and baseline technical direction-consistency flag. Color is not significance",
+  "technical_flag": "Existing agreement under summed CPM versus equal-cell CP10K, a seeded expected-500-UMI binomial thinning, and >=90% direction agreement in balanced-cell subsamples. Not biological replication",
+  "MA_reference_types": [
+    "midgut:Enterocyte_like_1",
+    "fatbody:Trophocyte_2",
+    "fatbody:Hemocyte_Granulocyte"
+  ],
+  "heatmap_types": [
+    "midgut:Enterocyte",
+    "midgut:Enterocyte_like_1",
+    "midgut:Enterocyte_like_2",
+    "fatbody:Trophocyte_1",
+    "fatbody:Trophocyte_2",
+    "fatbody:Hemocyte_Granulocyte"
+  ],
+  "selected_gene_panel": [
+    {
+      "gene_id": "AAEL012340",
+      "label": "Lipase 1",
+      "role": "Digestive marker"
+    },
+    {
+      "gene_id": "AAEL002360",
+      "label": "CHYM",
+      "role": "Digestive marker"
+    },
+    {
+      "gene_id": "AAEL004522",
+      "label": "GAM1",
+      "role": "Antimicrobial peptide"
+    },
+    {
+      "gene_id": "AAEL017132",
+      "label": "C-type lysozyme",
+      "role": "Source immune candidate"
+    },
+    {
+      "gene_id": "AAEL000200",
+      "label": "VLG-1",
+      "role": "Source immune candidate"
+    },
+    {
+      "gene_id": "AAEL002720",
+      "label": "SRPN20",
+      "role": "Source immune candidate"
+    },
+    {
+      "gene_id": "AAEL001420",
+      "label": "LRIM8",
+      "role": "Source immune candidate"
+    },
+    {
+      "gene_id": "AAEL001414",
+      "label": "LRIM9",
+      "role": "Source immune candidate"
+    },
+    {
+      "gene_id": "AAEL017536",
+      "label": "GRRP",
+      "role": "Source immune candidate"
+    },
+    {
+      "gene_id": "AAEL008658",
+      "label": "LRIM16",
+      "role": "Previous mixture-associated example"
+    },
+    {
+      "gene_id": "AAEL019650",
+      "label": "NimB2",
+      "role": "Published hemocyte marker"
+    }
+  ],
+  "panel_selection": "Purposeful annotation-led panel combining prior digestive/GAM1 anchors, passing source-immune candidates, the LRIM16 mixture example, and a published hemocyte marker. It is not an unbiased list of discoveries",
+  "heatmap": "Primary log2 CPM effects; gray cells fail the original expression/detection eligibility gate. Color clips at +/-4, while printed values are untruncated. Dots denote the existing technical flag, not p values",
+  "dotplot": "Size is raw-count detection fraction. Color is log1p(mean per-cell CP10K), divided by that gene's maximum across displayed groups. Colors compare groups within a gene, not magnitudes between genes",
+  "family_summary": "Descriptive source-set overlap only. Denominator is eligible source members in each reference type; numerator counts direction-consistent effect candidates. Overlapping sets are not independent",
+  "GO_enrichment": "Not run: inherited annotations are incomplete and candidate lists are effect-selected; no enrichment p values or pathway-activity claims introduced",
+  "volcano": "Not produced because no replicated time-effect p values are estimable. An effect-vs-abundance MA display does not require a significance axis",
+  "replication": "One pooled library per tissue and timepoint. Day, pool and library are confounded",
+  "pvalues": false,
+  "sources": {
+    "MA_and_no_replication": "https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html",
+    "pseudoreplication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7854630/",
+    "mosquito_source": "https://doi.org/10.1016/j.xgen.2025.100924"
+  }
+}

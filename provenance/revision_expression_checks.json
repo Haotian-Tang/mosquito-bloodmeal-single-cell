@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "panel_gene_type_rows": 66,
+  "dotplot_gene_type_day_rows": 132,
+  "all_ratios_recomputed_from_CPM": true,
+  "unique_gene_type_rows": true,
+  "dotplot_detection_in_unit_interval": true,
+  "dotplot_within_gene_color_in_unit_interval": true,
+  "no_inferential_statistics_added": true,
+  "scope": "Internal numerical and presentation checks, not external biological validation"
+}

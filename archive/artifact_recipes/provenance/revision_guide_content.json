@@ -1,0 +1,482 @@
+{
+  "title": "细胞混合与免疫表达项目说明及六分钟演讲指南",
+  "subtitle": "Haotian Tang · Biology and Omics · 演示日期 2026 年 12 月 8 日",
+  "opening": "这次 final 的核心问题是：观察到的免疫表达模式和基因关联，会不会依赖我们把哪些细胞混在一起分析？新版用跨类型热图、全转录组 MA 图和粒细胞 UMAP 定位已知模式，再比较 Day 7 合并细胞、群内细胞及群中心化后的基因关联。",
+  "sections": [
+    {
+      "id": "purpose",
+      "title": "研究目的与新增贡献",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "吸血后的蚊子同时进行消化、营养分配和卵形成，相关组织也承担免疫功能。知道某个免疫相关基因的组织平均值升高，还不足以解释谁在表达它。这个项目把问题落实到细胞来源，再检查同一个参考标签内是否仍然混合了不同表达群。"
+        },
+        {
+          "type": "p",
+          "text": "这个分析有两个实际用途：一是避免把细胞比例变化直接解释成所有细胞免疫增强；二是检查合并细胞中看到的基因关联，是否主要由不同表达群混在一起形成。后者决定后续应该验证细胞组成、真实同细胞共表达，还是潜在的分子调控。当前分析描述关联并提出后续实验，不能证明调控机制。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "阶段",
+            "完成内容",
+            "本版如何使用"
+          ],
+          "rows": [
+            [
+              "原论文图谱与再分析",
+              "恢复作者最终细胞，核对 counts，重算标准化和降维，复核消化／抗菌基因模式。",
+              "作为数据基础。旧 QC 图和 Lipase／CHYM／GAM1 三基因图不再占用主讲时间。"
+            ],
+            [
+              "Midterm 的组成扩展",
+              "固定细胞类型比例，分解组织平均表达差异，并检查深度和细胞范围。",
+              "提供问题起点。旧 QC、三基因和单个 LRIM16 组成图均不再放入新版 slides。"
+            ],
+            [
+              "Final 的跨类型与全基因分析",
+              "以新热图比较 8 个免疫集合基因在 6 类脂肪体参考细胞中的方向；用 MA 图把粒细胞候选放进全转录组背景。",
+              "回答表达差异是否一致、出现在哪里。"
+            ],
+            [
+              "粒细胞内部表达群再分析",
+              "对 3,683 个作者标注粒细胞重新建立 PCA、邻居图、Leiden 和 UMAP，描述 3 个暂定表达群，并比较同一 Day 7 文库中的 G1 与 G2。",
+              "原论文已报道 Gra-Cut 及 cuticle 相关转录本。这部分复核已知异质性；本项目进一步定量比较合并、群内和群中心化后的关联，并做技术敏感性检查。"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "原论文已经描述了 Gra-Cut 亚群及其 cuticle 相关转录本（包括 CPLCA3 等）。因此，得到类似 RNA 组合属于再分析和复核。自己的扩展是用明确的技术检查和表达混合分析，进一步追问这些模式与基因关联的来源；没有声称新的统计方法、首次发现这种群或已证明的基因调控机制。"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "数据与实验设计",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "原实验来自 Vial 等的公开单细胞图谱 GSE281673。雌性埃及伊蚊接受兔红细胞人工血餐，在第 2 天和第 7 天取样。每一天同一批 7 只蚊子同时提供中肠和腹部脂肪体，两个组织分别混池。因此两天共 14 只蚊子、4 个文库。没有把每只蚊子单独测序。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "组织",
+            "Day 2",
+            "Day 7",
+            "重复单位"
+          ],
+          "rows": [
+            [
+              "中肠",
+              "7,512 个保留细胞",
+              "6,935 个保留细胞",
+              "每个时间点 1 个混样文库"
+            ],
+            [
+              "腹部脂肪体及附着组织",
+              "13,400 个保留细胞",
+              "14,326 个保留细胞",
+              "每个时间点 1 个混样文库"
+            ],
+            [
+              "本次聚焦的粒细胞",
+              "1,129 个",
+              "2,554 个",
+              "继承作者的粒细胞参考标签"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "整个再分析包含 42,173 个细胞、19,763 个宿主基因。作者的最终 barcode 白名单和参考标签用来确定细胞范围。我们从整数 count 矩阵开始，没有下载 FASTQ 重新比对。"
+        },
+        {
+          "type": "p",
+          "text": "原论文把第 2 天解释为晚期消化及逐渐减弱的卵黄生成，第 7 天解释为较晚的稳态阶段。研究没有未吸血对照，而且蚊子不能产卵，不能把 Day 7 直接叫成普通未刺激基线。每个组织、每一天只有一个 pool，时间与文库不能分离。"
+        }
+      ]
+    },
+    {
+      "id": "plots",
+      "title": "怎样读新版的常规单细胞图",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "跨类型效应热图"
+        },
+        {
+          "type": "p",
+          "text": "每一行是一个有来源注释的免疫集合基因，每一列是一类脂肪体参考细胞。每格是从汇总原始 counts 计算 CPM 后的 log2[(Day 7 CPM + 1)/(Day 2 CPM + 1)]。红色是 Day 7 较高，蓝色是 Day 2 较高；灰色表示未通过表达或检测过滤。颜色代表效应大小，不是显著性。面板是有意选择的注释基因，不能当作无偏全基因发现列表。"
+        },
+        {
+          "type": "h3",
+          "text": "MA 图"
+        },
+        {
+          "type": "p",
+          "text": "每个点是一条检测到的基因，横轴表示平均丰度，纵轴表示 Day 7 对 Day 2 的带伪计数 log2 CPM 比值。粒细胞中有 14,319 个检测到的基因，4,800 个满足原始表达过滤；229 个 Day 2 较高、247 个 Day 7 较高的基因通过原有的效应和技术方向要求。这些数量不是显著 DEGs。"
+        },
+        {
+          "type": "p",
+          "text": "MA 的颜色规则来自原分析的替代标准化、平衡细胞子抽样和预期 500 UMI 的二项抽稀检查；它与本版针对 Day 7 G1／G2 的精确 1,000 UMI 抽样是两个不同检查。这里没有可靠的生物学时间效应 p 值，所以没有把纵轴换成火山图的负 log p 值。"
+        },
+        {
+          "type": "h3",
+          "text": "粒细胞 UMAP"
+        },
+        {
+          "type": "p",
+          "text": "两个面板使用同一组 UMAP 坐标，分别按暂定表达群和时间点着色。重新聚类初选 1,500 个高变基因，移除线粒体特征后剩 1,495 个；使用 20 个 PC、15 邻居、Leiden resolution 0.4 和 seed 42。没有做 z-scaling、回归或时间整合。图上相邻说明表达结构相似，不代表空间位置、分化路线或因果关系。"
+        },
+        {
+          "type": "h3",
+          "text": "状态 marker dotplot"
+        },
+        {
+          "type": "p",
+          "text": "点越大，表示这个群中越多细胞检测到该转录本。颜色是 mean(log1p CP10K) 在每个基因内部缩放后的相对值，只适合比较同一个基因在不同群之间的模式，不能用两个不同基因的颜色深浅比较绝对表达。它也不同于另一张跨类型 dotplot 使用的 log1p(mean CP10K)。"
+        },
+        {
+          "type": "h3",
+          "text": "CP10K 和零"
+        },
+        {
+          "type": "p",
+          "text": "CP10K = 该基因 UMI ÷ 该细胞全部宿主 UMI × 10,000。这是按捕获 RNA 总量缩放，没有把静息状态设为零。零只表示未检测到该基因的 UMI，不能证明完全不表达。组成分解使用线性每细胞 CP10K 均值；MA 使用汇总 counts 后的 CPM，两者分母和细胞权重不同。"
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "新版主要结果与解释",
+      "blocks": [
+        {
+          "type": "h3",
+          "text": "免疫集合基因没有统一方向"
+        },
+        {
+          "type": "p",
+          "text": "热图中 LYSC4 在显示的 6 类参考细胞中都降低，VLG-1 都升高，而 LRIM9 和 GRRP 的模式随细胞类型而变。NimB2／LRIM16 的表达更集中于血细胞参考类型，VLG-1／LYSC4 也出现在 trophocytes。整体免疫相关信号升高，并不意味着所有免疫基因都一致上调。VLG-1 的产品功能仍不清楚，不能只凭名字赋予抗病毒作用。"
+        },
+        {
+          "type": "h3",
+          "text": "三个表达群完全随时间和文库分开"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "暂定群",
+            "Day 2 细胞",
+            "Day 7 细胞",
+            "可作出的描述"
+          ],
+          "rows": [
+            [
+              "G0",
+              "1,129",
+              "0",
+              "包含本次全部 Day 2 粒细胞"
+            ],
+            [
+              "G1",
+              "0",
+              "1,464",
+              "Day 7 中的一组表达谱"
+            ],
+            [
+              "G2",
+              "0",
+              "1,090",
+              "Day 7 中的另一组表达谱"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "聚类在附近参数下相对一致，但没有一个所得群同时包含两天的细胞。因此不能构建有充分共同群覆盖的状态匹配时间比较，也不能把缺失群的表达补成零来计算固定状态对比。正确说法是本次聚类未得到可匹配的跨时间表达群；这不证明生物学上绝对不存在共同状态。"
+        },
+        {
+          "type": "h3",
+          "text": "同一 Day 7 文库内有两种不同的转录本组合"
+        },
+        {
+          "type": "p",
+          "text": "G1 的 LRIM16 和 NimB2 较高，G2 的 cuticle protein AAEL015163 和 CPLCA3 转录本较高。两群仍然检测到免疫参考基因。原论文已经描述 Gra-Cut 群及相关 cuticle 转录本，所以不能把这个 RNA 组合当作本项目首次发现。G0 中的卵黄相关转录本也不能单凭此图解释为粒细胞自身产生卵黄蛋白。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "基因",
+            "G1 平均 CP10K",
+            "G2 平均 CP10K",
+            "G2／G1 的加 1 log2 对比"
+          ],
+          "rows": [
+            [
+              "LRIM16 AAEL008658",
+              "11.76",
+              "6.65",
+              "−0.74"
+            ],
+            [
+              "NimB2 AAEL019650",
+              "49.02",
+              "20.54",
+              "−1.22"
+            ],
+            [
+              "Cuticle protein AAEL015163",
+              "5.07",
+              "132.07",
+              "+4.45"
+            ],
+            [
+              "CPLCA3 AAEL001704",
+              "0.62",
+              "22.52",
+              "+3.86"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "在原群标签固定的前提下，每个粒细胞精确抽样至 1,000 UMI，五个随机种子中这四个方向都保留。全部 3,683 个粒细胞均达到原始深度要求，所以没有更换细胞子集。这个结果支持同一文库内存在技术检查后仍保留的表达异质性；它不能排除 ambient RNA、共分离组织、样本条件或其他未测因素。"
+        },
+        {
+          "type": "p",
+          "text": "VLG-1 和 LYSC4 虽然在 Day 2／Day 7 的粒细胞总体比较中方向不同，但在 Day 7 G1／G2 之间的 log2 对比约为 −0.11 和 −0.03，差异很小。因此不能把 G1／G2 的区分简单等同于旧的 VLG-1／LYSC4 时间变化。"
+        },
+        {
+          "type": "h3",
+          "text": "新增问题是合并细胞会怎样影响基因关联"
+        },
+        {
+          "type": "p",
+          "text": "只看同一 Day 7 文库的 2,554 个粒细胞，我们比较 NimB2／LRIM16 与两条 cuticle 相关基因的四个组合。保留零值，不只挑两基因共同检出的细胞。先计算所有细胞合并后的 Spearman 相关，再分别在 G1、G2 内计算，以及在全部细胞的表达排名中扣除群标签差异后计算调整关联。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "基因对",
+            "Day 7 合并 rho",
+            "G1 内 rho",
+            "G2 内 rho",
+            "按表达群调整的排名系数"
+          ],
+          "rows": [
+            [
+              "NimB2 / Cuticle AAEL015163",
+              "-0.396",
+              "-0.088",
+              "-0.002",
+              "-0.053"
+            ],
+            [
+              "NimB2 / CPLCA3",
+              "-0.392",
+              "-0.062",
+              "-0.033",
+              "-0.037"
+            ],
+            [
+              "LRIM16 / Cuticle AAEL015163",
+              "-0.198",
+              "-0.031",
+              "+0.092",
+              "+0.022"
+            ],
+            [
+              "LRIM16 / CPLCA3",
+              "-0.196",
+              "+0.003",
+              "+0.057",
+              "+0.031"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "以 NimB2 和 AAEL015163 为例，合并 rho 为 −0.396，但 G1 内为 −0.088、G2 内为 −0.002，按群标签调整后为 −0.053。两类细胞的平均表达方向不同，可以让合并后的点云呈现负关联，即使各群内部的关联较弱。这与表达群混合影响汇总关联的解释一致，不能据此证明两个基因相互抑制或完全没有调控。"
+        },
+        {
+          "type": "p",
+          "text": "群内相关在各群内部重新计算排名；调整系数则使用全部 Day 7 细胞的排名，扣除群标签对应的平均排名差后，计算残差相关。它不是两个群内 rho 的平均值，也不是相关性的精确可加分解。不能把 −0.396 到 −0.053 的变化写成某个百分比的相关性被解释。"
+        },
+        {
+          "type": "p",
+          "text": "精确 1,000 UMI、五个随机种子下，合并系数仍比按原群标签调整的系数更负。把四个待测基因从高变特征中移除后，用余下 1,491 个特征重新聚类，全 3,683 个细胞与原标签的 ARI 约为 0.850，仅看 Day 7 的 ARI 则约为 0.717。两个范围要分清，Day 2 的稳定群会影响全体 ARI。"
+        },
+        {
+          "type": "p",
+          "text": "以 NimB2 和 AAEL015163 为例，合并、原标签调整和移除四基因后新标签调整的系数分别是 −0.396、−0.053、−0.189；精确 1,000 UMI 抽样中位数约为 −0.333、−0.034、−0.128。负关联减弱的现象仍在，但幅度依赖群的定义，不能说关联已经消失。去掉四个基因减少直接特征复用，却没有让其余相关基因或标签变成独立证据。"
+        },
+        {
+          "type": "p",
+          "text": "标签仍由同一份表达数据推得，调整可能同时去掉真实的群间生物学差别。CP10K 共享分母、零值导致的并列排名以及 RNA 来源混合都会影响结果。新增贡献是定量检查关联对细胞混合、群定义和技术选择的依赖，不能当作调控网络或因果中介分析。"
+        },
+        {
+          "type": "h3",
+          "text": "结论和下一项实验"
+        },
+        {
+          "type": "p",
+          "text": "这个项目的新增答案是：对这四个有意选择的基因对，Day 7 合并关联比原表达群内部或按群调整后的关联更负，提示不能把合并细胞的负相关直接理解为细胞内部的调控权衡。下一步在独立混池中做多重 RNA 成像，检查转录本是否同细胞出现，并结合形态和组织位置解释 RNA 来源及其可重复性。"
+        }
+      ]
+    },
+    {
+      "id": "backup",
+      "title": "备份结果如何使用",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Midterm 的细胞组成问题仍是分析基础：固定比例后，LRIM16 的组织对比从 0.68 降至 0.16，说明捕获混合比例影响平均值。这个旧例子只保留为文字背景；新版 slides 不重复 midterm 图。Day 7 G1／G2 的四基因均值对比和精确 1,000 UMI 检查作为新的备份结果。"
+        },
+        {
+          "type": "p",
+          "text": "原先的来源免疫集合筛选有 603 个成员、9 个通过探索性门槛的候选，没有时间效应 p 值或 FDR。LRIM16 未通过共同脂肪体混合样本在 500 UMI 下的 10% 检测率门槛，不在这 9 个候选里；它在粒细胞内部较高的检测率使用不同分母，二者不矛盾。严格的稳健方向反转筛选没有通过基因。"
+        },
+        {
+          "type": "p",
+          "text": "独立 Hixson 数据是糖喂与鸡血后 4–6、24、48 小时的 bulk 整肠背景。24 到 48 小时，Lipase 1 和 CHYM 降低、GAM1 升高，LRIM16 则降低。它没有 Day 7，也没有本项目的脂肪体粒细胞，不能称为本次结论的直接验证。AAEL023187 不在所选功能表中，也不能据此说不表达。"
+        },
+        {
+          "type": "p",
+          "text": "原论文第 7 天更多细胞检测到内源 PCLV 病毒，而本项目没有逐细胞病毒计数。单细胞来源设计也不是控制的 dengue 挑战。因此时间、文库和部分生物学条件仍不能分离。"
+        }
+      ]
+    },
+    {
+      "id": "files",
+      "title": "文件与运行",
+      "blocks": [
+        {
+          "type": "files",
+          "items": [
+            {
+              "href": "Mosquito_Final_Report_Dec08.docx",
+              "label": "新版英文 Word 报告",
+              "description": "可编辑的正式报告。"
+            },
+            {
+              "href": "Mosquito_Final_Report_Dec08.pdf",
+              "label": "新版英文 PDF 报告",
+              "description": "用于提交和固定分页阅读。"
+            },
+            {
+              "href": "Mosquito_Final_Report_Dec08.html",
+              "label": "新版英文 HTML 报告",
+              "description": "浏览器阅读正文和图。"
+            },
+            {
+              "href": "Mosquito_Final_Presentation_Dec08.pptx",
+              "label": "12 月 8 日 final slides",
+              "description": "8 页主讲与 8 页备份。"
+            },
+            {
+              "href": "Presentation_Notes_6min_Dec08.txt",
+              "label": "新版六分钟讲稿",
+              "description": "英文逐页文本、时间安排和中文解释。"
+            },
+            {
+              "href": "../Final_Project_Walkthrough.ipynb",
+              "label": "Final_Project_Walkthrough.ipynb",
+              "description": "执行过的分析与结果讲解。"
+            },
+            {
+              "href": "../README.md",
+              "label": "README.md",
+              "description": "安装、run modes、数据包和复现说明。"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "下面命令从项目根目录运行。默认 final 模式会重跑新增分析阶段，包含粒细胞状态、表达全景及基因关联敏感性分析；报告和 slides 的构建是单独的可选制品步骤。"
+        },
+        {
+          "type": "pre",
+          "text": "python3.12 -m venv .venv\nsource .venv/bin/activate\npython -m pip install -r requirements.txt\n\n# 检查输入与结果\npython run_all.py --mode validate\n\n# 重跑 final 新增分析阶段\npython run_all.py\n\n# 重算标准化、降维和所有下游分析\npython run_all.py --mode analysis\n\n# 下载公开 unfiltered count 文件，再完整重算\npython run_all.py --download\n\n# 查看执行计划\npython run_all.py --mode analysis --list\n\n# 单独重跑新版分析\npython scripts/23_cell_states.py\npython scripts/24_expression_landscape.py\npython scripts/26_gene_associations.py"
+        },
+        {
+          "type": "p",
+          "text": "图与源表位于 results/revision/。主要汇总为 provenance/revision_cell_states_summary.json、revision_expression_summary.json、revision_gene_association_summary.json 及对应协议文件。所有路径均相对于项目根目录。完整包包含处理后的整数矩阵，较小 source 包需要先恢复输入；原始 FASTQ 和虚拟环境不在包里。"
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "question": "这次 final 的生物学目的是什么？",
+      "chinese": "检验细胞混合如何影响免疫表达和基因关联的解释。原论文已经描述粒细胞的异质性；我们进一步问，合并所有 Day 7 粒细胞时看到的关联，是否在同一表达群内部仍然存在。这样可以避免把群体混合直接当成基因层面的调控。",
+      "english": "The purpose is to test how cell mixtures affect immune expression and gene associations, before interpreting pooled association as within-profile regulation."
+    },
+    {
+      "question": "和论文及 midterm 相比，新的部分是什么？",
+      "chinese": "原图谱、消化／抗菌模式和 Gra-Cut 的 cuticle 相关 RNA 组合都已有原论文报道。Midterm 增加了组成重加权；本版进一步做跨类型与全基因背景、明确技术敏感性，并追问汇总基因关联是否来自表达群混合。不能把恢复已知异质性称为新的细胞亚型发现。",
+      "english": "The source paper already described cuticle-associated granulocyte heterogeneity. This project adds technical sensitivity and analysis of how expression mixtures affect interpretation."
+    },
+    {
+      "question": "为什么用 MA 图，没有常见的 volcano plot？",
+      "chinese": "MA 图可以诚实地展示丰度和效应大小。火山图通常需要可靠的 p 值纵轴，而每个组织、每一天只有一个混合文库。把细胞当独立样本算 p 值，不能解决时间与文库混杂。",
+      "english": "The MA plot displays abundance and effect size without implying replicated time-effect significance."
+    },
+    {
+      "question": "为什么没有报告 GO enrichment p 值？",
+      "chinese": "列表的 GO 过度代表检验本身并非一定需要生物学重复，但它的 p 值只回答这个列表是否富集，不会验证时间效应。这里的面板和候选有明确筛选条件，蚊子注释也不完整，因此本版用来源基因集合和功能家族作描述，不把列表富集当成新机制证明。",
+      "english": "A gene-list enrichment p-value would not validate the unreplicated time contrast, so I use source annotations and family overlap descriptively."
+    },
+    {
+      "question": "为什么三个 cluster 不能直接叫三个细胞类型？",
+      "chinese": "它们是同一参考标签内，按本次表达图和参数得到的暂定群。基于同一数据的 marker 和参数稳定性不足以独立确认身份，而且群与文库完全相关。需要独立样本、形态或定位证据。",
+      "english": "These are operational expression groups within an inherited label, not independently validated cell types."
+    },
+    {
+      "question": "为什么不能在 G0、G1、G2 中计算状态匹配的时间变化？",
+      "chinese": "所得群没有一个同时包含两天细胞。跨日固定状态比较需要同一状态在两天都有足够细胞，不能把不存在的群均值补零。该对比在当前划分下不可估计，也不能把 UMAP 画成从 G0 到 G1／G2 的轨迹。",
+      "english": "No obtained group contains both days, so a state-matched temporal contrast is not estimable under this clustering."
+    },
+    {
+      "question": "既然 Day 7 两群来自同一文库，这个比较是否更可信？",
+      "chinese": "它避免把两个文库的全部差异当成 G1／G2 的来源，能描述同一文库内的异质性。但群和 marker 都来自同一表达数据，仍是探索性关联，也没有独立重复来证明它们是稳定亚型。",
+      "english": "The same-library comparison describes internal heterogeneity, while independent samples are still needed to validate its biological identity."
+    },
+    {
+      "question": "G2 有 cuticle RNA，是不是说明污染了？",
+      "chinese": "目前不能确定。Cuticle 相关 RNA 可以提示需要核查的信号，但不能区分真实同细胞表达、附着组织、ambient RNA 或其他来源。我们没有做出新的污染诊断或证明某种功能状态。",
+      "english": "Cuticle-associated RNA is a reason for follow-up, not a diagnosis of contamination or a functional subtype."
+    },
+    {
+      "question": "精确抽样到 1,000 UMI 和移除待测基因的检查证明了什么？",
+      "chinese": "它们评估分子计数和分群定义的敏感性。NimB2／cuticle 的调整系数从原标签 −0.053 变成移除待测基因后新标签 −0.189，说明调整幅度依赖标签，不能说负关联消失。仅 Day 7 的新旧分群 ARI 约为 0.717；全细胞 ARI 0.850 是另一个范围。两项都不是独立生物学验证。",
+      "english": "Attenuation remains but depends on the profile definition. Feature exclusion and molecular matching are sensitivity checks, not independent biological validation."
+    },
+    {
+      "question": "合并负相关变弱，是否证明两个基因没有调控或混合解释了某个百分比？",
+      "chinese": "都不能这样说。调整后系数只是换了条件化方式，不能把 Spearman 系数分成可相加部分，也不能用系数差计算解释百分比。群标签来自同一数据，调整还可能移除真实的群间生物学差别；这是一项关联敏感性检查。",
+      "english": "A weaker adjusted coefficient does not prove absence of regulation or define a percentage of correlation explained."
+    },
+    {
+      "question": "能不能改用 DESeq2、memento 或 t-test 得到显著性？",
+      "chinese": "更换算法不能补出独立 pool。DESeq2 需要重复来估计样本间变异；memento 和细胞级检验也不能解除这里时间与文库的完全混杂。当前重点是效应、表达分布和技术敏感性。",
+      "english": "Changing the statistical tool cannot recover independent replication or identify a time effect fully confounded with library."
+    },
+    {
+      "question": "Normalized 的零是什么？颜色是不是免疫活性？",
+      "chinese": "CP10K 按每细胞总宿主 UMI 缩放，零表示未检测到分子，没有把静息状态设为零。Dotplot 颜色是定义过的表达摘要或基因内缩放值，不是蛋白功能、免疫活性或感染状态。",
+      "english": "Normalized expression and within-gene color scales summarize detected RNA, not a resting baseline or direct immune activity."
+    },
+    {
+      "question": "外部数据为什么在备份？PCLV 又有什么影响？",
+      "chinese": "独立 bulk 数据在 48 小时结束，没有 Day 7 和脂肪体粒细胞，只能提供早期整肠背景。原研究中内源 PCLV 在第 7 天更常检出，而宿主矩阵没有逐细胞病毒量，所以它也是无法与时间分开的因素。",
+      "english": "The external gut study is contextual, and endogenous PCLV remains an unresolved contributor to the observed day-associated patterns."
+    },
+    {
+      "question": "下一步 RNA 成像具体要检验什么？",
+      "chinese": "在独立混池中，同时定位 LRIM16／NimB2 与 AAEL015163／CPLCA3 等转录本，结合细胞形态和组织位置，检查它们是否同细胞出现、哪些组合能够重复。这样才能开始区分真实共表达与附着或背景 RNA，验证本次表达群的生物学含义。",
+      "english": "Targeted RNA imaging in independent pools would test transcript co-localization and whether the observed profiles recur in identifiable cells."
+    }
+  ]
+}

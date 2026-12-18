@@ -1,0 +1,47 @@
+tissue,scope,target,day,included_cells,all_author_cells,retained_fraction,reference_types,cell_type,proportion
+midgut,original common compartment,0,2,6876,7512.0,0.9153354632587859,Enterocyte;Enterocyte_like_1;Enterocyte_like_2;Enteroendocrine_cell_Orco;Intestinal_stem_cell_enteroblast;Visceral_muscle_cell_1,,
+midgut,original common compartment,0,7,6497,6935.0,0.9368421052631579,Enterocyte;Enterocyte_like_1;Enterocyte_like_2;Enteroendocrine_cell_Orco;Intestinal_stem_cell_enteroblast;Visceral_muscle_cell_1,,
+midgut,type composition,0,2,959,,,,Enterocyte,0.13947062245491565
+midgut,type composition,0,7,1123,,,,Enterocyte,0.17284900723410804
+midgut,type composition,0,2,4112,,,,Enterocyte_like_1,0.598022105875509
+midgut,type composition,0,7,2688,,,,Enterocyte_like_1,0.41372941357549636
+midgut,type composition,0,2,558,,,,Enterocyte_like_2,0.08115183246073299
+midgut,type composition,0,7,1270,,,,Enterocyte_like_2,0.195474834539018
+midgut,type composition,0,2,447,,,,Enteroendocrine_cell_Orco,0.0650087260034904
+midgut,type composition,0,7,190,,,,Enteroendocrine_cell_Orco,0.0292442665845775
+midgut,type composition,0,2,269,,,,Intestinal_stem_cell_enteroblast,0.039121582315299594
+midgut,type composition,0,7,779,,,,Intestinal_stem_cell_enteroblast,0.11990149299676774
+midgut,type composition,0,2,531,,,,Visceral_muscle_cell_1,0.07722513089005235
+midgut,type composition,0,7,447,,,,Visceral_muscle_cell_1,0.06880098507003232
+midgut,depth-qualified common compartment,500,2,6699,7512.0,0.8917731629392971,Enterocyte;Enterocyte_like_1;Enterocyte_like_2;Enteroendocrine_cell_Orco;Intestinal_stem_cell_enteroblast;Visceral_muscle_cell_1,,
+midgut,depth-qualified common compartment,500,7,6497,6935.0,0.9368421052631579,Enterocyte;Enterocyte_like_1;Enterocyte_like_2;Enteroendocrine_cell_Orco;Intestinal_stem_cell_enteroblast;Visceral_muscle_cell_1,,
+midgut,depth-qualified common compartment,1000,2,1664,7512.0,0.2215122470713525,Enterocyte;Enterocyte_like_1;Enterocyte_like_2;Enteroendocrine_cell_Orco;Intestinal_stem_cell_enteroblast;Visceral_muscle_cell_1,,
+midgut,depth-qualified common compartment,1000,7,6497,6935.0,0.9368421052631579,Enterocyte;Enterocyte_like_1;Enterocyte_like_2;Enteroendocrine_cell_Orco;Intestinal_stem_cell_enteroblast;Visceral_muscle_cell_1,,
+fatbody,original common compartment,0,2,13233,13400.0,0.9875373134328358,Epidermal_cell;Fat_body_Yolk_cell_1;Fat_body_Yolk_cell_2;Hemocyte_Granulocyte;Muscle_cell;Neuroendocrine_cell;Oenocyte;Tracheoblast;Trophocyte_1;Trophocyte_2;Trophocyte_3,,
+fatbody,original common compartment,0,7,13915,14326.0,0.971310903252827,Epidermal_cell;Fat_body_Yolk_cell_1;Fat_body_Yolk_cell_2;Hemocyte_Granulocyte;Muscle_cell;Neuroendocrine_cell;Oenocyte;Tracheoblast;Trophocyte_1;Trophocyte_2;Trophocyte_3,,
+fatbody,type composition,0,2,286,,,,Epidermal_cell,0.021612635078969242
+fatbody,type composition,0,7,1026,,,,Epidermal_cell,0.07373338124326266
+fatbody,type composition,0,2,2058,,,,Fat_body_Yolk_cell_1,0.15552029018363184
+fatbody,type composition,0,7,2247,,,,Fat_body_Yolk_cell_1,0.1614804168163852
+fatbody,type composition,0,2,350,,,,Fat_body_Yolk_cell_2,0.02644902894279453
+fatbody,type composition,0,7,359,,,,Fat_body_Yolk_cell_2,0.025799496945742004
+fatbody,type composition,0,2,1129,,,,Hemocyte_Granulocyte,0.08531701050404292
+fatbody,type composition,0,7,2554,,,,Hemocyte_Granulocyte,0.18354293927416457
+fatbody,type composition,0,2,392,,,,Muscle_cell,0.02962291241592987
+fatbody,type composition,0,7,643,,,,Muscle_cell,0.04620912684153791
+fatbody,type composition,0,2,103,,,,Neuroendocrine_cell,0.007783571374593818
+fatbody,type composition,0,7,401,,,,Neuroendocrine_cell,0.02881782249371182
+fatbody,type composition,0,2,122,,,,Oenocyte,0.00921937580291695
+fatbody,type composition,0,7,373,,,,Oenocyte,0.026805605461731944
+fatbody,type composition,0,2,814,,,,Tracheoblast,0.06151288445552785
+fatbody,type composition,0,7,808,,,,Tracheoblast,0.05806683435141933
+fatbody,type composition,0,2,6350,,,,Trophocyte_1,0.479860953676415
+fatbody,type composition,0,7,1737,,,,Trophocyte_1,0.1248293208767517
+fatbody,type composition,0,2,1354,,,,Trophocyte_2,0.10231995768155369
+fatbody,type composition,0,7,3161,,,,Trophocyte_2,0.22716492993172835
+fatbody,type composition,0,2,275,,,,Trophocyte_3,0.020781379883624274
+fatbody,type composition,0,7,606,,,,Trophocyte_3,0.0435501257635645
+fatbody,depth-qualified common compartment,500,2,13233,13400.0,0.9875373134328358,Epidermal_cell;Fat_body_Yolk_cell_1;Fat_body_Yolk_cell_2;Hemocyte_Granulocyte;Muscle_cell;Neuroendocrine_cell;Oenocyte;Tracheoblast;Trophocyte_1;Trophocyte_2;Trophocyte_3,,
+fatbody,depth-qualified common compartment,500,7,13915,14326.0,0.971310903252827,Epidermal_cell;Fat_body_Yolk_cell_1;Fat_body_Yolk_cell_2;Hemocyte_Granulocyte;Muscle_cell;Neuroendocrine_cell;Oenocyte;Tracheoblast;Trophocyte_1;Trophocyte_2;Trophocyte_3,,
+fatbody,depth-qualified common compartment,1000,2,13233,13400.0,0.9875373134328358,Epidermal_cell;Fat_body_Yolk_cell_1;Fat_body_Yolk_cell_2;Hemocyte_Granulocyte;Muscle_cell;Neuroendocrine_cell;Oenocyte;Tracheoblast;Trophocyte_1;Trophocyte_2;Trophocyte_3,,
+fatbody,depth-qualified common compartment,1000,7,13915,14326.0,0.971310903252827,Epidermal_cell;Fat_body_Yolk_cell_1;Fat_body_Yolk_cell_2;Hemocyte_Granulocyte;Muscle_cell;Neuroendocrine_cell;Oenocyte;Tracheoblast;Trophocyte_1;Trophocyte_2;Trophocyte_3,,

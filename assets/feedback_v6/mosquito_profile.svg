@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500" fill="none">
+  <title>Mosquito with six continuous legs</title>
+  <desc>Original scientific flat vector illustration. All six long leg paths are continuous and unstriped; two wings, a slender abdomen, antennae and a proboscis are visible.</desc>
+  <g stroke="#164678" stroke-linecap="round" stroke-linejoin="round">
+    <g id="six-continuous-legs" stroke-width="6">
+      <path id="left-foreleg" d="M249 217 184 278 91 318"/>
+      <path id="right-foreleg" d="M246 224 178 298 93 403"/>
+      <path id="left-midleg" d="M269 221 299 317 251 448"/>
+      <path id="right-midleg" d="M258 226 228 318 171 436"/>
+      <path id="left-hindleg" d="M277 216 392 290 485 405"/>
+      <path id="right-hindleg" d="M284 224 370 335 416 451"/>
+    </g>
+    <path d="M267 190C298 137 374 87 429 93C449 95 432 119 411 136C372 169 315 191 270 202Z" fill="#DFEDF1" stroke-width="4"/>
+    <path d="M273 200C321 166 389 142 428 155C444 161 429 178 408 190C371 210 318 217 275 211Z" fill="#EFF5F7" stroke-width="4"/>
+    <g stroke="#9ABFCB" stroke-width="2.3">
+      <path d="M276 190 423 102M310 171 345 169M342 149 371 131M281 204 418 161M336 191 366 192"/>
+    </g>
+    <path d="M289 205C335 207 389 223 440 246L481 259C461 271 440 269 418 261L294 233Z" fill="#164678" stroke-width="4"/>
+    <g stroke="#6FB0BB" stroke-width="3.4">
+      <path d="m325 212-6 24m31-18-7 24m31-17-8 23m31-16-8 22m31-15-7 21"/>
+    </g>
+    <ellipse cx="266" cy="211" rx="34" ry="26" transform="rotate(12 266 211)" fill="#164678" stroke-width="4"/>
+    <path d="M250 198Q264 190 278 200" stroke="#187F89" stroke-width="6"/>
+    <path d="M235 206 226 198" stroke-width="11"/>
+    <ellipse cx="215" cy="192" rx="17" ry="16" transform="rotate(12 215 192)" fill="#164678" stroke-width="3"/>
+    <circle cx="209" cy="187" r="5" fill="#CBE5E8" stroke="none"/>
+    <path d="M200 186 104 145" stroke-width="4.5"/>
+    <path d="M210 176 194 145 181 134M220 176 222 143 235 124" stroke-width="3.5"/>
+    <path d="m196 151-12 1m9-10-6-10m36 24 11-5m-11-6 7-11" stroke-width="2.3"/>
+  </g>
+</svg>

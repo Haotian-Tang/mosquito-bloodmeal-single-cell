@@ -1,0 +1,3 @@
+tissue,reference_types,cells_day2,cells_day7,eligible_genes,raw_reversals,raw_masked,robust_reversals,composition_dominated,within_type_dominated
+midgut,6,6876,6497,1840,0,2,0,0,413
+fatbody,11,13233,13915,3342,0,2,0,2,300

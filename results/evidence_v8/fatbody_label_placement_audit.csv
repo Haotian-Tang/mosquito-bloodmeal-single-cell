@@ -1,0 +1,22 @@
+label_id,display_group,day,text,text_x,text_y,target_x,target_y,target_cell_barcode,source_author_label,target_scope,eligible_source_cells,ha,font_size_points
+1,Oenocytoids,7,Oenocytoids,-3.7,22.0,0.2945392,20.687653,F14_GGATTACCAGCGATCC,Hemocyte_Oenocytoid,group/day,153,left,18.5
+2,Granulocytes,7,Granulocytes,-3.0,18.7,-0.34287384,18.011795,F14_TACCTTAAGCCAGTTT,Hemocyte_Granulocyte,group/day,2554,right,20.5
+3,Trophocytes,7,Trophocytes,-5.8,14.8,-1.6607656,12.184426,F14_GATCGATGTAGCACGA,Trophocyte_2,group/day,5630,left,18.5
+4,Neuroendocrine cells,7,Neuroendocrine cells,-7.9,10.5,-2.7326,8.177564,F14_CGTGTCTGTAAACGCG,Neuroendocrine_cell,group/day,401,left,18.5
+5,Yolk cells,7,Yolk cells,1.6,11.0,-0.6615779,8.439236,F14_ACGCAGCTCTAACTTC,Fat_body_Yolk_cell_1,group/day,2699,left,18.5
+6,Epidermal cells,7,Epidermal cells,-7.4,6.0,-3.623895,6.877769,F14_TTGGAACAGCTAGTGG,Epidermal_cell,group/day,1026,left,18.5
+7,Muscle cells,7,Muscle cells,-3.3,2.1,-1.783477,3.8314893,F14_CCAATCCGTAGATTAG,Muscle_cell,group/day,643,right,18.5
+8,Tracheoblasts,7,Tracheoblasts,-0.3,3.0,-0.46696785,5.0724063,F14_ACTTTCAGTGGAAAGA,Tracheoblast,group/day,808,left,18.5
+9,Oenocytes,7,Oenocytes,1.0,-0.6,2.3553421,1.4395816,F14_ATTTCTGCAGTGACAG,Oenocyte,group/day,412,left,18.5
+10,Trophocytes,7,Trophocytes,-5.8,-0.5,-3.4209836,4.1422744,F14_ATCATGGTCCGATATG,Trophocyte_1,lower,1003,left,18.5
+11,Granulocytes,2,Granulocytes,6.5,18.4,9.27504,15.159067,F6_GTAGTCAAGCCCAACC,Hemocyte_Granulocyte,group/day,1129,left,20.5
+12,Oenocytoids,2,Oenocytoids,11.2,18.3,10.189793,16.948593,F6_TGAAAGAGTCATCGGC,Hemocyte_Oenocytoid,group/day,77,left,18.5
+13,Neuroendocrine cells,2,Neuroendocrine cells,7.0,11.7,9.096817,10.094033,F6_GAAGCAGAGTATTGGA,Neuroendocrine_cell,group/day,103,left,18.5
+14,Yolk cells,2,Yolk cells,15.4,14.0,12.894984,10.9958315,F6_GAGCAGAGTTCTGGTA,Fat_body_Yolk_cell_1,group/day,2470,center,18.5
+15,Tracheoblasts,2,Tracheoblasts,18.2,11.4,12.613861,9.108118,F6_AGTGAGGTCCTGTACC,Tracheoblast,group/day,814,right,18.5
+16,Trophocytes,2,Trophocytes,8.0,7.0,12.027387,8.777317,F6_GTGCAGCTCTCCAGGG,Trophocyte_1,main,6695,left,18.5
+17,Oenocytes,2,Oenocytes,18.3,9.0,14.880797,8.286496,F6_TATTACCCAGCTCGCA,Oenocyte,right_island,28,right,18.5
+18,Epidermal cells,2,Epidermal cells,18.3,6.5,14.439736,7.6368117,F6_GCAATCATCAGCTCGG,Epidermal_cell,group/day,286,right,18.5
+19,Muscle cells,2,Muscle cells,17.9,3.7,13.686027,6.037947,F6_AGCTCTCAGTGCCATT,Muscle_cell,group/day,392,right,18.5
+20,Trophocytes,2,Trophocytes,11.5,-1.3,8.332578,1.2264806,F6_CATGGCGCAGCTGGCT,Trophocyte_2,lower,1285,left,18.5
+21,Oenocytes,2,Oenocytes,6.6,-2.8,6.5223,-1.5891324,F6_TCAGCAAAGCAGCCTC,Oenocyte,lower,94,left,18.5

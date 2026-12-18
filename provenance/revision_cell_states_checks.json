@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "integer_counts_nonnegative": true,
+  "all_original_cell_ids_preserved": true,
+  "same_shared_UMAP_coordinates_for_day_panels": true,
+  "all_exact_depth_totals_1000": true,
+  "all_original_genes_retained": true,
+  "no_inferential_columns": true,
+  "all_state_day_fractions_sum_to_one": true,
+  "all_markers_use_source_gene_ids": true,
+  "interpretation": "Internal accounting and technical checks only; no biological state validation."
+}

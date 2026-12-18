@@ -1,0 +1,8 @@
+{
+  "state_day_NMI": 0.72259353855114,
+  "state_day_Cramers_V": 0.9999999999999999,
+  "log_UMI_between_state_variance_fraction": 0.042024852844583245,
+  "PC1_log_UMI_correlation": -0.2039747140359293,
+  "PC2_log_UMI_correlation": 0.15248968272974264,
+  "interpretation": "Descriptive associations in captured cells; day and library cannot be separated. No p-values."
+}

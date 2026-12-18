@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "question": "Does pooling the observed Day-7 profiles amplify immune/cuticle anticorrelation compared with associations within or conditional on profile labels?",
+  "timing": "Exploratory final revision after recovering a cuticle-associated profile already described by the source study; not preregistered",
+  "source_novelty": "Vial et al. already describe Gra-Cut granulocytes with reduced granulocyte markers and higher cuticle transcripts (CPLCA3/CPF3/Ccp84A). This stage adds quantitative association sensitivity; it does not discover Gra-Cut or a new method",
+  "source_paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366660/",
+  "cells": "All 2554 Day-7 author-labelled granulocytes; fixed original G1=1464/G2=1090. Zeros retained; no selection on co-detection",
+  "pairs": [
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL015163"
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL001704"
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL015163"
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL001704"
+    }
+  ],
+  "normalization": "Raw host counts to per-cell CP10K. Ranks use CP10K, with average ranks for ties; log1p would yield identical ranks",
+  "pooled_and_within": "Pearson correlation of average expression ranks, equivalent to Spearman rho. Ranks are recomputed within each group for within-profile coefficients",
+  "profile_adjusted": "Rank both genes across all Day-7 cells; regress each rank vector on intercept and G2 indicator by least squares; correlate the two residual vectors. This is not the average of the within-group rhos",
+  "additional_depth_model": "A separate sensitivity adds the rank of original host UMI total to the state-indicator rank regressions; original total remains the covariate after molecular matching",
+  "technical_draws": {
+    "target": 1000,
+    "seeds": [
+      17,
+      29,
+      43,
+      71,
+      101
+    ],
+    "method": "Exact multivariate hypergeometric over four selected gene counts plus all remaining host counts aggregated into a fifth category",
+    "labels": "Original labels fixed for all draws",
+    "bitstream": "New panel-specific draws, not claimed identical to prior full-gene draw bitstreams"
+  },
+  "leave_pair_gene_out": "Retain the original 1495-HVG mask except the four tested genes; recompute 20-PC PCA/15-neighbor graph/Leiden0.4 seed42 on all 3683 original log1p-CP10K granulocytes, no UMAP. Record actual removed HVGs, ARI, and coefficients conditional on the new Day-7 group indicators",
+  "failure_policy": "If the optional leave-gene-out graph fails, retain the error and all primary coefficients rather than suppressing results",
+  "interpretation": [
+    "Ranks contain many ties from zero counts.",
+    "CP10K fractions share a denominator and can create compositional dependence.",
+    "Profile labels are inferred from the same expression data; conditioning can remove genuine between-profile biology and is circular as regulatory validation.",
+    "Leaving four genes out reduces direct feature reuse but does not make the profile labels independent, because other genes remain correlated.",
+    "A weaker conditional coefficient is not a percent of correlation explained, causal mediation, or evidence of no regulation.",
+    "The source of RNA can include biological expression, ambient RNA, co-isolation, or unresolved cell identity."
+  ],
+  "inference": {
+    "pvalues": false,
+    "FDR": false,
+    "biological_intervals": false,
+    "replicated_time_effect": false,
+    "validated_subtypes": false,
+    "causal_regulation": false
+  },
+  "rank_implementation": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.rankdata.html"
+}

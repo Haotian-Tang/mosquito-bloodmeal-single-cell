@@ -1,0 +1,1183 @@
+{
+  "title": "Cell mixtures and immune expression after a mosquito bloodmeal",
+  "presentation_date": "2026-12-08",
+  "default_sources": "Vial et al. (2025), doi:10.1016/j.xgen.2025.100924. GSE281673. Own reanalysis: scripts23_cell_states.py and24_expression_landscape.py; underlying tables in results/revision/. Stage26 adds pooled and conditional gene associations.",
+  "slides": [
+    {
+      "title": "Cell mixtures and immune expression after a mosquito bloodmeal",
+      "seconds": 15,
+      "english": "This project asks how cell mixtures affect our interpretation of mosquito immune expression after a bloodmeal. I examine both expression differences and associations between genes.",
+      "chinese": "开场提出自己的分析目的：研究细胞混合如何影响免疫基因表达差异及基因间关联的解释。",
+      "cover": true,
+      "texts": [
+        {
+          "text": "Cell mixtures and immune expression\nafter a mosquito bloodmeal",
+          "x": 128,
+          "y": 205,
+          "w": 1100,
+          "h": 180,
+          "size": 52,
+          "bold": false,
+          "color": "#E8C783"
+        },
+        {
+          "text": "Haotian Tang",
+          "x": 128,
+          "y": 422,
+          "w": 1050,
+          "h": 45,
+          "size": 29,
+          "bold": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "text": "Biology and Omics final project",
+          "x": 128,
+          "y": 471,
+          "w": 1050,
+          "h": 42,
+          "size": 26,
+          "bold": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "text": "8 December 2026",
+          "x": 128,
+          "y": 517,
+          "w": 1050,
+          "h": 35,
+          "size": 24,
+          "bold": false,
+          "color": "#FFFFFF"
+        }
+      ],
+      "figures": [
+        {
+          "path": "provenance/Mosquito_Cover_Background.png",
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720
+        }
+      ]
+    },
+    {
+      "title": "Research question and study design",
+      "seconds": 40,
+      "english": "A tissue average can change because different cells were captured, or because expression differs inside a reference type. My extension asks whether gene patterns and gene associations persist within finer expression profiles. The public atlas sampled midgut and abdominal fat body at days two and seven after feeding. Seven females supplied paired tissues at each day, pooled separately. This gives four libraries, with one pool per tissue and day. The biological time comparison remains exploratory.",
+      "chinese": "问题是免疫表达差异分布在哪些参考类型、粒细胞内部又是否有不同的表达群。两天合计14只蚊子；每一天同7只提供配对组织，分别混池。4文库不是4个同条件重复。",
+      "texts": [
+        {
+          "text": "Do observed immune expression patterns and gene associations depend on the cell mixture?",
+          "x": 65,
+          "y": 190,
+          "w": 1150,
+          "h": 90,
+          "size": 33,
+          "bold": true,
+          "color": "#164678"
+        },
+        {
+          "text": "Seven females per day supplied paired tissues in separate pools.",
+          "x": 70,
+          "y": 535,
+          "w": 1130,
+          "h": 65,
+          "size": 28,
+          "bold": false,
+          "color": "#164678"
+        },
+        {
+          "text": "Four pooled libraries. One pool per tissue and day. No unfed control.",
+          "x": 70,
+          "y": 625,
+          "w": 1130,
+          "h": 55,
+          "size": 26,
+          "bold": true,
+          "color": "#164678"
+        }
+      ],
+      "tables": [
+        {
+          "x": 100,
+          "y": 310,
+          "w": 1080,
+          "h": 180,
+          "widths": [
+            440,
+            320,
+            320
+          ],
+          "size": 29,
+          "values": [
+            [
+              "Tissue",
+              "Day 2 cells",
+              "Day 7 cells"
+            ],
+            [
+              "Midgut",
+              "7,512",
+              "6,935"
+            ],
+            [
+              "Abdominal fat body",
+              "13,400",
+              "14,326"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Immune expression differs across cell types",
+      "seconds": 45,
+      "english": "This heatmap compares eight selected immune-associated genes across six fat-body reference types. Red means higher observed expression on day seven and blue means lower. Lysozyme decreases across all six types, while VLG-one increases. LRIM-nine and GRRP vary by cell type. Therefore, describing the tissue as uniformly more immune-active would miss the gene-specific patterns. Gray cells do not meet the expression and detection filter. These colors show effect sizes, rather than statistical significance.",
+      "chinese": "这是新做的跨类型效应热图。每格是汇总原始counts计算CPM后的加1log2比值，不是p值。LYSC4全6类下降，VLG1全6类升高，LRIM9/GRRP随类型而变。TP1/2/3是3类trophocytes。源面板是注释驱动的有意选择，不是无偏发现列表。",
+      "tables": [
+        {
+          "x": 80,
+          "y": 200,
+          "w": 1120,
+          "h": 395,
+          "widths": [
+            220,
+            150,
+            150,
+            150,
+            150,
+            150,
+            150
+          ],
+          "size": 27,
+          "values": [
+            [
+              "Gene",
+              "TP1",
+              "TP2",
+              "TP3",
+              "Granulo.",
+              "Oeno.",
+              "Epidermal"
+            ],
+            [
+              "LYSC4",
+              "-1.4",
+              "-3.2",
+              "-1.4",
+              "-1.7",
+              "-1.5",
+              "-1.5"
+            ],
+            [
+              "VLG-1",
+              "+1.3",
+              "+1.7",
+              "+2.0",
+              "+1.3",
+              "+1.3",
+              "+1.2"
+            ],
+            [
+              "SRPN20",
+              "-1.2",
+              "-1.4",
+              "-0.5",
+              "-1.3",
+              "-1.3",
+              "-1.4"
+            ],
+            [
+              "LRIM8",
+              "+0.7",
+              "+1.3",
+              "+0.9",
+              "+0.7",
+              "+0.7",
+              "+0.7"
+            ],
+            [
+              "LRIM9",
+              "+0.5",
+              "+1.3",
+              "-0.3",
+              "+0.4",
+              "+1.1",
+              "+0.5"
+            ],
+            [
+              "GRRP",
+              "-0.6",
+              "-0.9",
+              "+0.5",
+              "-0.8",
+              "-0.1",
+              "-0.7"
+            ],
+            [
+              "LRIM16",
+              "",
+              "",
+              "",
+              "+0.3",
+              "+0.1",
+              ""
+            ],
+            [
+              "NimB2",
+              "+2.1",
+              "",
+              "",
+              "+0.5",
+              "+0.1",
+              "+0.8"
+            ]
+          ],
+          "cellFills": [
+            [
+              "#F0E6CE",
+              "#F0E6CE",
+              "#F0E6CE",
+              "#F0E6CE",
+              "#F0E6CE",
+              "#F0E6CE",
+              "#F0E6CE"
+            ],
+            [
+              "#FFFFFF",
+              "#9EBBD8",
+              "#3473B3",
+              "#A0BCD9",
+              "#90B1D3",
+              "#9EBBD8",
+              "#9EBBD8"
+            ],
+            [
+              "#FFFFFF",
+              "#DDA4AB",
+              "#D58A93",
+              "#D07882",
+              "#DEA5AC",
+              "#DDA4AC",
+              "#E0AEB4"
+            ],
+            [
+              "#FFFFFF",
+              "#B0C7DE",
+              "#A2BED9",
+              "#D7E1EC",
+              "#AAC3DC",
+              "#A7C1DB",
+              "#A4BFDA"
+            ],
+            [
+              "#FFFFFF",
+              "#EACDD0",
+              "#DDA2A9",
+              "#E6BFC4",
+              "#EACCCF",
+              "#E9CBCF",
+              "#EACDD0"
+            ],
+            [
+              "#FFFFFF",
+              "#ECD5D8",
+              "#DDA4AB",
+              "#E3E9F0",
+              "#EFDDDF",
+              "#E1AEB5",
+              "#EDD5D8"
+            ],
+            [
+              "#FFFFFF",
+              "#D4E0EB",
+              "#C1D2E4",
+              "#EDD6D9",
+              "#C6D6E6",
+              "#EEF1F4",
+              "#CEDBE9"
+            ],
+            [
+              "#FFFFFF",
+              "#E5E7E9",
+              "#E5E7E9",
+              "#E5E7E9",
+              "#F1E5E6",
+              "#F6F3F4",
+              "#E5E7E9"
+            ],
+            [
+              "#FFFFFF",
+              "#CD6F7B",
+              "#E5E7E9",
+              "#E5E7E9",
+              "#EED9DB",
+              "#F5F1F2",
+              "#E7C2C7"
+            ]
+          ],
+          "cellTextColors": [
+            [
+              "#164678",
+              "#164678",
+              "#164678",
+              "#164678",
+              "#164678",
+              "#164678",
+              "#164678"
+            ],
+            [
+              "#164678",
+              "#183640",
+              "#FFFFFF",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640"
+            ],
+            [
+              "#164678",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640"
+            ],
+            [
+              "#164678",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640"
+            ],
+            [
+              "#164678",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640"
+            ],
+            [
+              "#164678",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640"
+            ],
+            [
+              "#164678",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640"
+            ],
+            [
+              "#164678",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640"
+            ],
+            [
+              "#164678",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640",
+              "#183640"
+            ]
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "Observed log2[(day 7 CPM + 1)/(day 2 CPM + 1)]",
+          "x": 80,
+          "y": 614,
+          "w": 1120,
+          "h": 40,
+          "size": 25,
+          "bold": true,
+          "color": "#164678"
+        },
+        {
+          "text": "Red: higher day 7. Blue: lower. Gray: below filter. TP: trophocytes.",
+          "x": 80,
+          "y": 662,
+          "w": 1120,
+          "h": 35,
+          "size": 23,
+          "bold": false,
+          "color": "#164678"
+        }
+      ]
+    },
+    {
+      "title": "Whole-transcriptome context within granulocytes",
+      "seconds": 45,
+      "english": "The MA plot places selected genes in their whole-transcriptome context. Each point is one detected gene. The horizontal axis shows average abundance, and the vertical axis shows the day-seven to day-two expression contrast. Among fourteen thousand three hundred nineteen detected genes, the effect and technical-direction rules retain two hundred twenty-nine as higher on day two and two hundred forty-seven as higher on day seven. Lysozyme and VLG-one lie on opposite sides. This is an effect landscape, without a biological p-value axis.",
+      "chinese": "MA图是适合本设计的常规全基因差异表达展示。CPM来自每类细胞汇总counts。14319个检测到的基因，229/247是通过效应和原有技术方向规则的数量，不是显著DEGs。颜色使用原baseline的替代标准化、预期500UMI抽稀与平衡细胞子采样规则，与新exact1000UMI测试不同。",
+      "figures": [
+        {
+          "path": "results/revision/expression_granulocyte_MA_slide.png",
+          "x": 45,
+          "y": 185,
+          "w": 1190,
+          "h": 440
+        }
+      ],
+      "texts": [
+        {
+          "text": "14,319 detected genes. Highlighting uses effect and technical-direction criteria.",
+          "x": 65,
+          "y": 638,
+          "w": 1150,
+          "h": 52,
+          "size": 25,
+          "bold": false,
+          "color": "#164678"
+        }
+      ]
+    },
+    {
+      "title": "Granulocyte profiles separate by day and library",
+      "seconds": 50,
+      "english": "I then reclustered all three thousand six hundred eighty-three author-labelled granulocytes. Both panels use the same UMAP coordinates. The analysis gives three provisional expression groups. G-zero contains every day-two cell, while G-one and G-two contain day-seven cells. This separation persists across nearby clustering settings, but day and library are inseparable. No group contains both days, so a state-matched temporal comparison is not estimable. I therefore examined the two profiles within the same day-seven library.",
+      "chinese": "新的粒细胞内部PCA/邻居图/Leiden/UMAP，没有回归或整合时间。G0全部D2，G1/G2全部D7。没有共同state，不能补0做固定state时间分解，也不能叫分化轨迹。接下来只在同一Day7文库内描述G1/G2异质性。",
+      "figures": [
+        {
+          "path": "results/revision/granulocyte_state_umap_main.png",
+          "x": 50,
+          "y": 185,
+          "w": 1180,
+          "h": 420
+        }
+      ],
+      "texts": [
+        {
+          "text": "No shared cluster across days. A state-matched time contrast is not estimable.",
+          "x": 65,
+          "y": 640,
+          "w": 1150,
+          "h": 55,
+          "size": 27,
+          "bold": true,
+          "color": "#164678"
+        }
+      ]
+    },
+    {
+      "title": "Day 7 profiles differ in immune and cuticle RNA",
+      "seconds": 60,
+      "english": "The source paper already reported cuticle-associated granulocytes. I recover that known heterogeneity and quantify the profiles in this library. Larger dots mean more cells detect a transcript, and color compares expression within each gene. On day seven, G-one has higher LRIM-sixteen and Nim-B-two, whereas G-two has higher cuticle-associated transcripts. Both groups retain immune reference genes. My next question goes beyond identifying these groups: does mixing them create a stronger gene association than we see within each profile?",
+      "chinese": "原论文已经报告Gra-Cut及较低粒细胞marker/较高cuticle信号。这不是首次发现。此处重新聚类用于描述同一Day7文库的已知异质性，并作为检验混合如何影响基因关联的分析分组。点面积=检出率；颜色=每基因内缩放mean(log1pCP10K)。",
+      "figures": [
+        {
+          "path": "results/revision/granulocyte_state_dotplot_main.png",
+          "x": 45,
+          "y": 185,
+          "w": 1190,
+          "h": 425
+        }
+      ],
+      "texts": [
+        {
+          "text": "The source study reported Gra-Cut heterogeneity (Vial et al., 2025).",
+          "x": 65,
+          "y": 625,
+          "w": 1150,
+          "h": 35,
+          "size": 24,
+          "bold": false,
+          "color": "#164678"
+        },
+        {
+          "text": "Dot size: detected fraction. Color: expression scaled within each gene.",
+          "x": 65,
+          "y": 665,
+          "w": 1150,
+          "h": 35,
+          "size": 22,
+          "bold": false,
+          "color": "#164678"
+        }
+      ]
+    },
+    {
+      "title": "Profile definition changes gene associations",
+      "seconds": 55,
+      "english": "Here is the additional test. In day-seven cells, Nim-B-two and the cuticle gene have a pooled Spearman correlation of minus point four zero. It weakens to minus point zero five after profile adjustment. Because clustering used expression data, I repeated it without the four tested genes. The adjusted coefficient is then minus point one nine. Attenuation remains, but its size depends on the profile definition. Depth-matched medians show the same general pattern. Therefore, pooled anticorrelation alone is insufficient evidence for a regulatory trade-off within cells.",
+      "chinese": "这是新增自己的探索问题，不把论文已知的Gra-Cut再称新发现。比较4对免疫/cuticle基因的总体Spearman、G1/G2内Spearman，以及对每个基因秩扣除profile均值后残差的Pearson。状态来自同一表达数据，因此是描述性条件化，不能证明因果或基因调控；CP10K闭合和零值也会影响相关性。 排除4个被检验基因后聚类，NimB2-cuticle调整系数为−.189，调整幅度取决于profile定义；全细胞ARI.850，Day7内ARI.717。主图展示2个代表pair，完整4pair及群内/深度结果在报告和CSV。",
+      "texts": [
+        {
+          "text": "Day 7, n = 2,554. Pooled ranks and two profile-adjustment choices.",
+          "x": 65,
+          "y": 190,
+          "w": 1150,
+          "h": 55,
+          "size": 27,
+          "bold": false,
+          "color": "#164678"
+        },
+        {
+          "text": "NimB2 with Cuticle: −0.396 pooled, −0.053 adjusted, −0.189 after gene exclusion.",
+          "x": 65,
+          "y": 645,
+          "w": 1150,
+          "h": 50,
+          "size": 25,
+          "bold": true,
+          "color": "#164678"
+        }
+      ],
+      "charts": [
+        {
+          "type": "bar",
+          "config": {
+            "position": {
+              "left": 65,
+              "top": 255,
+              "width": 1150,
+              "height": 355
+            },
+            "categories": [
+              "NimB2 with Cuticle",
+              "LRIM16 with Cuticle"
+            ],
+            "series": [
+              {
+                "name": "Pooled",
+                "values": [
+                  -0.3960037860980871,
+                  -0.19789432958000458
+                ],
+                "fill": "#7A8791"
+              },
+              {
+                "name": "Original profiles",
+                "values": [
+                  -0.05272407052373968,
+                  0.02220967848662482
+                ],
+                "fill": "#187F89"
+              },
+              {
+                "name": "4 genes excluded",
+                "values": [
+                  -0.188630207483882,
+                  -0.09651292469679021
+                ],
+                "fill": "#DC813A"
+              }
+            ],
+            "hasLegend": true,
+            "legend": {
+              "position": "bottom",
+              "textStyle": {
+                "fontSize": 23,
+                "fill": "#164678"
+              }
+            },
+            "barOptions": {
+              "direction": "bar",
+              "grouping": "clustered",
+              "gapWidth": 85
+            },
+            "yAxis": {
+              "min": -0.5,
+              "max": 0.1,
+              "majorUnit": 0.1,
+              "title": "Association coefficient",
+              "textStyle": {
+                "fontSize": 22,
+                "fill": "#164678"
+              },
+              "majorGridlines": {
+                "fill": "#E0E5EA",
+                "width": 1
+              },
+              "numberFormatCode": "0.0"
+            },
+            "xAxis": {
+              "position": "left",
+              "tickLabelPosition": "low",
+              "textStyle": {
+                "fontSize": 24,
+                "fill": "#164678"
+              }
+            },
+            "dataLabels": {
+              "showValue": true,
+              "position": "outEnd",
+              "numberFormatCode": "0.00",
+              "textStyle": {
+                "fontSize": 22,
+                "fill": "#164678"
+              }
+            },
+            "chartFill": "none",
+            "plotAreaFill": "none"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Conclusions and next experiment",
+      "seconds": 30,
+      "english": "The project shows that cellular mixtures matter for average expression and for gene associations. The main additional result is that immune–cuticle anticorrelation becomes much weaker after accounting for expression profiles. Independent pools and targeted RNA imaging can test whether this pattern recurs and what the transcripts represent.",
+      "chinese": "自己的贡献是定量比较混合后的相关性与群内/调整后的相关性，并做分子深度敏感性检查。已知Gra-Cut不是本项目首次发现。没有证明细胞内调控trade-off；下一步独立pool和RNA成像。",
+      "texts": [
+        {
+          "text": "",
+          "x": 70,
+          "y": 220,
+          "w": 1130,
+          "h": 390,
+          "size": 34,
+          "space": 30,
+          "bullets": [
+            "Cell mixtures influence immune expression contrasts.",
+            "Immune–cuticle anticorrelation depends on profile definition.",
+            "Independent pools and RNA imaging can test these associations."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Backup  Analysis methods",
+      "seconds": 0,
+      "english": "The scientific pipeline includes expression effects, source reference labels, focused granulocyte clustering and molecular sensitivity. These are descriptive analyses.",
+      "chinese": "方法备份。MA和同state meanCP10K的尺度不同；参数见protocol文件。",
+      "backup": true,
+      "tables": [
+        {
+          "x": 65,
+          "y": 210,
+          "w": 1150,
+          "h": 360,
+          "widths": [
+            320,
+            830
+          ],
+          "size": 27,
+          "values": [
+            [
+              "Analysis",
+              "Implementation"
+            ],
+            [
+              "Expression landscape",
+              "Summed-count CPM effects and mean-abundance MA plots"
+            ],
+            [
+              "Granulocyte states",
+              "1,495 HVGs, 20 PCs, 15 neighbors, Leiden 0.4, seed 42"
+            ],
+            [
+              "Depth matching",
+              "Exact 1,000 UMI per cell, five draws, fixed original labels"
+            ],
+            [
+              "Inference",
+              "Observed-library effects and hypotheses, without temporal p values"
+            ]
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "No day integration, regression, or inferred cellular trajectory.",
+          "x": 65,
+          "y": 625,
+          "w": 1150,
+          "h": 50,
+          "size": 27,
+          "bold": true,
+          "color": "#164678"
+        }
+      ]
+    },
+    {
+      "title": "Backup  Cluster membership and sensitivity",
+      "seconds": 0,
+      "english": "No primary cluster has cells from both days. ARI checks show operational consistency, not validated cell states.",
+      "chinese": "聚类完全与day/library重合。ARI不是生物学重复。1000UMI重建图只做1次，固定标签的基因检查做5次。",
+      "backup": true,
+      "tables": [
+        {
+          "x": 65,
+          "y": 220,
+          "w": 535,
+          "h": 250,
+          "widths": [
+            175,
+            180,
+            180
+          ],
+          "size": 27,
+          "values": [
+            [
+              "Cluster",
+              "Day 2",
+              "Day 7"
+            ],
+            [
+              "G0",
+              "1,129",
+              "0"
+            ],
+            [
+              "G1",
+              "0",
+              "1,464"
+            ],
+            [
+              "G2",
+              "0",
+              "1,090"
+            ]
+          ]
+        },
+        {
+          "x": 640,
+          "y": 220,
+          "w": 575,
+          "h": 300,
+          "widths": [
+            395,
+            180
+          ],
+          "size": 26,
+          "values": [
+            [
+              "Comparison",
+              "ARI"
+            ],
+            [
+              "Resolution 0.3",
+              "0.967"
+            ],
+            [
+              "Resolution 0.5",
+              "0.968"
+            ],
+            [
+              "Seed 17",
+              "0.977"
+            ],
+            [
+              "1,000 UMI graph refit",
+              "0.796"
+            ]
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "Common-state coverage is 0% at both days. Temporal state standardization is not estimable.",
+          "x": 65,
+          "y": 600,
+          "w": 1150,
+          "h": 70,
+          "size": 28,
+          "bold": true,
+          "color": "#164678"
+        }
+      ]
+    },
+    {
+      "title": "Backup  MA plots and biological replication",
+      "seconds": 0,
+      "english": "A conventional volcano plot combines an effect with a significance measure. One pool per day does not identify between-pool variation in a time effect. An MA plot displays effect and abundance without inventing that axis.",
+      "chinese": "为什么没有火山图：缺少可推广到独立样本的时间p值。换Wilcoxon、t test、DESeq2或memento不解决同一pool细胞相关性与day/library混淆。",
+      "backup": true,
+      "texts": [
+        {
+          "text": "",
+          "x": 70,
+          "y": 225,
+          "w": 1130,
+          "h": 360,
+          "size": 33,
+          "space": 28,
+          "bullets": [
+            "A volcano significance axis needs defensible p values.",
+            "Cells share one pooled library per condition.",
+            "The MA plot shows expression effects and abundance without a significance claim."
+          ]
+        }
+      ],
+      "sources": "Vial et al. (2025), doi:10.1016/j.xgen.2025.100924. GSE281673. Own reanalysis: scripts23_cell_states.py and24_expression_landscape.py; underlying tables in results/revision/.\nZimmerman et al.2021 https://doi.org/10.1038/s41467-021-21038-1\nDESeq2 documentation https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html"
+    },
+    {
+      "title": "Backup  Profile effects and molecular depth",
+      "seconds": 0,
+      "english": "To check sensitivity to per-cell molecule counts, I sampled exactly one thousand UMIs from every granulocyte, using five seeds and the original group assignments. The four displayed directions remain the same in all five draws. G-two retains lower LRIM-sixteen and Nim-B-two, and higher cuticle-associated transcripts than G-one. All cells qualify, so the comparison uses the same cell set. The result is technically persistent heterogeneity within this library. It still needs independent pools and targeted imaging to determine what these profiles represent biologically.",
+      "chinese": "新same-library结果：图是Day7 G2/G1、线性平均每细胞CP10K加1log2比值。每个合格细胞精确抽1000UMI，5个种子，固定原state；全部3683细胞均合格。4个方向5/5保留。它排除部分测深解释但不排除ambient/coisolation/样本条件，不能升级为已确认免疫亚型。",
+      "texts": [
+        {
+          "text": "Day 7 only. Mean CP10K in G2 compared with G1 in the same library.",
+          "x": 65,
+          "y": 187,
+          "w": 1150,
+          "h": 50,
+          "size": 27,
+          "bold": false,
+          "color": "#164678"
+        },
+        {
+          "text": "All four directions persist in 5/5 draws at exactly 1,000 UMIs per cell.",
+          "x": 65,
+          "y": 642,
+          "w": 1150,
+          "h": 55,
+          "size": 26,
+          "bold": true,
+          "color": "#164678"
+        }
+      ],
+      "charts": [
+        {
+          "type": "bar",
+          "config": {
+            "position": {
+              "left": 65,
+              "top": 240,
+              "width": 1150,
+              "height": 370
+            },
+            "categories": [
+              "Cuticle AAEL015163",
+              "CPLCA3",
+              "LRIM16",
+              "NimB2"
+            ],
+            "series": [
+              {
+                "name": "Original",
+                "values": [
+                  4.453265945395755,
+                  3.860014017037853,
+                  -0.7389719405791699,
+                  -1.2156983290209284
+                ],
+                "fill": "#7A8791"
+              },
+              {
+                "name": "1,000 UMI median",
+                "values": [
+                  4.444219677678163,
+                  3.832009990818132,
+                  -0.7478701106541913,
+                  -1.2163397590558036
+                ],
+                "fill": "#187F89"
+              }
+            ],
+            "hasLegend": true,
+            "legend": {
+              "position": "bottom",
+              "textStyle": {
+                "fontSize": 23,
+                "fill": "#164678"
+              }
+            },
+            "barOptions": {
+              "direction": "bar",
+              "grouping": "clustered",
+              "gapWidth": 85
+            },
+            "yAxis": {
+              "min": -2,
+              "max": 6,
+              "majorUnit": 2,
+              "title": "log2[(G2 mean + 1)/(G1 mean + 1)]",
+              "textStyle": {
+                "fontSize": 22,
+                "fill": "#164678"
+              },
+              "majorGridlines": {
+                "fill": "#E0E5EA",
+                "width": 1
+              }
+            },
+            "xAxis": {
+              "position": "left",
+              "tickLabelPosition": "low",
+              "textStyle": {
+                "fontSize": 25,
+                "fill": "#164678"
+              }
+            },
+            "dataLabels": {
+              "showValue": true,
+              "position": "outEnd",
+              "numberFormatCode": "0.00",
+              "textStyle": {
+                "fontSize": 22,
+                "fill": "#164678"
+              }
+            },
+            "chartFill": "none",
+            "plotAreaFill": "none"
+          }
+        }
+      ],
+      "backup": true
+    },
+    {
+      "title": "Backup  Exploratory immune candidate screen",
+      "seconds": 0,
+      "english": "Nine genes pass exploratory effect, detection, annotation and depth rules in the common fat-body compartment. They are not FDR-significant temporal DEGs.",
+      "chinese": "603→151→22→17→9。post-midterm规则不是预注册。LRIM16不是9个之一，部分技术门槛未通过。",
+      "backup": true,
+      "tables": [
+        {
+          "x": 65,
+          "y": 205,
+          "w": 1150,
+          "h": 400,
+          "widths": [
+            650,
+            250,
+            250
+          ],
+          "size": 25,
+          "values": [
+            [
+              "Candidate",
+              "Observed",
+              "Fixed mixture"
+            ],
+            [
+              "LYSC4 (AAEL017132)",
+              "-1.05",
+              "-1.31"
+            ],
+            [
+              "VLG-1 (AAEL000200)",
+              "+1.29",
+              "+1.14"
+            ],
+            [
+              "NimB2 (AAEL019650)",
+              "+1.26",
+              "+0.45"
+            ],
+            [
+              "SRPN20 (AAEL002720)",
+              "-0.72",
+              "-0.87"
+            ],
+            [
+              "LRIM8 (AAEL001420)",
+              "+0.82",
+              "+0.71"
+            ],
+            [
+              "LRIM (AAEL007778)",
+              "+0.76",
+              "+0.57"
+            ],
+            [
+              "APG18A (AAEL013063)",
+              "-0.75",
+              "-0.75"
+            ],
+            [
+              "LRIM9 (AAEL001414)",
+              "+0.74",
+              "+0.55"
+            ],
+            [
+              "GRRP (AAEL017536)",
+              "-0.35",
+              "-0.57"
+            ]
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "603 source members. Nine exploratory candidates, without biological FDR.",
+          "x": 65,
+          "y": 640,
+          "w": 1150,
+          "h": 50,
+          "size": 26,
+          "bold": true,
+          "color": "#164678"
+        }
+      ]
+    },
+    {
+      "title": "Backup  Independent earlier gut context",
+      "seconds": 0,
+      "english": "The independent Hixson bulk data provide earlier gut context only. They end at48hours, and do not validate day7 fat-body or granulocyte findings.",
+      "chinese": "糖喂/4–6/24/48h鸡血bulk gut TPM汇总与本数据不同时间、组织、血源、测量方式。不是Day7验证。",
+      "backup": true,
+      "figures": [
+        {
+          "path": "results/external/external_context_summary.png",
+          "x": 65,
+          "y": 190,
+          "w": 1150,
+          "h": 420
+        }
+      ],
+      "texts": [
+        {
+          "text": "Different tissue, assay, blood source and time window. No day 7.",
+          "x": 65,
+          "y": 640,
+          "w": 1150,
+          "h": 45,
+          "size": 27,
+          "bold": true,
+          "color": "#164678"
+        }
+      ],
+      "sources": "Vial et al. (2025), doi:10.1016/j.xgen.2025.100924. GSE281673. Own reanalysis: scripts23_cell_states.py and24_expression_landscape.py; underlying tables in results/revision/.\nHixson et al.2022 https://doi.org/10.7554/eLife.76132"
+    },
+    {
+      "title": "Backup  Gene expression distributions",
+      "seconds": 0,
+      "backup": true,
+      "english": "These violin plots retain every day-seven G1 and G2 cell, including zeros and tails. White points mark medians and black bars show interquartile ranges. Separate panels use their own vertical scales.",
+      "chinese": "常规单细胞violin图，Day7同文库G1/G2，log1pCP10K。白点中位数黑条IQR，不同基因纵轴范围不同。无显著性括号。",
+      "figures": [
+        {
+          "path": "results/revision/granulocyte_day7_gene_violins.png",
+          "x": 55,
+          "y": 190,
+          "w": 1170,
+          "h": 425
+        }
+      ],
+      "texts": [
+        {
+          "text": "Day 7 G1/G2. White points: medians. Black bars: IQR. Separate gene axes.",
+          "x": 65,
+          "y": 640,
+          "w": 1150,
+          "h": 50,
+          "size": 25,
+          "bold": false,
+          "color": "#164678"
+        }
+      ]
+    },
+    {
+      "title": "Backup  References",
+      "seconds": 0,
+      "english": "Primary sources, methods and public data.",
+      "chinese": "数据和方法来源；完整引用与下载hash在报告和provenance中。",
+      "backup": true,
+      "texts": [
+        {
+          "text": "Vial et al. 2025  Cell Genomics 5:100924",
+          "x": 70,
+          "y": 205,
+          "w": 1130,
+          "h": 38,
+          "size": 27,
+          "bold": true,
+          "color": "#164678"
+        },
+        {
+          "text": "doi.org/10.1016/j.xgen.2025.100924   GSE281673",
+          "x": 70,
+          "y": 246,
+          "w": 1130,
+          "h": 35,
+          "size": 24,
+          "bold": false,
+          "color": "#164678"
+        },
+        {
+          "text": "Wolf et al. 2018  Scanpy",
+          "x": 70,
+          "y": 300,
+          "w": 1130,
+          "h": 35,
+          "size": 27,
+          "bold": true,
+          "color": "#164678"
+        },
+        {
+          "text": "doi.org/10.1186/s13059-017-1382-0",
+          "x": 70,
+          "y": 339,
+          "w": 1130,
+          "h": 35,
+          "size": 24,
+          "bold": false,
+          "color": "#164678"
+        },
+        {
+          "text": "Traag et al. 2019  Leiden clustering",
+          "x": 70,
+          "y": 394,
+          "w": 1130,
+          "h": 35,
+          "size": 27,
+          "bold": true,
+          "color": "#164678"
+        },
+        {
+          "text": "doi.org/10.1038/s41598-019-41695-z",
+          "x": 70,
+          "y": 433,
+          "w": 1130,
+          "h": 35,
+          "size": 24,
+          "bold": false,
+          "color": "#164678"
+        },
+        {
+          "text": "Zimmerman et al. 2021   Squair et al. 2021",
+          "x": 70,
+          "y": 488,
+          "w": 1130,
+          "h": 35,
+          "size": 27,
+          "bold": true,
+          "color": "#164678"
+        },
+        {
+          "text": "doi.org/10.1038/s41467-021-21038-1   doi.org/10.1038/s41467-021-25960-2",
+          "x": 70,
+          "y": 527,
+          "w": 1130,
+          "h": 35,
+          "size": 23,
+          "bold": false,
+          "color": "#164678"
+        },
+        {
+          "text": "Hixson et al. 2022   doi.org/10.7554/eLife.76132",
+          "x": 70,
+          "y": 585,
+          "w": 1130,
+          "h": 38,
+          "size": 26,
+          "bold": false,
+          "color": "#164678"
+        }
+      ]
+    }
+  ]
+}

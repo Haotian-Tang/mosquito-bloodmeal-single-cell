@@ -1,0 +1,83 @@
+{
+  "scope": "Eleven author reference types with at least 100 cells on each day",
+  "units": "Linear mean per-cell host CP10K",
+  "formula": "delta = sum((p7-p2)*(mu7+mu2)/2) + sum((p7+p2)*(mu7-mu2)/2)",
+  "day2": {
+    "cells": 13233,
+    "granulocytes": 1129,
+    "granulocyte_percent": 8.53170105040429
+  },
+  "day7": {
+    "cells": 13915,
+    "granulocytes": 2554,
+    "granulocyte_percent": 18.35429392741645
+  },
+  "genes": [
+    {
+      "gene_id": "AAEL019650",
+      "label": "NimB2",
+      "observed_day2": 2.478851993823206,
+      "observed_day7": 7.345382555428134,
+      "fixed_day2": 3.800940213717902,
+      "fixed_day7": 5.579175376442565,
+      "observed_change": 4.866530561604927,
+      "mixture": 3.0882953988802644,
+      "within": 1.7782351627246629,
+      "depth": [
+        {
+          "target": 500,
+          "composition_component": 3.0618857794350416,
+          "within_type_component": 1.775479180276042,
+          "observed_log2_ratio": 1.260830367821988,
+          "standardized_log2_ratio": 0.4595783578871549
+        },
+        {
+          "target": 1000,
+          "composition_component": 3.0994987634753404,
+          "within_type_component": 1.815747026878375,
+          "observed_log2_ratio": 1.2724486589980883,
+          "standardized_log2_ratio": 0.4659529182560275
+        }
+      ]
+    },
+    {
+      "gene_id": "AAEL000200",
+      "label": "VLG-1",
+      "observed_day2": 2.017708636937443,
+      "observed_day7": 6.396871923478691,
+      "fixed_day2": 2.1452137006936716,
+      "fixed_day7": 5.918400341573209,
+      "observed_change": 4.379163286541248,
+      "mixture": 0.6059766456617114,
+      "within": 3.773186640879537,
+      "depth": [
+        {
+          "target": 500,
+          "composition_component": 0.6618217513541007,
+          "within_type_component": 3.767102345159848,
+          "observed_log2_ratio": 1.2967295970784891,
+          "standardized_log2_ratio": 1.1322152955147022
+        },
+        {
+          "target": 1000,
+          "composition_component": 0.6027756888133589,
+          "within_type_component": 3.796150115768832,
+          "observed_log2_ratio": 1.2908419099582815,
+          "standardized_log2_ratio": 1.142774585304952
+        }
+      ]
+    }
+  ],
+  "biological_pvalues": false,
+  "caveats": [
+    "Captured composition, not absolute tissue cell numbers",
+    "Relative expression, not absolute mRNA per cell",
+    "Within-type term may include unmeasured substate mixtures and library differences",
+    "One pooled library per tissue and day; no unfed control"
+  ],
+  "source_hashes": {
+    "results/tables/fatbody_composition_state_decomposition.csv.gz": "d56a8d8ed47fda2bb64078d3c9b24aadb0b34bc06af3803855580705907c214c",
+    "results/tables/extension_scope_coverage.csv": "103c44a2aafb2fcf4ba35c4e6b77585eddd15260fa7daadcb6a7be3a4832029c",
+    "results/tables/extension_exact_depth_draws.csv.gz": "3e55a87766abe6f9df39a11a13e7df3bc1e086528dbe0a4e61b7cceeccc553fb"
+  }
+}

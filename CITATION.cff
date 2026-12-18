@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this project when reusing its code or analysis. Cite the original study and GEO accession for source data."
+type: software
+title: "Mosquito bloodmeal single-cell analysis: captured composition and within-type RNA expression"
+authors:
+  - family-names: Tang
+    given-names: Haotian
+version: 1.0.0
+date-released: 2026-12-18
+repository-code: "https://github.com/Haotian-Tang/mosquito-bloodmeal-single-cell"
+url: "https://github.com/Haotian-Tang/mosquito-bloodmeal-single-cell"
+abstract: "Course-project reanalysis of GSE281673, comparing observed and standardized cell mixtures using linear per-cell CP10K. Includes code, frozen report inputs and figure reproduction."
+keywords:
+  - single-cell RNA-seq
+  - Aedes aegypti
+  - cell composition
+  - reproducibility

@@ -1,0 +1,29 @@
+{
+  "scope": "Post-exploration follow-up to the primary numeric states, not preregistered",
+  "state_common_scope": "Require >=30 captured cells in each state at both days; zero common-state coverage means no temporal state-mixture estimate",
+  "missing_state_rule": "Do not replace an unobserved state expression mean by zero or extrapolate cross-day identity",
+  "same_library_contrast": "G2 versus G1 among Day7 cells only; descriptive, no between-library inference",
+  "same_library_panel": [
+    "AAEL017132",
+    "AAEL000200",
+    "AAEL008658",
+    "AAEL019650",
+    "AAEL015163",
+    "AAEL001704"
+  ],
+  "display_panel": [
+    "AAEL006138",
+    "AAEL010434",
+    "AAEL015163",
+    "AAEL001704",
+    "AAEL017132",
+    "AAEL000200",
+    "AAEL008658",
+    "AAEL019650"
+  ],
+  "display_selection": "Vitellogenin/cuticle-associated transcripts identified after inspecting state markers, plus the previous immune panel and published NimB2 reference marker. This display is not independent validation.",
+  "depth": "Exact 1000-UMI joint marginal of six selected counts and all other host counts as one remainder category, five seeds17/29/43/71/101; fixed original state labels",
+  "technical_draw_relation": "New selected-panel draws are not claimed to reproduce the full-matrix sampling bitstream",
+  "inference": false,
+  "claim": "No new subtype, cell transition, validated state or diagnosis of ambient RNA/co-isolation"
+}

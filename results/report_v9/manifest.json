@@ -1,0 +1,114 @@
+{
+  "purpose": "Five print figures for the current composition-versus-within-type report",
+  "print_width_inches": 6.7,
+  "png_dpi": 300,
+  "new_analysis_performed": false,
+  "p_values_or_biological_CIs_added": false,
+  "minimum_native_text_font_points": 10.0,
+  "source_accounting_identity_checks": "PASS for all eleven fat-body types and six midgut types",
+  "atlas_replot": "Same saved coordinates and source labels; nine-group legend and selected granulocyte callouts for print readability; no embedding or annotation change.",
+  "figures": [
+    {
+      "number": 1,
+      "key": "design",
+      "png": "results/report_v9/figure1_experimental_design.png",
+      "svg": "results/report_v9/figure1_experimental_design.svg",
+      "size_inches": [
+        6.7,
+        3.65
+      ],
+      "minimum_font_points": 10.0,
+      "caption": "Figure 1. Source experiment and sampling unit. At days 2 and 7 after an artificial rabbit erythrocyte meal, seven female mosquitoes supplied paired midgut and abdominal fat-body preparations. Tissues were pooled separately, producing four separate libraries but only one pool per tissue and day. Numbers beside tubes are author-retained cells after quality control. The feeder is a generic illustration rather than an exact reconstruction of Hemotek hardware; feeder mosquitoes do not represent additional sampled individuals. Both endpoints follow feeding, and no unfed control was included."
+    },
+    {
+      "number": 2,
+      "key": "atlas",
+      "png": "results/report_v9/figure2_fatbody_atlas_composition.png",
+      "svg": "results/report_v9/figure2_fatbody_atlas_composition.svg",
+      "size_inches": [
+        6.7,
+        4.6
+      ],
+      "minimum_font_points": 10.0,
+      "caption": "Figure 2. Full fat-body atlas and restricted composition comparison. (A) All 27,726 retained cells at their saved, unintegrated UMAP coordinates. Sixteen author labels are grouped into nine display classes; orange outlines emphasize granulocytes and are not statistical or classification boundaries. The left region is predominantly day 7 and the right day 2, with one day-2 oenocyte in the left region. Day and library effects cannot be separated. (B) Granulocyte fractions within eleven reference types represented by at least 100 cells on each day: 1,129/13,233 and 2,554/13,915. These are captured fractions, not absolute tissue cell numbers."
+    },
+    {
+      "number": 3,
+      "key": "profiles",
+      "png": "results/report_v9/figure3_within_type_expression.png",
+      "svg": "results/report_v9/figure3_within_type_expression.svg",
+      "size_inches": [
+        6.7,
+        3.35
+      ],
+      "minimum_font_points": 10.5,
+      "caption": "Figure 3. Expression within selected fat-body reference types. Bars show linear mean per-cell host CP10K, including cells with zero detected counts, for NimB2 and VLG-1 in granulocytes and trophocytes 1 and 2. The gene panels have different horizontal scales. These three types are displayed for clarity; all eleven shared types enter the accounting. Means describe one pooled library per day and do not establish independent biological replication or significant temporal differential expression."
+    },
+    {
+      "number": 4,
+      "key": "components",
+      "png": "results/report_v9/figure4_expression_components.png",
+      "svg": "results/report_v9/figure4_expression_components.svg",
+      "size_inches": [
+        6.7,
+        3.65
+      ],
+      "minimum_font_points": 10.5,
+      "caption": "Figure 4. Similar total increases have different components. (A) NimB2 mean CP10K under the captured mixture and under common type proportions. Each type receives its average proportion across days, so both endpoints are reweighted. (B) The observed day-7 minus day-2 difference is exactly the sum of the symmetric mixture term C and within-type term W: NimB2, 3.09 + 1.78 = 4.87; VLG-1, 0.61 + 3.77 = 4.38. All eleven original reference types contribute to the linear-mean calculation, not granulocytes alone. These are descriptive accounting terms, not causal effects; within-type changes may contain unresolved substate and library differences. Values are rounded; components are calculated using full-precision estimates."
+    },
+    {
+      "number": 5,
+      "key": "digestion",
+      "png": "results/report_v9/figure5_midgut_lipase1.png",
+      "svg": "results/report_v9/figure5_midgut_lipase1.svg",
+      "size_inches": [
+        6.7,
+        4.35
+      ],
+      "minimum_font_points": 10.5,
+      "caption": "Figure 5. A digestive comparator in the midgut. (A) Lipase1 mean CP10K falls from 11.38195 to 0.01143 under observed mixtures and from 11.15515 to 0.01176 under common type proportions. (B) Type-specific means across the six shared reference types (6,876 day-2 and 6,497 day-7 cells). EC, enterocyte; EE, enteroendocrine; ISC/EB, intestinal stem cell/enteroblast; Muscle 1, visceral muscle cell 1. The total change of \u221211.37 comprises a small net mixture term C = \u22120.23 and W = \u221211.14 CP10K. Relative RNA is measured, not lipase protein or enzyme activity, and the comparison does not establish a causal time response. Values are rounded; components are calculated using full-precision estimates."
+    }
+  ],
+  "source_files": [
+    {
+      "path": "assets/feedback_v7/large_cup_three_feeding.png",
+      "sha256": "046241c10993c4ad81c36ddcd6e5cc57dc80871245da8073eea1547a4f93e192"
+    },
+    {
+      "path": "assets/feedback_v7/pool_7_females.png",
+      "sha256": "35d6f480beeb89cb2f39e6f7c220e7ed846158fb004e3164982b5e85a9ef4bae"
+    },
+    {
+      "path": "provenance/evidence_v5_data.json",
+      "sha256": "dcd3741c17b762b7ed37911c5fa59b10df55fa1a038604095d93f011ca51b4b6"
+    },
+    {
+      "path": "provenance/story_v3_data.json",
+      "sha256": "aa49245b48bd410b2c80bd2d85ea18f30bc0ae4f74d0f40069a8534b8c474c43"
+    },
+    {
+      "path": "provenance/digestion_v6_data.json",
+      "sha256": "08d786540c621cd0d26d0af612a4561839e03430f404c054ab0372abc58a18eb"
+    },
+    {
+      "path": "provenance/atlas_v7_data.json",
+      "sha256": "76660b4571b4cfe389c024608efe1c21e0470016a4150b1ff8e5c8fcfe455462"
+    },
+    {
+      "path": "provenance/atlas_v8_label_audit.json",
+      "sha256": "45837ed04fe734c431cea9df5166a013d1fd151c1e9eb559d74f72970a2269fa"
+    },
+    {
+      "path": "results/evidence_v7/fatbody_all_cells_umap.csv.gz",
+      "sha256": "96c36e6560533f305bf5ba5575e6502d9a9fe23739fb33fcb9b6fa863dd58e67"
+    },
+    {
+      "path": "results/evidence_v5/all_11_type_accounting.csv",
+      "sha256": "12eff79521b5ca6600c26ba0819d74b5a3cd6a02ec81538241a4e347f231b3c9"
+    },
+    {
+      "path": "results/evidence_v6/lipase1_six_type_accounting.csv",
+      "sha256": "13879a66b0b5fab49e4c73b7ee470654058aa716ddfc54461cfd06d014b17507"
+    }
+  ]
+}

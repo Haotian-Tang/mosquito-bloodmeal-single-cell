@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500" fill="none">
+  <title>Artificial membrane blood feeding</title>
+  <desc>Original schematic icon of a blood reservoir with a lower membrane and a mosquito feeding from beneath. No live animal is depicted.</desc>
+  <g stroke="#164678" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M169 76H431V215Q431 240 407 240H193Q169 240 169 215Z" fill="#EDF2F4" stroke-width="5"/>
+    <path d="M187 96H413V209Q413 224 398 224H202Q187 224 187 209Z" fill="#F8FAFB" stroke="#97BDC5" stroke-width="3"/>
+    <path d="M187 128H413V209Q413 224 398 224H202Q187 224 187 209Z" fill="#E6A1A0" stroke="none"/>
+    <path d="M187 128Q244 137 300 128T413 128" stroke="#CA6263" stroke-width="3"/>
+    <g fill="#C75B5E" stroke="#EAB4B0" stroke-width="3">
+      <ellipse cx="224" cy="157" rx="16" ry="9" transform="rotate(-20 224 157)"/>
+      <ellipse cx="283" cy="178" rx="17" ry="10" transform="rotate(24 283 178)"/>
+      <ellipse cx="354" cy="154" rx="17" ry="9" transform="rotate(-12 354 154)"/>
+      <ellipse cx="379" cy="199" rx="15" ry="9" transform="rotate(20 379 199)"/>
+      <ellipse cx="225" cy="205" rx="15" ry="8" transform="rotate(-5 225 205)"/>
+      <ellipse cx="326" cy="210" rx="15" ry="8" transform="rotate(-22 326 210)"/>
+    </g>
+    <path d="M155 69Q155 62 162 62H438Q445 62 445 69V84H155Z" fill="#187F89" stroke-width="4"/>
+    <path d="M166 243H434" stroke="#164678" stroke-width="11"/>
+    <path d="M167 250H433" stroke="#DC813A" stroke-width="6"/>
+    <path d="M203 92V112" stroke="white" stroke-width="5"/>
+    <g stroke-width="4">
+      <path d="M291 335 247 369 165 396M308 340 292 398 243 457M321 341 375 391 437 452M321 332 414 354 490 393"/>
+      <path d="M312 327C341 287 398 267 435 279C445 286 422 305 402 313C371 327 338 337 315 337Z" fill="#E0EDF1" stroke-width="3"/>
+      <path d="M321 333C352 338 388 354 429 372L456 379Q436 389 415 381L329 354Z" fill="#164678" stroke-width="3"/>
+      <path d="m355 345-6 14m29-4-6 15m29-6-6 15m29-4-5 12" stroke="#EDF2F4" stroke-width="3"/>
+      <ellipse cx="307" cy="329" rx="24" ry="19" transform="rotate(24 307 329)" fill="#164678"/>
+      <path d="M296 318 284 309" stroke-width="8"/>
+      <ellipse cx="277" cy="302" rx="12" ry="13" transform="rotate(-20 277 302)" fill="#164678" stroke-width="3"/>
+      <circle cx="273" cy="298" r="3.8" fill="#CDE7E8" stroke="none"/>
+      <path d="M270 291 255 251" stroke-width="3"/>
+      <path d="m278 290 5-19m-14 22-14-11" stroke-width="2.5"/>
+      <path d="M299 318 313 323" stroke="#187F89" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

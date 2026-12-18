@@ -1,0 +1,145 @@
+{
+  "units": "Linear mean per-cell host CP10K",
+  "scope": "11 common author reference types",
+  "displayed_type_count": 3,
+  "displayed_types": [
+    {
+      "cell_type": "Hemocyte_Granulocyte",
+      "label": "Granulocytes",
+      "role": "Immune cells"
+    },
+    {
+      "cell_type": "Trophocyte_1",
+      "label": "Trophocyte 1",
+      "role": "Nutrient handling"
+    },
+    {
+      "cell_type": "Trophocyte_2",
+      "label": "Trophocyte 2",
+      "role": "Nutrient handling"
+    }
+  ],
+  "selection_reason": "Granulocytes are the highlighted immune type; trophocytes 1 and 2 are abundant nutrient-associated reference types. All eleven types remain in accounting.",
+  "midpoint_granulocyte_proportion": 0.1344299748891037,
+  "fixed_weights": "For EACH reference type, midpoint of day-2 and day-7 captured proportions. Not equal weights across types.",
+  "genes": [
+    {
+      "gene_id": "AAEL019650",
+      "label": "NimB2",
+      "observed_day2": 2.478851993823206,
+      "observed_day7": 7.345382555428134,
+      "fixed_day2": 3.800940213717902,
+      "fixed_day7": 5.579175376442565,
+      "observed_change": 4.866530561604927,
+      "mixture": 3.0882953988802644,
+      "within": 1.7782351627246629,
+      "depth": [
+        {
+          "target": 500,
+          "composition_component": 3.0618857794350416,
+          "within_type_component": 1.775479180276042,
+          "observed_log2_ratio": 1.260830367821988,
+          "standardized_log2_ratio": 0.4595783578871549
+        },
+        {
+          "target": 1000,
+          "composition_component": 3.0994987634753404,
+          "within_type_component": 1.815747026878375,
+          "observed_log2_ratio": 1.2724486589980883,
+          "standardized_log2_ratio": 0.4659529182560275
+        }
+      ],
+      "profiles": [
+        {
+          "cell_type": "Hemocyte_Granulocyte",
+          "label": "Granulocytes",
+          "role": "Immune cells",
+          "mean_day2": 26.45259195325945,
+          "mean_day7": 36.86180722814272,
+          "proportion_day2": 0.0853170105040429,
+          "proportion_day7": 0.1835429392741645
+        },
+        {
+          "cell_type": "Trophocyte_1",
+          "label": "Trophocyte 1",
+          "role": "Nutrient handling",
+          "mean_day2": 0.1890373980545942,
+          "mean_day7": 0.8479817430418007,
+          "proportion_day2": 0.479860953676415,
+          "proportion_day7": 0.1248293208767517
+        },
+        {
+          "cell_type": "Trophocyte_2",
+          "label": "Trophocyte 2",
+          "role": "Nutrient handling",
+          "mean_day2": 0.2271412820260013,
+          "mean_day7": 0.4437154077797684,
+          "proportion_day2": 0.1023199576815536,
+          "proportion_day7": 0.2271649299317283
+        }
+      ],
+      "day2_reference_within_change": 1.3341162036337904,
+      "day7_reference_within_change": 2.2223541218155365
+    },
+    {
+      "gene_id": "AAEL000200",
+      "label": "VLG-1",
+      "observed_day2": 2.017708636937443,
+      "observed_day7": 6.396871923478691,
+      "fixed_day2": 2.1452137006936716,
+      "fixed_day7": 5.918400341573209,
+      "observed_change": 4.379163286541248,
+      "mixture": 0.6059766456617114,
+      "within": 3.773186640879537,
+      "depth": [
+        {
+          "target": 500,
+          "composition_component": 0.6618217513541007,
+          "within_type_component": 3.767102345159848,
+          "observed_log2_ratio": 1.2967295970784891,
+          "standardized_log2_ratio": 1.1322152955147022
+        },
+        {
+          "target": 1000,
+          "composition_component": 0.6027756888133589,
+          "within_type_component": 3.796150115768832,
+          "observed_log2_ratio": 1.2908419099582815,
+          "standardized_log2_ratio": 1.142774585304952
+        }
+      ],
+      "profiles": [
+        {
+          "cell_type": "Hemocyte_Granulocyte",
+          "label": "Granulocytes",
+          "role": "Immune cells",
+          "mean_day2": 1.632691621564183,
+          "mean_day7": 4.125023836153916,
+          "proportion_day2": 0.0853170105040429,
+          "proportion_day7": 0.1835429392741645
+        },
+        {
+          "cell_type": "Trophocyte_1",
+          "label": "Trophocyte 1",
+          "role": "Nutrient handling",
+          "mean_day2": 1.9996558666737427,
+          "mean_day7": 5.15355209447083,
+          "proportion_day2": 0.479860953676415,
+          "proportion_day7": 0.1248293208767517
+        },
+        {
+          "cell_type": "Trophocyte_2",
+          "label": "Trophocyte 2",
+          "role": "Nutrient handling",
+          "mean_day2": 3.6568918430423207,
+          "mean_day7": 12.30718663043048,
+          "proportion_day2": 0.1023199576815536,
+          "proportion_day7": 0.2271649299317283
+        }
+      ],
+      "day2_reference_within_change": 3.422220122730281,
+      "day7_reference_within_change": 4.124153159028789
+    }
+  ],
+  "biological_pvalues": false,
+  "source_sha256": "a433f2f696101938e884e6f48e25db5e8dad5a04dd408b4fade0e09817b48ba1"
+}

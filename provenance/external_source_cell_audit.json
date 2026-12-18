@@ -1,0 +1,5 @@
+{
+  "reader": "independent openpyxl check against standard-library XLSX extraction",
+  "source_cells_checked": 16,
+  "all_values_match": true
+}

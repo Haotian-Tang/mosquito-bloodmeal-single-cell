@@ -1,0 +1,14 @@
+{
+  "independent_libraries_per_tissue_timepoint": 1,
+  "organs_pooled_per_library": 7,
+  "timepoints": [
+    2,
+    7
+  ],
+  "time_batch_confounded": true,
+  "paired_individuals": false,
+  "inferential_DE_enabled": false,
+  "raw_FASTQ_reprocessed": false,
+  "author_labels_used": true,
+  "author_whitelist_recovered_from_public_atlas": true
+}

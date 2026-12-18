@@ -1,0 +1,39 @@
+{
+  "source_publication": "https://doi.org/10.7554/eLife.76132",
+  "accessed_utc": "2026-11-29T12:49:12.180291+00:00",
+  "source_url_template": "https://cdn.elifesciences.org/articles/76132/",
+  "files": [
+    {
+      "path": "data/external/elife-76132-supp3-v2.xlsx",
+      "url": "https://cdn.elifesciences.org/articles/76132/elife-76132-supp3-v2.xlsx",
+      "sha256": "429c579f99167ac3705323601e0402c727e848b7cba51afd3af2bb701a3eeca8",
+      "bytes": 17619
+    },
+    {
+      "path": "data/external/elife-76132-supp4-v2.xlsx",
+      "url": "https://cdn.elifesciences.org/articles/76132/elife-76132-supp4-v2.xlsx",
+      "sha256": "51eb0f5ee263f369fbcd46f096740becbf30aa448e4567558c57dae7b9d038e6",
+      "bytes": 84245
+    },
+    {
+      "path": "data/external/elife-76132-supp5-v2.xlsx",
+      "url": "https://cdn.elifesciences.org/articles/76132/elife-76132-supp5-v2.xlsx",
+      "sha256": "e1fd485c9ed03bf542607bc07a0aad514945c27384c33e3cf3b8663d9c7e442f",
+      "bytes": 560532
+    },
+    {
+      "path": "data/external/elife-76132-supp6-v2.xlsx",
+      "url": "https://cdn.elifesciences.org/articles/76132/elife-76132-supp6-v2.xlsx",
+      "sha256": "9dede753f16f30c26f35a8d2e0ed73a14c091e5c31465b32688629075662b323",
+      "bytes": 49308
+    },
+    {
+      "path": "data/external/elife-76132-supp9-v2.xlsx",
+      "url": "https://cdn.elifesciences.org/articles/76132/elife-76132-supp9-v2.xlsx",
+      "sha256": "3401c4902c78d4829146e13dbf3e8de06e7e5fa73303e08c835e55aec2bc7bde",
+      "bytes": 12994
+    }
+  ],
+  "version": "final publication v2 supplementary workbooks",
+  "unused_archive": "Accepted-manuscript v1 archive was not used in analysis or included in delivery."
+}

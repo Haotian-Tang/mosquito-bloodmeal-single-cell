@@ -1,0 +1,12 @@
+{
+  "conclusion_bullets": [
+    "By day 7, midgut digestive genes such as Lipase 1 and CHYM show lower expression.",
+    "Immune genes change selectively: VLG-1 rises, while lysozyme falls across six fat-body cell types.",
+    "Day-7 granulocytes show distinct immune and cuticle RNA profiles. Mixing them can strengthen pooled gene anticorrelation."
+  ],
+  "english": "By day seven after feeding, selected digestive transcripts were lower than on day two. Immune-associated expression changed selectively: lysozyme decreased while VLG-1 increased. Day-seven granulocytes also showed contrasting immune-marker and cuticle-associated RNA profiles. Our added analysis shows that mixing these profiles can strengthen pooled gene anticorrelation, without establishing a regulatory tradeoff.",
+  "chinese": "吸血后第7天，所选消化相关转录本低于第2天。免疫相关表达有选择地变化：lysozyme降低、VLG-1升高。第7天粒细胞还存在免疫marker较高和cuticle相关RNA较高的不同表达特征。我们新增的分析显示，混合这些表达群会增强总体负相关，不能直接解释为基因相互抑制。",
+  "sequence": "8 content slides, visible References, visible Thank you, 7 hidden backups",
+  "planned_talk_seconds": 346,
+  "source": "Vial et al.2025 and own reanalysis"
+}

@@ -1,0 +1,466 @@
+{
+  "title": "Cell mixtures and immune expression after a mosquito bloodmeal",
+  "author": "Haotian Tang",
+  "subtitle": "Biology and Omics final project   8 December 2026",
+  "pages": [
+    [
+      [
+        "h1",
+        "Abstract"
+      ],
+      [
+        "p",
+        "A tissue-level immune signal can combine expression differences within cells and changes in the cells captured. I reanalyzed public Aedes aegypti single-cell data to examine how such mixtures affect expression effects and gene associations after a bloodmeal. The dataset contains 42,173 cells from four pooled libraries at days 2 and 7. Cross-type heatmaps and a transcriptome-wide MA plot show gene-specific immune-associated effects. Granulocyte reclustering recovers known cuticle-associated heterogeneity, while complete day/library segregation prevents a state-matched temporal comparison. The additional exploration concerns gene associations within the day-7 library. NimB2 and a cuticle-associated gene have a pooled Spearman correlation of −0.396, compared with −0.088 within one profile and −0.002 within the other. The profile-adjusted rank correlation is −0.053. Excluding the four tested genes from clustering gives an adjusted coefficient of −0.189, showing that attenuation depends on profile definition. Related pairs and depth-matched summaries show similar qualitative attenuation. This supports accounting for captured profiles before interpreting pooled anticorrelation as within-cell regulation. Independent pools and RNA imaging are needed to establish biological recurrence and transcript origin."
+      ],
+      [
+        "h1",
+        "Introduction"
+      ],
+      [
+        "p",
+        "A bloodmeal supplies nutrients for egg production in female Aedes aegypti, but it also changes the environment in which digestive and immune cells function. The midgut processes the meal, while the abdominal fat body supports metabolism, yolk production and systemic immune functions [1,2]. Understanding this response requires more than a list of genes that rise or fall. It matters which cells express them and whether a tissue average combines populations with different responses."
+      ],
+      [
+        "p",
+        "The fat-body preparation in the published single-cell atlas includes trophocytes and attached hemocytes, including granulocytes [1]. A change in captured granulocyte fraction can alter the tissue average of a hemocyte-associated transcript. Expression can also vary within the granulocyte reference population. These possibilities lead to different follow-up experiments: one concerns how many cells are present or recovered, while the other concerns transcription within a defined cellular population."
+      ],
+      [
+        "p",
+        "The atlas already describes a granulocyte population with increased cuticle transcripts and reduced granulocyte markers, termed Gra-Cut [1]. Recovering this heterogeneity is reanalysis. My additional question is whether mixing expression profiles makes an immune–cuticle gene association appear stronger than it is within those profiles. This connects the earlier tissue-composition analysis with a finer gene-association analysis. The goal is to identify which interpretations depend on captured mixtures and which associations remain useful hypotheses for follow-up, without assuming that an organ-wide effect or pooled correlation identifies a regulatory mechanism."
+      ],
+      [
+        "p",
+        "I use conventional single-cell displays to connect these scales: an effect heatmap across reference types, an MA plot of transcriptome-wide contrasts, a granulocyte UMAP and state-level expression dotplots. Molecular depth checks and alternative clustering settings test whether the interpretation depends strongly on technical choices. Because each tissue and day has one pooled library, the findings describe these samples and generate hypotheses; they do not establish a reproducible biological time effect or a new immune mechanism."
+      ]
+    ],
+    [
+      [
+        "h1",
+        "Methods"
+      ],
+      [
+        "h2",
+        "Source experiment and sampling unit"
+      ],
+      [
+        "p",
+        "The source experiment used a laboratory Aedes aegypti colony originating from Kumasi, Ghana. Females aged five to seven days received an artificial rabbit erythrocyte bloodmeal. At each sampling day, seven females supplied paired midguts and abdominal fat-body preparations. The seven organs of each tissue were pooled separately, producing four single-cell libraries from fourteen mosquitoes [1]."
+      ],
+      [
+        "sampling",
+        ""
+      ],
+      [
+        "caption",
+        "Table 1. Sampling and recovered cells. The two tissues at each day came from the same seven females. Each tissue-day has one pooled library, and individual mosquitoes were not measured separately."
+      ],
+      [
+        "p",
+        "The authors chose day 2 to represent late digestion and declining vitellogenesis, and day 7 as a later homeostatic stage. Females could not lay eggs, and the study contains no unfed control. Abdominal fat-body dissections retained associated tissues, so the sample is not a purified trophocyte preparation. Cells underwent cold enzymatic dissociation and 10x Genomics 5-prime v2 library preparation. Institut Pasteur platforms supported preparation and QC; Macrogen sequenced the libraries using an Illumina NovaSeq 6000 [1]."
+      ],
+      [
+        "h2",
+        "Public data and reference populations"
+      ],
+      [
+        "p",
+        "The analysis starts from public integer count matrices in GSE281673. FASTQ reads were not realigned. I selected the final publication cells using the author atlas barcode whitelist because the GEO filtered matrices and final atlas retain different cell sets. Recovered UMI totals and detected-gene counts agree with the atlas for every cell. The working dataset contains 42,173 cells and 19,763 host genes."
+      ],
+      [
+        "p",
+        "The authors' thirteen midgut and sixteen fat-body labels define the reference populations. The focused analysis uses all 3,683 cells labelled as fat-body granulocytes. Author selection and reference identities are inherited information. Granulocyte reclustering explores expression subdivisions within that label; it does not independently establish additional cell types. The independently processed pool, rather than a cell or sequencing run, remains the unit of biological replication [4]."
+      ]
+    ],
+    [
+      [
+        "h2",
+        "Expression contrasts and cell type comparison"
+      ],
+      [
+        "p",
+        "Each tissue was analyzed separately in Scanpy [3]. Counts were normalized to 10,000 host UMIs per cell, giving CP10K, and log1p-transformed for exploration. Within-type temporal contrasts require thirty cells per day. The primary effect is log2[(CPM7 + 1)/(CPM2 + 1)], where CPM comes from summed raw counts. MA plots show this effect against arithmetic mean CPM on a logarithmic axis. Colored genes meet inherited detection, count and expression rules, an absolute effect of at least 1, and technical-direction checks under alternative normalization, expected-500-UMI binomial thinning and balanced-cell subsampling. These flags differ from exact-depth checks. The heatmap uses a purposeful source-annotated panel."
+      ],
+      [
+        "h2",
+        "Exploratory granulocyte profiles"
+      ],
+      [
+        "p",
+        "All 3,683 granulocytes were normalized independently. Selecting 1,500 Seurat-style highly variable genes leaves 1,495 after excluding mitochondrial features. The analysis uses twenty PCs, fifteen neighbors, Leiden resolution 0.4 [7] and UMAP seed 42, without z-scaling, regression or day integration. Sensitivity checks use resolutions 0.3/0.5, seed 17 and a graph refit after one exact 1,000-UMI draw. Profiles are described by mean CP10K effects and detection, without marker p-values as validation. Dot color is mean log1p CP10K scaled within a gene; area shows detection. The temporal state comparison requires thirty cells per state at both days and is not estimated if no state qualifies."
+      ],
+      [
+        "h2",
+        "Pooled and conditional gene associations"
+      ],
+      [
+        "p",
+        "Within day 7, I examine the four pairs formed by NimB2 or LRIM16 with AAEL015163 or CPLCA3. This targeted panel follows the source annotations and observed profiles. Spearman coefficients are calculated in all 2,554 cells and separately in G1/G2. For a profile-adjusted coefficient, each gene is ranked across all day-7 cells, its profile-specific rank mean is removed, and the two rank-residual vectors are correlated using Pearson correlation. These are descriptive conditional associations, not tests of gene regulation. Labels were learned from the same expression data, so adjustment can remove biological between-profile variation and is partly circular. A separate sensitivity refits the graph without the four tested genes and recomputes associations using those new profiles, reducing direct reuse of the tested features without making the labels independent."
+      ],
+      [
+        "h2",
+        "Molecular sensitivity and inference"
+      ],
+      [
+        "p",
+        "Host molecules are sampled without replacement to exactly 1,000 UMIs per eligible granulocyte with five seeds, retaining original profile labels. All cells qualify. The four expression effects and association coefficients are recomputed; the earlier reference-type analysis also includes 500-UMI matching. Molecular draws do not create biological replicates. Time and library remain confounded, so no biological time-effect p-values, FDR estimates or confidence intervals are reported [4–6]. Full protocols and audit tables preserve all rules, failed candidates and sensitivity outcomes."
+      ]
+    ],
+    [
+      [
+        "h1",
+        "Results"
+      ],
+      [
+        "h2",
+        "Immune expression varies by gene and reference type"
+      ],
+      [
+        "p",
+        "The cross-type analysis uses eight selected immune-associated genes across six fat-body reference populations (Figure 1). VLG-1 has a positive observed CPM contrast in every displayed type, while C-type lysozyme has a negative contrast in every type. SRPN20 also decreases, with a smaller contrast in trophocyte 3. LRIM9 and GRRP vary across populations. Thus the observed immune-associated pattern cannot be summarized as a uniform increase in immune expression."
+      ],
+      [
+        "figure",
+        "immune_heatmap"
+      ],
+      [
+        "caption",
+        "Figure 1. Descriptive log2[(day-7 CPM + 1)/(day-2 CPM + 1)] across trophocytes 1–3, granulocytes, oenocytoids and epidermal cells. CPM is calculated from summed counts within each reference type and day. Gray cells fail the original expression/detection eligibility rules. Printed values are untruncated; color clips at the displayed limits. Dots mark the inherited effect and technical-direction criteria, not statistical significance."
+      ],
+      [
+        "p",
+        "The eight-gene panel is deliberately annotated and selected, so it should not stand for the entire transcriptome. It is useful for comparing cellular patterns and avoiding the assumption that membership in an immune gene set predicts a common direction. VLG-1 has an unspecified source product annotation; its abbreviation alone does not establish an antiviral mechanism. These genes can also be expressed in trophocytes, so they are not treated as granulocyte-specific markers."
+      ]
+    ],
+    [
+      [
+        "h2",
+        "Whole transcriptome context for granulocyte effects"
+      ],
+      [
+        "p",
+        "The granulocyte MA display includes 14,319 genes detected across the two observed libraries (Figure 2). Of 4,800 eligible genes, 229 meet the effect and inherited technical-direction rules as higher on day 2, and 247 as higher on day 7. These counts describe the effect screen; they are not numbers of FDR-significant DEGs. VLG-1 is above zero, while C-type lysozyme and SRPN20 are below zero. LRIM16 and NimB2 have smaller whole-reference temporal contrasts than several highlighted genes."
+      ],
+      [
+        "figure",
+        "MA"
+      ],
+      [
+        "caption",
+        "Figure 2. Each point is one detected gene in author-labelled granulocytes. The x-axis is arithmetic mean summed-count CPM across days, shown logarithmically. The y-axis is the +1-pseudocount log2 day-7/day-2 ratio. Colored points meet the eligibility, effect and inherited technical-direction rules. Black labelled examples are a purposeful annotated panel and need not meet every colored-point criterion. There is no p-value or significance axis."
+      ],
+      [
+        "p",
+        "Descriptive source-family summaries provide broader context beyond the selected genes. In EC-like 1, 18 of 55 eligible peptidase-set genes meet the direction-checked effect criteria as higher on day 2, compared with two as higher on day 7. In trophocyte 2, eight of 26 eligible LRIM-family genes are higher on day 7 and four on day 2. These are overlaps with source gene sets, not enrichment tests or measurements of pathway activity. Full effect tables preserve all genes and the denominators used for each family."
+      ]
+    ],
+    [
+      [
+        "h2",
+        "The granulocyte partition is separated by day and library"
+      ],
+      [
+        "p",
+        "Focused clustering yields three operational expression groups from all 3,683 inherited granulocytes. G0 contains every day-2 cell, while G1 and G2 contain only day-7 cells (Figure 3 and Table 2). No primary group has thirty cells from each day; in fact, there is no overlap at all. Common-state coverage is therefore 0% at both endpoints. A fixed-state-mixture temporal decomposition cannot be estimated, and missing endpoint means are not replaced with zeros."
+      ],
+      [
+        "figure",
+        "UMAP"
+      ],
+      [
+        "caption",
+        "Figure 3. Shared, unintegrated UMAP coordinates colored by provisional cluster and by day/library. Both panels display the same 3,683 cells. UMAP proximity is an exploratory representation of expression and does not establish a lineage, a transition between days or independent cell identities."
+      ],
+      [
+        "state_counts",
+        ""
+      ],
+      [
+        "caption",
+        "Table 2. Captured cells in the chosen granulocyte partition. These are observed library counts rather than organ-level cell abundances."
+      ],
+      [
+        "p",
+        "The primary partition is similar at resolutions 0.3 and 0.5, with adjusted Rand indices of 0.967 and 0.968, and at seed 17, with an index of 0.977. Refitting the graph after one exact 1,000-UMI draw gives an index of 0.796. Between-group differences explain about 4.2% of log-UMI variation. These checks show consistency under specified technical choices. They do not distinguish biological day effects from library effects or confirm granulocyte subtypes."
+      ]
+    ],
+    [
+      [
+        "h2",
+        "Contrasting expression profiles within the day 7 library"
+      ],
+      [
+        "p",
+        "The source paper already describes cuticle-associated granulocyte heterogeneity [1]. Reanalysis of G1/G2 in the same day-7 library quantifies this pattern without interpreting the complete day separation as a temporal transition. G1 has higher LRIM16 and NimB2 means, whereas G2 has higher AAEL015163, annotated as a putative cuticle protein, and CPLCA3 (Figure 4). Both groups retain substantial NimB2 detection, approximately 98% and 91%. VLG-1 and lysozyme have small G2/G1 effects and are not promoted as strong discriminators."
+      ],
+      [
+        "figure",
+        "dotplot"
+      ],
+      [
+        "caption",
+        "Figure 4. Compact state-expression dotplot. Dot area reflects the fraction with at least one raw UMI. Color is mean log1p CP10K scaled within each gene across G0–G2, so colors cannot compare absolute expression between genes. G0 is day 2; G1/G2 are day 7. The panel includes selected state markers and immune reference genes. Same-data selection describes the clusters rather than independently validating them."
+      ],
+      [
+        "state_effects",
+        ""
+      ],
+      [
+        "caption",
+        "Table 3. Day-7 G2 versus G1, using linear mean per-cell CP10K. Ratios are log2[(G2 mean + 1)/(G1 mean + 1)]. Matched effects are medians of five exact 1,000-UMI draws with fixed original labels. All four directions persist in all five draws."
+      ],
+      [
+        "p",
+        "The Day-2 G0 profile also contains vitellogenin-associated transcripts. Neither this observation nor the G2 cuticle-associated signal establishes that a granulocyte produces the corresponding tissue product. Unresolved cell identity, co-isolation and ambient RNA remain possible explanations. No new ambient-RNA correction, independent cell sorting or targeted imaging was performed."
+      ]
+    ],
+    [
+      [
+        "h2",
+        "Profile mixture strengthens pooled immune cuticle association"
+      ],
+      [
+        "p",
+        "NimB2 and AAEL015163 have a Spearman correlation of −0.396 across the day-7 cells, but only −0.088 within G1 and −0.002 within G2. The profile-adjusted rank coefficient is −0.053 (Figure 5). NimB2–CPLCA3 similarly changes from −0.392 pooled to −0.037 adjusted. LRIM16 associations are weaker pooled and near zero after adjustment: −0.198 to +0.022 for AAEL015163, and −0.196 to +0.031 for CPLCA3. These small adjusted values do not establish independence or stable positive regulation."
+      ],
+      [
+        "figure",
+        "association"
+      ],
+      [
+        "caption",
+        "Figure 5. Day-7 gene association exploration. Left: every captured day-7 cell, using log1p CP10K for NimB2 and AAEL015163 and coloring by original profile. Right: pooled Spearman coefficients and Pearson coefficients of profile-adjusted rank residuals for four selected pairs. A third series uses profiles refitted after excluding all four tested genes. Diamonds show exact-1,000-UMI median coefficients across five draws. No p-values or biological confidence intervals are shown."
+      ],
+      [
+        "p",
+        "All cells remain in exact-depth matching. For NimB2–AAEL015163, the matched median coefficient is −0.333 pooled and −0.034 adjusted. The other three pairs also show substantially weaker matched median associations after profile adjustment. Near-zero adjusted signs vary and are not promoted as robust directions. Thus the attenuation pattern persists under this molecular check, while its biological cause remains unresolved. Excluding all four tested genes changes the day-7 partition (adjusted Rand index 0.717 within day 7; 0.850 across all granulocytes). The adjusted original-count coefficients become −0.189, −0.185, −0.097 and −0.095 for the same four pairs. Attenuation remains, but its magnitude depends on the expression-derived partition; the associations do not generally vanish."
+      ],
+      [
+        "h1",
+        "Discussion"
+      ],
+      [
+        "p",
+        "The additional contribution is a quantitative comparison of pooled, within-profile and profile-adjusted gene associations, connected to composition effects on mean expression. The known Gra-Cut pattern provides a useful test case rather than a newly discovered subtype. Pooling profiles can create a stronger negative association than is present within either profile. This does not show antagonistic gene regulation: learned labels, CP10K compositional constraints, zeros and unmeasured technical variation can affect the coefficients. The source also reports more endogenous PCLV at day 7 [1], which the host-only matrices cannot resolve. Independently prepared pools remain necessary for biological confirmation."
+      ]
+    ],
+    [
+      [
+        "h2",
+        "Next steps and reproducibility"
+      ],
+      [
+        "p",
+        "A focused follow-up would independently prepare fat-body pools at both days and balance processing across batches. At least three pools per day would be an initial sampling design; pilot between-pool variation should determine the final power requirement. Multiplex RNA imaging for NimB2, LRIM16 and cuticle-associated transcripts could test whether the signals occur in the same cells, adjacent cells or background RNA. Independently recurring profiles and within-profile associations would then be assessable. Expression and absolute cell abundance should be measured separately. Additional timepoints or an unfed control would address the corresponding temporal and baseline questions."
+      ],
+      [
+        "p",
+        "The package includes the expression landscape, exploratory profiles, exact-depth checks, gene distributions and conditional-association analysis, with source tables and an executed walkthrough. The earlier composition analysis and nine-gene immune screen remain supporting analyses. Independent earlier bulk-gut data provide context, but their 48-hour endpoint does not validate day-7 fat-body findings. The conclusion is that captured mixtures matter for both immune expression contrasts and gene associations. The added analysis narrows a testable question about within-profile coupling while keeping known atlas findings and project-specific analysis separate."
+      ],
+      [
+        "h1",
+        "References"
+      ],
+      [
+        "ref",
+        "1. Vial T, et al. Single-cell transcriptional landscapes of Aedes aegypti midgut and fat body after a bloodmeal. Cell Genomics. 2025;5:100924. https://doi.org/10.1016/j.xgen.2025.100924"
+      ],
+      [
+        "ref",
+        "2. Hixson B, Bing XL, Yang X, Bonfini A, Nagy P, Buchon N. A transcriptomic atlas of Aedes aegypti reveals detailed functional organization of major body parts and gut regional specializations in sugar-fed and blood-fed adult females. eLife. 2022;11:e76132. https://doi.org/10.7554/eLife.76132"
+      ],
+      [
+        "ref",
+        "3. Wolf FA, Angerer P, Theis FJ. SCANPY: large-scale single-cell gene expression data analysis. Genome Biology. 2018;19:15. https://doi.org/10.1186/s13059-017-1382-0"
+      ],
+      [
+        "ref",
+        "4. Zimmerman KD, Espeland MA, Langefeld CD. A practical solution to pseudoreplication bias in single-cell studies. Nature Communications. 2021;12:738. https://doi.org/10.1038/s41467-021-21038-1"
+      ],
+      [
+        "ref",
+        "5. Love MI, Anders S, Huber W. Analyzing RNA-seq data with DESeq2. Bioconductor documentation. Accessed 30 November 2026. https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html"
+      ],
+      [
+        "ref",
+        "6. Squair JW, et al. Confronting false discoveries in single-cell differential expression. Nature Communications. 2021;12:5692. https://doi.org/10.1038/s41467-021-25960-2"
+      ],
+      [
+        "ref",
+        "7. Traag VA, Waltman L, van Eck NJ. From Louvain to Leiden: guaranteeing well-connected communities. Scientific Reports. 2019;9:5233. https://doi.org/10.1038/s41598-019-41695-z"
+      ],
+      [
+        "h2",
+        "Public data and reproducible analysis"
+      ],
+      [
+        "p",
+        "Single-cell counts: GEO GSE281673, https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281673. Author reference atlas: https://aedes-cell-atlas.pasteur.cloud/. Independent earlier bulk-gut context: BioProject PRJNA789580, https://www.ncbi.nlm.nih.gov/bioproject/PRJNA789580. The project package contains relative-path scripts, processed integer counts, executed notebooks, figure source tables, source hashes and analysis protocols. The README describes run modes and distinguishes technical validation from biological replication."
+      ]
+    ]
+  ],
+  "figures": {
+    "immune_heatmap": [
+      "results/revision/expression_immune_effect_heatmap_main.png",
+      6.5
+    ],
+    "MA": [
+      "results/revision/expression_granulocyte_MA_main.png",
+      6.5
+    ],
+    "UMAP": [
+      "results/revision/granulocyte_state_umap_main.png",
+      6.5
+    ],
+    "dotplot": [
+      "results/revision/granulocyte_state_dotplot_main.png",
+      6.5
+    ],
+    "association": [
+      "results/revision/granulocyte_gene_association_scatter_summary.png",
+      6.5
+    ]
+  },
+  "tables": {
+    "sampling": {
+      "values": [
+        [
+          "Tissue",
+          "Day",
+          "Organs pooled",
+          "Retained cells"
+        ],
+        [
+          "Midgut",
+          "2",
+          "7",
+          "7,512"
+        ],
+        [
+          "Midgut",
+          "7",
+          "7",
+          "6,935"
+        ],
+        [
+          "Abdominal fat body",
+          "2",
+          "7",
+          "13,400"
+        ],
+        [
+          "Abdominal fat body",
+          "7",
+          "7",
+          "14,326"
+        ]
+      ],
+      "widths": [
+        2.2,
+        0.8,
+        1.6,
+        1.6
+      ]
+    },
+    "state_counts": {
+      "values": [
+        [
+          "Provisional group",
+          "Day 2 cells",
+          "Day 7 cells"
+        ],
+        [
+          "G0",
+          "1,129",
+          "0"
+        ],
+        [
+          "G1",
+          "0",
+          "1,464"
+        ],
+        [
+          "G2",
+          "0",
+          "1,090"
+        ]
+      ],
+      "widths": [
+        2.4,
+        1.9,
+        1.9
+      ]
+    },
+    "state_effects": {
+      "values": [
+        [
+          "Gene",
+          "G1 mean",
+          "G2 mean",
+          "Original log2",
+          "Matched log2"
+        ],
+        [
+          "LRIM16",
+          "11.76",
+          "6.65",
+          "-0.74",
+          "-0.75"
+        ],
+        [
+          "NimB2",
+          "49.02",
+          "20.54",
+          "-1.22",
+          "-1.22"
+        ],
+        [
+          "AAEL015163",
+          "5.07",
+          "132.07",
+          "+4.45",
+          "+4.44"
+        ],
+        [
+          "CPLCA3",
+          "0.62",
+          "22.52",
+          "+3.86",
+          "+3.83"
+        ]
+      ],
+      "widths": [
+        2.0,
+        1.0,
+        1.0,
+        1.2,
+        1.2
+      ]
+    }
+  },
+  "supplementary_figures": [
+    [
+      "results/revision/granulocyte_day7_gene_violins.png",
+      "Day-7 G1/G2 gene distributions. White medians and black IQR bars; separate vertical limits."
+    ],
+    [
+      "results/revision/expression_landscape_MA.png",
+      "MA effects in EC-like1, trophocyte2 and granulocytes. Descriptive filters, not significance."
+    ],
+    [
+      "results/revision/expression_gene_celltype_dotplot.png",
+      "Cross-type expression/detection for selected genes. Color is log1p(mean CP10K), scaled within a gene."
+    ],
+    [
+      "results/revision/granulocyte_state_composition_and_depth.png",
+      "Captured state fractions and technical depth summaries. Fractions cannot establish temporal state dynamics."
+    ],
+    [
+      "results/immune_candidates/immune_candidate_composition_and_depth.png",
+      "Earlier exploratory immune candidate screen with retained failures and technical checks."
+    ],
+    [
+      "results/external/external_context_summary.png",
+      "Independent earlier bulk-gut context, not day-7 fat-body validation."
+    ]
+  ]
+}

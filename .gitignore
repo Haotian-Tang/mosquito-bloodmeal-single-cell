@@ -1,0 +1,37 @@
+# Count matrices and regenerated large analysis products
+data/source_audit/raw_counts/
+data/processed/
+*.h5ad
+*.mtx
+*.mtx.gz
+*.fastq
+*.fastq.gz
+*.bam
+*.bai
+provenance/paper_supplements.zip
+provenance/paper_supplements/
+results/tables/*all_temporal_effects.csv.gz
+results/tables/extension_exact_depth_draws.csv.gz
+results/tables/extension_cell_type_contributions.csv.gz
+results/tables/*composition_state_decomposition.csv.gz
+results/tables/*composition_restricted_*.csv.gz
+results/tables/extension_scope_sensitivity_all_genes.csv.gz
+results/revision/*.csv.gz
+results/logs/
+*.log
+# Local environments, renderer scratch files, credentials and exports
+.venv/
+venv/
+.cache/
+.build/
+.chart-data-*/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+exports/
+deliverables/
+provenance/final_report_v9_build.json

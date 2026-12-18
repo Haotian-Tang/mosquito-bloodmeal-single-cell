@@ -1,0 +1,841 @@
+{
+  "status": "PASS",
+  "checks": 208,
+  "results": [
+    {
+      "check": "fatbody common type count",
+      "passed": true
+    },
+    {
+      "check": "fatbody common denominator day2",
+      "passed": true
+    },
+    {
+      "check": "fatbody >=100 original cells per type day2",
+      "passed": true
+    },
+    {
+      "check": "fatbody common denominator day7",
+      "passed": true
+    },
+    {
+      "check": "fatbody >=100 original cells per type day7",
+      "passed": true
+    },
+    {
+      "check": "midgut common type count",
+      "passed": true
+    },
+    {
+      "check": "midgut common denominator day2",
+      "passed": true
+    },
+    {
+      "check": "midgut >=100 original cells per type day2",
+      "passed": true
+    },
+    {
+      "check": "midgut common denominator day7",
+      "passed": true
+    },
+    {
+      "check": "midgut >=100 original cells per type day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 expected source rows",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 proportions sum day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 midpoint weights sum",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Epidermal_cell day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Fat_body_Yolk_cell_1 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Fat_body_Yolk_cell_2 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Hemocyte_Granulocyte day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Muscle_cell day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Neuroendocrine_cell day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Oenocyte day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Tracheoblast day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Trophocyte_1 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Trophocyte_2 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Trophocyte_3 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 actual mean day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 standardized mean day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 proportions sum day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 midpoint weights sum",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Epidermal_cell day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Fat_body_Yolk_cell_1 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Fat_body_Yolk_cell_2 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Hemocyte_Granulocyte day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Muscle_cell day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Neuroendocrine_cell day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Oenocyte day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Tracheoblast day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Trophocyte_1 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Trophocyte_2 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 observed fraction Trophocyte_3 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 actual mean day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 standardized mean day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 composition arithmetic",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 within-type arithmetic",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 W equals same-mix difference",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 exact linear identity",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 stored per-type terms",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 expected source rows",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 proportions sum day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 midpoint weights sum",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Epidermal_cell day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Fat_body_Yolk_cell_1 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Fat_body_Yolk_cell_2 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Hemocyte_Granulocyte day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Muscle_cell day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Neuroendocrine_cell day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Oenocyte day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Tracheoblast day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Trophocyte_1 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Trophocyte_2 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Trophocyte_3 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 actual mean day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 standardized mean day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 proportions sum day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 midpoint weights sum",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Epidermal_cell day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Fat_body_Yolk_cell_1 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Fat_body_Yolk_cell_2 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Hemocyte_Granulocyte day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Muscle_cell day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Neuroendocrine_cell day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Oenocyte day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Tracheoblast day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Trophocyte_1 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Trophocyte_2 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 observed fraction Trophocyte_3 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 actual mean day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 standardized mean day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 composition arithmetic",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 within-type arithmetic",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 W equals same-mix difference",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 exact linear identity",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 stored per-type terms",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 expected source rows",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 proportions sum day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 midpoint weights sum",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Enterocyte day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Enterocyte_like_1 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Enterocyte_like_2 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Enteroendocrine_cell_Orco day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Intestinal_stem_cell_enteroblast day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Visceral_muscle_cell_1 day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 actual mean day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 standardized mean day2",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 proportions sum day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 midpoint weights sum",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Enterocyte day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Enterocyte_like_1 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Enterocyte_like_2 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Enteroendocrine_cell_Orco day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Intestinal_stem_cell_enteroblast day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 observed fraction Visceral_muscle_cell_1 day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 actual mean day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 standardized mean day7",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 composition arithmetic",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 within-type arithmetic",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 W equals same-mix difference",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 exact linear identity",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 stored per-type terms",
+      "passed": true
+    },
+    {
+      "check": "30 original selected molecular-draw records",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 five seeds at both depths",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 all stored draw gates pass",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 500/17",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 500/29",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 500/43",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 500/71",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 500/101",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 1000/17",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 1000/29",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 1000/43",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 1000/71",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 draw identity 1000/101",
+      "passed": true
+    },
+    {
+      "check": "AAEL019650 reported technical direction/component distinction",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 five seeds at both depths",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 all stored draw gates pass",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 500/17",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 500/29",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 500/43",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 500/71",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 500/101",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 1000/17",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 1000/29",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 1000/43",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 1000/71",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 draw identity 1000/101",
+      "passed": true
+    },
+    {
+      "check": "AAEL000200 reported technical direction/component distinction",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 five seeds at both depths",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 all stored draw gates pass",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 500/17",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 500/29",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 500/43",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 500/71",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 500/101",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 1000/17",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 1000/29",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 1000/43",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 1000/71",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 draw identity 1000/101",
+      "passed": true
+    },
+    {
+      "check": "AAEL012340 reported technical direction/component distinction",
+      "passed": true
+    },
+    {
+      "check": "qualification fatbody/500/2",
+      "passed": true
+    },
+    {
+      "check": "qualification fatbody/500/7",
+      "passed": true
+    },
+    {
+      "check": "qualification fatbody/1000/2",
+      "passed": true
+    },
+    {
+      "check": "qualification fatbody/1000/7",
+      "passed": true
+    },
+    {
+      "check": "qualification midgut/500/2",
+      "passed": true
+    },
+    {
+      "check": "qualification midgut/500/7",
+      "passed": true
+    },
+    {
+      "check": "qualification midgut/1000/2",
+      "passed": true
+    },
+    {
+      "check": "qualification midgut/1000/7",
+      "passed": true
+    },
+    {
+      "check": "27726 unique plotted cells",
+      "passed": true
+    },
+    {
+      "check": "16 source labels and nine display groups",
+      "passed": true
+    },
+    {
+      "check": "actual day counts",
+      "passed": true
+    },
+    {
+      "check": "finite saved coordinates",
+      "passed": true
+    },
+    {
+      "check": "predominant regions retain one Day2 exception",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input assets/feedback_v7/large_cup_three_feeding.png",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input assets/feedback_v7/pool_7_females.png",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input provenance/evidence_v5_data.json",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input provenance/story_v3_data.json",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input provenance/digestion_v6_data.json",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input provenance/atlas_v7_data.json",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input provenance/atlas_v8_label_audit.json",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input results/evidence_v7/fatbody_all_cells_umap.csv.gz",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input results/evidence_v5/all_11_type_accounting.csv",
+      "passed": true
+    },
+    {
+      "check": "frozen figure input results/evidence_v6/lipase1_six_type_accounting.csv",
+      "passed": true
+    },
+    {
+      "check": "Python syntax validate_revision.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 03_temporal_effects.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax make_walkthrough.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 06_validate.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 22_final_figures.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax validate_portable.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 05_report.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 26_gene_associations.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 01_prepare.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 10_validate_extension.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 44_prepare_digestive_evidence.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax verify_reported_results.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax validate_final_analysis.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 53_prepare_report_figures.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax write_project_inventory.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 20_immune_candidates.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 50_prepare_labeled_atlas.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax make_final_walkthrough.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 25_profile_distributions.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax download_data.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 00_extract_supplements.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 02_explore.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 24_expression_landscape.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 21_external_comparison.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 07_composition_state.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 41_prepare_expression_evidence.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax extension_report.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax common.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 23_cell_states.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 54_build_final_report_v9.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 36_prepare_story_figures.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 08_scope_sensitivity.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 04_programs.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax 47_prepare_full_atlas_view.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax atlas_decode.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax run_all.py",
+      "passed": true
+    },
+    {
+      "check": "Python syntax reproduce.py",
+      "passed": true
+    }
+  ],
+  "scope": "Frozen downstream numeric/input identity checks, not raw-count recovery or biological validation.",
+  "raw_count_layer_rechecked_in_this_run": false,
+  "network_download_tested_in_this_run": false
+}

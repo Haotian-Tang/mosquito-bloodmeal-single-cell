@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "Day7_cells": 2554,
+  "G1": 1464,
+  "G2": 1090,
+  "same_cells_all_draws": true,
+  "rank_residual_vs_state_centering_max_error": 7.958078640513122e-12,
+  "all_coefficients_finite_in_unit_interval": true,
+  "exact_depth_draw_totals": [
+    {
+      "seed": 17,
+      "min_total": 1000,
+      "max_total": 1000
+    },
+    {
+      "seed": 29,
+      "min_total": 1000,
+      "max_total": 1000
+    },
+    {
+      "seed": 43,
+      "min_total": 1000,
+      "max_total": 1000
+    },
+    {
+      "seed": 71,
+      "min_total": 1000,
+      "max_total": 1000
+    },
+    {
+      "seed": 101,
+      "min_total": 1000,
+      "max_total": 1000
+    }
+  ],
+  "pvalues_computed": false,
+  "biological_intervals_computed": false,
+  "leave_pair_gene_out_status": "complete"
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "scope": "Post-midterm exploratory prioritization in the existing common fat-body compartment",
+  "timing": "Rules written after inspection of existing decomposition outputs; not preregistered or independently validated",
+  "immune_membership": "Union of source gene_sets.json keys beginning 'Immunity |' or 'Immune family |'; source membership alone does not establish immune function",
+  "annotation": "At least one informative source symbol, abbreviation, or product description, excluding generic hypothetical/uncharacterized descriptions",
+  "original_eligibility": "Existing mean CP10K >=0.5 and >=10% detection at either endpoint in eleven common fat-body reference types",
+  "effect_gate": "max(abs(observed log2 ratio),abs(fixed-composition log2 ratio)) >=0.5; both ratios use +1 pseudocount",
+  "depth_gate": "At BOTH 500 and 1000 UMIs: >=4/5 existing exact-depth draws eligible, and >=4/5 preserve original observed AND fixed-composition directions",
+  "ranking": "Passing candidates first; decreasing max absolute original observed/fixed log2 ratio; gene ID breaks ties. No learned score, significance, or validation is implied",
+  "all_failures": "All source immune members present in the count matrix retained in table, with every failed gate explicit",
+  "granulocyte_panel": [
+    "AAEL017132",
+    "AAEL000200",
+    "AAEL008658"
+  ],
+  "panel_selection": "Top two passing annotated candidates by the stated ranking, plus previous LRIM16 illustration retained regardless of failed gate",
+  "granulocyte_checks": "CP10K means and detection among author-labelled granulocytes; all original cells, target-qualified cells before matching, and exact molecular matching",
+  "molecular_matching": "Joint multivariate-hypergeometric draw of the three selected counts plus all other host counts aggregated into one category; preserves the exact joint marginal for the selected genes",
+  "depth_targets": [
+    500,
+    1000
+  ],
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "new_draws": "These panel-specific exact draws are newly computed and are not claimed to reproduce the bitstream of the prior full-matrix draws",
+  "replication": "One independent pooled library per tissue and day; cells and molecule draws are not biological replicates",
+  "specificity": "All reference-type expression/detection summaries are provided to check whether candidates are granulocyte-specific. They do not independently diagnose ambient RNA",
+  "novelty": "Additional application and candidate interpretation, not a new statistical method or literature-first gene discovery",
+  "pvalues": false
+}

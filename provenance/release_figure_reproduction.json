@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "figures_rebuilt": 5,
+  "PNG_pixel_comparisons": [
+    {
+      "file": "results/report_v9/figure1_experimental_design.png",
+      "pixels_identical_to_frozen_report": true,
+      "size_pixels": [
+        2010,
+        1095
+      ],
+      "sha256": "9478d57d85f171c0ec93288bdccd96b8a6c947ba76d3111c9757cb7585352c1a"
+    },
+    {
+      "file": "results/report_v9/figure2_fatbody_atlas_composition.png",
+      "pixels_identical_to_frozen_report": true,
+      "size_pixels": [
+        2010,
+        1380
+      ],
+      "sha256": "66ea9eed674dc5b64ab406735921003f4922e3c937222b5be8b5cee30ae42165"
+    },
+    {
+      "file": "results/report_v9/figure3_within_type_expression.png",
+      "pixels_identical_to_frozen_report": true,
+      "size_pixels": [
+        2010,
+        1005
+      ],
+      "sha256": "b6159c12a41eba3fb09e92704403b2eb0df719d40ae176241efc5e027c79cc24"
+    },
+    {
+      "file": "results/report_v9/figure4_expression_components.png",
+      "pixels_identical_to_frozen_report": true,
+      "size_pixels": [
+        2010,
+        1095
+      ],
+      "sha256": "196d9b46f0fb175ed5688a219166617b81595ea892302046131fd195755ac80d"
+    },
+    {
+      "file": "results/report_v9/figure5_midgut_lipase1.png",
+      "pixels_identical_to_frozen_report": true,
+      "size_pixels": [
+        2010,
+        1305
+      ],
+      "sha256": "844f3fd0504707de8b9f7fb7d69a7345ec82520a4db0e5a15379736df87fa5bc"
+    }
+  ],
+  "SVG_files_generated": 5,
+  "source_file_manifest": "results/report_v9/manifest.json",
+  "figure_source_numeric_identity_checks": "PASS",
+  "count_level_recovery_reexecuted_for_release": false,
+  "fresh_environment_install_tested": false,
+  "scope": "Fresh execution of unchanged stage53 inside the clean release, plus independent downstream arithmetic. No biological validation."
+}

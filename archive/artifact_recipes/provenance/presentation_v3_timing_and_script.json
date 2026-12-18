@@ -1,0 +1,107 @@
+{
+  "presentation_date": "2026-12-08",
+  "main_content_slides": 6,
+  "visible_slides": 8,
+  "hidden_backup_slides": 4,
+  "talk_limit_seconds": 360,
+  "allocated_seconds": 352,
+  "qa_seconds": 240,
+  "slides": [
+    {
+      "slide": 1,
+      "title": "Interpreting immune RNA after a mosquito bloodmeal",
+      "seconds": 12,
+      "backup": false,
+      "english": "I asked why an immune-associated RNA signal changes after a mosquito bloodmeal. Does the sample contain a different mix of cells, or do similar cells express more RNA?",
+      "chinese": "主线：吸血后两个时间点的免疫相关 RNA 差异，来自捕获细胞构成，还是同类细胞内部的相对表达变化？本项目是公开数据再分析。"
+    },
+    {
+      "slide": 2,
+      "title": "Bloodmeal background and experimental design",
+      "seconds": 70,
+      "backup": false,
+      "english": "Female Aedes aegypti use a bloodmeal to develop eggs. The midgut digests the meal and provides local defense. The abdominal fat body supports nutrient handling, yolk proteins and immune functions. The source study fed mosquitoes a rabbit red-cell meal through an artificial membrane feeder. At day two and day seven, the authors collected seven females. The same seven females supplied both tissues, which they pooled separately. This produced four libraries and just over forty-two thousand retained cells. There was one pool per tissue and day, with no unfed control. I focus on the fat-body preparation because it contains both metabolic cells and immune granulocytes.",
+      "chinese": "先解释器官功能，再解释实验。人工膜饲喂器装兔红细胞配制血餐，不是活兔叮咬实验。每个时间点7只不同雌蚊，每只同时提供配对中肠和腹部脂肪体组织；两种组织分别混池，共4个文库。42,173是质控后细胞数。比较Day2与Day7，不能称为吸血前后比较。腹部脂肪体制备还包含附着组织。"
+    },
+    {
+      "slide": 3,
+      "title": "Captured cell mix versus within-type relative RNA",
+      "seconds": 60,
+      "backup": false,
+      "english": "Here are the two possibilities. In the left illustration, the orange cells express our gene. If they make up a larger fraction of the sample, the average signal increases even when each orange cell stays the same. On the right, the cell mix stays the same, but expression increases within a type. I separated these components by comparing both days with the same reference cell proportions. Expression is relative: each cell is normalized to ten thousand captured molecules, called CP10K. This does not measure absolute RNA per cell. Similarly, captured proportions do not tell us the absolute number of cells inside a mosquito.",
+      "chinese": "这页直接解释more mRNA or more cells。左边：表达该基因的类型比例增加，即使每个细胞不变，总体均值也会上升。右边：构成不变，同类细胞内部相对表达上升。固定细胞构成后的比较用两天比例的平均值作共同权重。CP10K是每细胞宿主UMI总数缩放到1万，避免把更深测序当更高相对表达。这不是绝对mRNA测量。图中细胞和RNA点是解释性示意，不是实际计数。"
+    },
+    {
+      "slide": 4,
+      "title": "Captured granulocyte proportion",
+      "seconds": 55,
+      "backup": false,
+      "english": "First, the captured cell mixture changes. Each dot in this map is a cell, and nearby dots have similar RNA profiles. Orange marks granulocytes, an immune-cell type. Within the eleven reference types represented well on both days, their fraction rises from eight point five to eighteen point four percent. This gives a concrete reason why an immune-cell marker might increase in the tissue average. However, these are captured fractions. Different recovery or capture can also change them, so this is not evidence that the mosquito produced twice as many immune cells.",
+      "chinese": "新结果先回答细胞构成有没有变化。UMAP沿用已有未整合坐标，只改为突出粒细胞，没有重新计算或生成新类型。比例的分母限定为两天各至少100个细胞的11种共同参考类型：D2为1129/13233=8.53%，D7为2554/13915=18.35%。不能将这些分母与全图谱13400/14326混用。比例变化可能包含捕获与组织制备差异，不能称为体内粒细胞数量翻倍。"
+    },
+    {
+      "slide": 5,
+      "title": "Similar increases, different components",
+      "seconds": 100,
+      "backup": false,
+      "english": "Now we can ask how much of a gene signal comes from each component. These bars show the increase in mean relative RNA from day two to day seven. Orange is the captured-mixture component. Teal is the within-type expression component. NimB2 is an immune-cell marker. Its average increases by about four point nine CP10K units. About three point one units belong to the mixture component, and one point eight to expression within types. VLG-one increases by a similar amount, about four point four units. Here, only zero point six belongs to mixture, while three point eight remains within types. So two similar overall increases have different explanations in these samples. The distinction persists when every cell contributes the same number of captured molecules. These components describe the observed data. They do not prove a causal time response or increased immune activity.",
+      "chinese": "本页是主结果：比较两个总体增加相近的免疫相关基因。NimB2总变化+4.867=构成项+3.088与同类细胞内项+1.778；VLG1为+4.379=+0.606与+3.773，单位都是线性平均每细胞CP10K。该恒等式使用对称中点权重，不是因果解释、方差分解或显著性检验。NimB2不独属于粒细胞，所以不能把整个构成项说成仅由粒细胞增加导致。同类型内部项也可能包括未拆分的细胞状态和文库差异。所有27148个细胞均可进入500和1000UMI匹配；每个深度5次抽样，两基因均保持正方向且C/W大小关系不变。"
+    },
+    {
+      "slide": 6,
+      "title": "Meaningful conclusions and next step",
+      "seconds": 50,
+      "backup": false,
+      "english": "The day-seven fat-body sample contains a larger captured fraction of immune granulocytes. But a stronger immune-associated RNA signal has more than one source. NimB2 is more sensitive to the captured mixture, while VLG-one increases mainly within the same reference cell types. Our contribution is to separate these components, instead of treating every tissue-level increase as a change inside the cells. To test whether this reflects a reproducible mosquito response, the next experiment needs independent pools and direct immune-cell counts. These data alone do not establish stronger immunity.",
+      "chinese": "结论只讲主讲图真正支持的结果，不再加入未展示的消化或Cuticle故事。生物学含义是：较晚时间点的脂肪体制备中捕获免疫细胞比例及同类细胞的免疫相关RNA共同改变；不同基因的构成敏感性不同。不能断言免疫功能增强、绝对mRNA增加、粒细胞增殖，或时间造成这些变化。新增探索是对表达变化做构成与类型内项的量化，而不是宣称首次发现新的免疫亚群。"
+    },
+    {
+      "slide": 7,
+      "title": "References",
+      "seconds": 2,
+      "backup": false,
+      "english": "These are the study, data and analysis-method references.",
+      "chinese": "文献页只短暂停留，不逐条朗读。"
+    },
+    {
+      "slide": 8,
+      "title": "Thank you",
+      "seconds": 3,
+      "backup": false,
+      "english": "Thank you. I am happy to take questions.",
+      "chinese": "停留此页，进入4分钟Q&A。后面四页隐藏备份。"
+    },
+    {
+      "slide": 9,
+      "title": "Matched molecule depth",
+      "seconds": 0,
+      "backup": true,
+      "english": "All cells in the common compartment qualify at 500 and 1,000 UMIs. Each depth uses five exact molecule subsamples and the same midpoint cell-type weights. Both genes retain positive observed and fixed-mixture contrasts. NimB2 retains the larger mixture term and VLG-1 the larger within-type term in every draw.",
+      "chinese": "UMI可近似理解为被检测到的RNA分子标记。抽稀仅重新抽原有细胞中的分子，不是重新取蚊子。两图纵轴是带+1的log2比例，不应把它当成未经正则化的倍数。"
+    },
+    {
+      "slide": 10,
+      "title": "Biological replication and p values",
+      "seconds": 0,
+      "backup": true,
+      "english": "For fat body there is one pooled library at each day. Cells and molecule draws are not independent mosquito pools. Standard replicated time-effect DESeq2 analysis is therefore not supported. A cell-level p value would address a different and narrower question, and cannot establish a reproducible time effect.",
+      "chinese": "缺少独立生物学重复，不是缺少伪重复。Pseudobulk按独立样本汇总已有细胞，不创造新样本。MA图可展示效应，volcano的显著性轴需要有效检验，不能把500/1000UMI抽样当生物重复。"
+    },
+    {
+      "slide": 11,
+      "title": "MA expression landscape",
+      "seconds": 0,
+      "backup": true,
+      "english": "This is supporting whole-transcriptome context within granulocytes. It uses summed-count CPM, unlike the mean per-cell CP10K decomposition in the main talk. The highlighted 229 day-two and 247 day-seven candidates are not significant DEGs.",
+      "chinese": "CPM将同类细胞原始counts先汇总再按总counts缩放到百万；主讲分解使用每细胞CP10K再取均值，不能混用两种单位。MA横轴为两天CPM的算术平均值，用log刻度显示；纵轴为log2[(D7CPM+1)/(D2CPM+1)]。"
+    },
+    {
+      "slide": 12,
+      "title": "Exact accounting and normalization",
+      "seconds": 0,
+      "backup": true,
+      "english": "This is an exact symmetric accounting identity on linear relative-expression means. It is not a causal mediation model or an estimate of biological variance. Within-type change can include unmeasured substate mixtures. The reference proportions are the mean of day-two and day-seven proportions.",
+      "chinese": "CP10K_gi=10000×count_gi/该细胞全部宿主基因UMI。每类型μ取线性CP10K均值；共同类型比例在共同区间内重新归一。ΣC+ΣW等于观察到的均值差。该算式不提供p值、不证明调控方向，也不表示绝对RNA分子数。"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "analysis": "independent public bulk-gut context",
+  "source_publication": {
+    "citation": "Hixson et al. eLife 2022;11:e76132",
+    "doi": "https://doi.org/10.7554/eLife.76132",
+    "article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9113746/",
+    "bioproject": "PRJNA789580",
+    "license": "Creative Commons Attribution (article and associated supplementary material)",
+    "assay": "Lexogen QuantSeq 3-prime mRNA-seq, Illumina NextSeq 500; Salmon gene TPM summaries"
+  },
+  "available_timepoints": [
+    "sugar-fed",
+    "4-6 h after chicken bloodmeal",
+    "24 h",
+    "48 h"
+  ],
+  "source_replicates": {
+    "bloodfed_whole_gut_each_time": 3,
+    "sugarfed_whole_gut": 6,
+    "regional_each_condition": 3,
+    "replicate_values_available_in_selected_tables": false
+  },
+  "exact_targets_requested": [
+    "AAEL012340",
+    "AAEL002360",
+    "AAEL004522",
+    "AAEL008658",
+    "AAEL023187"
+  ],
+  "matched_timecourse_genes": 4,
+  "missing_curated_panel_gene": "AAEL023187",
+  "published_TPM_contrasts_24_to_48h": [
+    {
+      "gene_id": "AAEL012340",
+      "label": "Lipase 1",
+      "TPM_24h": 376.26127205818636,
+      "TPM_48h": 2.756630426519107,
+      "log2_TPM_ratio_48_vs_24_plus1": -6.649981004863629,
+      "direction_24_to_48h": "decrease",
+      "interpretation": "independent early bulk-gut context; not D2-D7 validation"
+    },
+    {
+      "gene_id": "AAEL002360",
+      "label": "CHYM / endopeptidase",
+      "TPM_24h": 7064.160350663111,
+      "TPM_48h": 34.04562802784548,
+      "log2_TPM_ratio_48_vs_24_plus1": -7.655344016050606,
+      "direction_24_to_48h": "decrease",
+      "interpretation": "independent early bulk-gut context; not D2-D7 validation"
+    },
+    {
+      "gene_id": "AAEL004522",
+      "label": "GAM1 / gambicin",
+      "TPM_24h": 2523.3530565983815,
+      "TPM_48h": 3688.900335561195,
+      "log2_TPM_ratio_48_vs_24_plus1": 0.5476681494368429,
+      "direction_24_to_48h": "increase",
+      "interpretation": "independent early bulk-gut context; not D2-D7 validation"
+    },
+    {
+      "gene_id": "AAEL008658",
+      "label": "LRIM16 / leucine-rich immune protein",
+      "TPM_24h": 27.671668535023144,
+      "TPM_48h": 20.416791654347804,
+      "log2_TPM_ratio_48_vs_24_plus1": -0.4208834908889241,
+      "direction_24_to_48h": "decrease",
+      "interpretation": "independent early bulk-gut context; not D2-D7 validation"
+    }
+  ],
+  "GAM1_anatomy": [
+    {
+      "gene_id": "AAEL004522",
+      "condition": "Sugar-fed",
+      "anterior_TPM": 23259.0982939095,
+      "posterior_TPM": 33.670485873883344,
+      "anterior_to_posterior_TPM_ratio": 690.785941760066
+    },
+    {
+      "gene_id": "AAEL004522",
+      "condition": "24 h blood-fed",
+      "anterior_TPM": 35707.21130704233,
+      "posterior_TPM": 115.23457053096325,
+      "anterior_to_posterior_TPM_ratio": 309.86544352545565
+    }
+  ],
+  "directional_description": "Lipase 1 and CHYM decline after a 24h peak; GAM1 increases from 24 to 48h; LRIM16 declines in whole gut.",
+  "interpretation": "The early digestive/antimicrobial contrast provides context for selected genes. It does not validate a day-7 effect or fat-body granulocyte expansion.",
+  "limitations": [
+    "This is independent anatomical and early temporal context, not replication of the D2-D7 contrast.",
+    "The external endpoint is 48 hours (day 2); there is no day-7 measurement.",
+    "Whole gut and dissected regions are bulk tissues, not EC-like 1 or granulocyte populations.",
+    "The source used chicken blood and a different laboratory protocol/colony from the single-cell study.",
+    "Published condition-level TPM summaries do not expose replicate-level values in these workbooks.",
+    "TPM and mean per-cell CP10K differ in assay and weighting; absolute magnitudes are not compared.",
+    "Abdomen is not purified fat body. LRIM16 gut decrease does not test the fat-body composition result.",
+    "An ID missing from curated functional tables is not evidence of zero expression or an absent gene.",
+    "No p-values, FDR estimates, error bars or biological confidence intervals are calculated from these summaries."
+  ],
+  "checks": {
+    "exact_AAEL_matching": true,
+    "no_gene_imputation": true,
+    "unique_gene_condition_rows": 16,
+    "nonnegative_finite_TPM": true,
+    "no_inferential_columns": true
+  },
+  "figure": "results/external/external_context_summary.png"
+}

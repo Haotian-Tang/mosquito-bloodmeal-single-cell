@@ -1,0 +1,28 @@
+{
+  "focus": [
+    "Digestion | Peptidases",
+    "Digestion | Lipid Digestion",
+    "Digestion | Lipid Transporters",
+    "Digestion | Sugar Transporters",
+    "Digestion | Amino Acid Transporters",
+    "Digestion | AmylasesMaltases & Glucosidases",
+    "Metabolism | Glycolysis/Gluconeogenesis",
+    "Metabolism | TCA_cycle",
+    "Metabolism | Oxidative_phosphorylation",
+    "Metabolism | Glutathione_metabolism",
+    "Metabolism | Fatty_acid_biosynthesis",
+    "Metabolism | Fatty_acid_degradation",
+    "Immunity | Effector Molecules",
+    "Immunity | Recognition",
+    "Immunity | Stress",
+    "Immunity | RNAinterference",
+    "Immune family | IMDSIG",
+    "Immune family | TOLLSIG"
+  ],
+  "min_variable_members": 3,
+  "min_cells": 30,
+  "score": "Mean gene z-score of log1p CP10K expression, standardized across all retained cells within each tissue",
+  "comparisons": "Observed day7 - day2 mean program score within author reference cell type",
+  "pvalues": false,
+  "cross_tissue_absolute_scores_comparable": false
+}

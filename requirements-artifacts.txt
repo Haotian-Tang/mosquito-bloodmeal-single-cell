@@ -1,0 +1,2 @@
+# Optional DOCX authoring only; not needed for scientific analysis
+python-docx==1.2.0

@@ -1,0 +1,15 @@
+{
+  "contrast": "day7 / day2",
+  "min_cells_per_type_timepoint": 30,
+  "gene_filter": "max detection >=10%, sum raw counts >=20, mean CPM >=10",
+  "candidate": "abs(log2((CPM7+1)/(CPM2+1))) >=1; descriptive threshold only",
+  "normalization_sensitivity": "ratio of per-cell mean CP10K with +1 pseudocount",
+  "balanced_cell_sensitivity": "20 subsamples; equal n=min(n2,n7,500), without replacement, seed 42",
+  "thinning_sensitivity": "cells >=500 host UMIs, binomial thinning to expected 500 UMIs per cell, seed 42",
+  "stability_flag": "candidate + same direction under two normalization choices and thinning + >=90% balanced-cell sign agreement",
+  "biological_replication": false,
+  "p_values_computed": false,
+  "FDR_computed": false,
+  "bootstrap_confidence_intervals": false,
+  "continuous_trajectory_fitted": false
+}

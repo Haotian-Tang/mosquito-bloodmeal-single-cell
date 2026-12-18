@@ -1,0 +1,29 @@
+{
+  "inspection_date": "2026-11-29",
+  "article": "https://doi.org/10.1016/j.xgen.2025.100924",
+  "supplement_archive": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12366660/supplementaryFiles",
+  "method": "Read-only inspection of XLSX worksheet XML and shared strings, matching exact AAEL IDs. Sheet numbers below are workbook worksheet XML numbers.",
+  "AAEL008658": {
+    "source_abbreviation": "LRIM16",
+    "source_product": "leucine-rich immune protein (TM)",
+    "support": [
+      "mmc2.xlsx sheet1 row1847; sheet2 row96",
+      "mmc3.xlsx sheet1 row183; sheet2 row63; sheet4 row368",
+      "mmc4.xlsx sheet1 row2685; sheet2 row33",
+      "mmc7.xlsx sheet2 row368",
+      "mmc8.xlsx sheet1 row27; sheet2 row25 and row79; sheet5 row10"
+    ]
+  },
+  "AAEL000200": {
+    "source_abbreviation": "VLG-1",
+    "source_product": "unspecified product",
+    "support": [
+      "mmc8.xlsx sheet3 row19 labels gene as VLG-1 under Canonical immune pathways",
+      "mmc3.xlsx sheet4 row498 assigns Immunity / Signal Transduction / JASTSIG / VAGO; gene symbol is '-'",
+      "mmc7.xlsx sheet2 row498 assigns Signal Transduction / JASTSIG; symbol is N/A",
+      "mmc4.xlsx sheet1 rows222,3351,3994,15190 use unspecified product"
+    ],
+    "interpretation_limit": "Retain the source abbreviation without claiming a demonstrated antiviral role, cytokine activity, or response to PCLV in this analysis."
+  },
+  "scope": "Annotation provenance supports labels, not new functional validation. No supplementary p values are imported as time-effect evidence."
+}

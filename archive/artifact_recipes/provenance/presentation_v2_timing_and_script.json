@@ -1,0 +1,82 @@
+{
+  "presentation_date": "2026-12-08",
+  "main_slides": 10,
+  "backup_slides": 7,
+  "allocated_seconds": 346,
+  "talk_limit_seconds": 360,
+  "qa_seconds": 240,
+  "slides": [
+    {
+      "slide": 1,
+      "title": "Cell mixtures and immune expression after a mosquito bloodmeal",
+      "seconds": 15,
+      "english": "This project asks how cell mixtures affect our interpretation of mosquito immune expression after a bloodmeal. I examine both expression differences and associations between genes.",
+      "chinese": "开场提出自己的分析目的：研究细胞混合如何影响免疫基因表达差异及基因间关联的解释。"
+    },
+    {
+      "slide": 2,
+      "title": "Research question and study design",
+      "seconds": 40,
+      "english": "A tissue average can change because different cells were captured, or because expression differs inside a reference type. My extension asks whether gene patterns and gene associations persist within finer expression profiles. The public atlas sampled midgut and abdominal fat body at days two and seven after feeding. Seven females supplied paired tissues at each day, pooled separately. This gives four libraries, with one pool per tissue and day. The biological time comparison remains exploratory.",
+      "chinese": "问题是免疫表达差异分布在哪些参考类型、粒细胞内部又是否有不同的表达群。两天合计14只蚊子；每一天同7只提供配对组织，分别混池。4文库不是4个同条件重复。"
+    },
+    {
+      "slide": 3,
+      "title": "Immune expression differs across cell types",
+      "seconds": 45,
+      "english": "This heatmap compares eight selected immune-associated genes across six fat-body reference types. Red means higher observed expression on day seven and blue means lower. Lysozyme decreases across all six types, while VLG-one increases. LRIM-nine and GRRP vary by cell type. Therefore, describing the tissue as uniformly more immune-active would miss the gene-specific patterns. Gray cells do not meet the expression and detection filter. These colors show effect sizes, rather than statistical significance.",
+      "chinese": "这是新做的跨类型效应热图。每格是汇总原始counts计算CPM后的加1log2比值，不是p值。LYSC4全6类下降，VLG1全6类升高，LRIM9/GRRP随类型而变。TP1/2/3是3类trophocytes。源面板是注释驱动的有意选择，不是无偏发现列表。"
+    },
+    {
+      "slide": 4,
+      "title": "Whole-transcriptome context within granulocytes",
+      "seconds": 45,
+      "english": "The MA plot places selected genes in their whole-transcriptome context. Each point is one detected gene. The horizontal axis shows average abundance, and the vertical axis shows the day-seven to day-two expression contrast. Among fourteen thousand three hundred nineteen detected genes, the effect and technical-direction rules retain two hundred twenty-nine as higher on day two and two hundred forty-seven as higher on day seven. Lysozyme and VLG-one lie on opposite sides. This is an effect landscape, without a biological p-value axis.",
+      "chinese": "MA图是适合本设计的常规全基因差异表达展示。CPM来自每类细胞汇总counts。14319个检测到的基因，229/247是通过效应和原有技术方向规则的数量，不是显著DEGs。颜色使用原baseline的替代标准化、预期500UMI抽稀与平衡细胞子采样规则，与新exact1000UMI测试不同。"
+    },
+    {
+      "slide": 5,
+      "title": "Granulocyte profiles separate by day and library",
+      "seconds": 50,
+      "english": "I then reclustered all three thousand six hundred eighty-three author-labelled granulocytes. Both panels use the same UMAP coordinates. The analysis gives three provisional expression groups. G-zero contains every day-two cell, while G-one and G-two contain day-seven cells. This separation persists across nearby clustering settings, but day and library are inseparable. No group contains both days, so a state-matched temporal comparison is not estimable. I therefore examined the two profiles within the same day-seven library.",
+      "chinese": "新的粒细胞内部PCA/邻居图/Leiden/UMAP，没有回归或整合时间。G0全部D2，G1/G2全部D7。没有共同state，不能补0做固定state时间分解，也不能叫分化轨迹。接下来只在同一Day7文库内描述G1/G2异质性。"
+    },
+    {
+      "slide": 6,
+      "title": "Day 7 profiles differ in immune and cuticle RNA",
+      "seconds": 60,
+      "english": "The source paper already reported cuticle-associated granulocytes. I recover that known heterogeneity and quantify the profiles in this library. Larger dots mean more cells detect a transcript, and color compares expression within each gene. On day seven, G-one has higher LRIM-sixteen and Nim-B-two, whereas G-two has higher cuticle-associated transcripts. Both groups retain immune reference genes. My next question goes beyond identifying these groups: does mixing them create a stronger gene association than we see within each profile?",
+      "chinese": "原论文已经报告Gra-Cut及较低粒细胞marker/较高cuticle信号。这不是首次发现。此处重新聚类用于描述同一Day7文库的已知异质性，并作为检验混合如何影响基因关联的分析分组。点面积=检出率；颜色=每基因内缩放mean(log1pCP10K)。"
+    },
+    {
+      "slide": 7,
+      "title": "Profile definition changes gene associations",
+      "seconds": 55,
+      "english": "Here is the additional test. In day-seven cells, Nim-B-two and the cuticle gene have a pooled Spearman correlation of minus point four zero. It weakens to minus point zero five after profile adjustment. Because clustering used expression data, I repeated it without the four tested genes. The adjusted coefficient is then minus point one nine. Attenuation remains, but its size depends on the profile definition. Depth-matched medians show the same general pattern. Therefore, pooled anticorrelation alone is insufficient evidence for a regulatory trade-off within cells.",
+      "chinese": "这是新增自己的探索问题，不把论文已知的Gra-Cut再称新发现。比较4对免疫/cuticle基因的总体Spearman、G1/G2内Spearman，以及对每个基因秩扣除profile均值后残差的Pearson。状态来自同一表达数据，因此是描述性条件化，不能证明因果或基因调控；CP10K闭合和零值也会影响相关性。 排除4个被检验基因后聚类，NimB2-cuticle调整系数为−.189，调整幅度取决于profile定义；全细胞ARI.850，Day7内ARI.717。主图展示2个代表pair，完整4pair及群内/深度结果在报告和CSV。"
+    },
+    {
+      "slide": 8,
+      "title": "Conclusions",
+      "seconds": 30,
+      "english": "By day seven after feeding, selected digestive transcripts were lower than on day two. Immune-associated expression changed selectively: lysozyme decreased while VLG-1 increased. Day-seven granulocytes also showed contrasting immune-marker and cuticle-associated RNA profiles. Our added analysis shows that mixing these profiles can strengthen pooled gene anticorrelation, without establishing a regulatory tradeoff.",
+      "chinese": "吸血后第7天，所选消化相关转录本低于第2天。免疫相关表达有选择地变化：lysozyme降低、VLG-1升高。第7天粒细胞还存在免疫marker较高和cuticle相关RNA较高的不同表达特征。我们新增的分析显示，混合这些表达群会增强总体负相关，不能直接解释为基因相互抑制。"
+    },
+    {
+      "slide": 9,
+      "title": "References",
+      "seconds": 3,
+      "english": "These are the primary study and analysis-method references.",
+      "chinese": "文献页只短暂停留，无需逐条朗读。"
+    },
+    {
+      "slide": 10,
+      "title": "Thank you",
+      "seconds": 3,
+      "english": "Thank you. I am happy to take questions.",
+      "chinese": "停留此页，进入Q&A。"
+    }
+  ],
+  "content_slides": 8,
+  "visible_slides": 10
+}

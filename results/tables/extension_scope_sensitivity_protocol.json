@@ -1,0 +1,12 @@
+{
+  "status": "Secondary exploratory check added after inspecting primary decomposition",
+  "cutoffs": [
+    1,
+    30,
+    100
+  ],
+  "requirement": "A type must meet cutoff at BOTH endpoints; absent types excluded",
+  "purpose": "Check dependence on the common-compartment definition, especially rare high-expression populations",
+  "new_gene_discovery_thresholds": false,
+  "primary_protocol_unchanged": true
+}

@@ -1,0 +1,1191 @@
+{
+  "status": "PASS",
+  "checks": 296,
+  "results": [
+    {
+      "check": "all inherited granulocytes preserved",
+      "passed": true
+    },
+    {
+      "check": "all source genes retained",
+      "passed": true
+    },
+    {
+      "check": "state raw layer identical to original integer counts",
+      "passed": true
+    },
+    {
+      "check": "integer count layer",
+      "passed": true
+    },
+    {
+      "check": "all cells qualify at1000",
+      "passed": true
+    },
+    {
+      "check": "finite shared UMAP coordinates",
+      "passed": true
+    },
+    {
+      "check": "three provisional clusters",
+      "passed": true
+    },
+    {
+      "check": "complete day/library separation observed",
+      "passed": true
+    },
+    {
+      "check": "state count G0 day2",
+      "passed": true
+    },
+    {
+      "check": "state captured fraction G0 day2",
+      "passed": true
+    },
+    {
+      "check": "state count G0 day7",
+      "passed": true
+    },
+    {
+      "check": "state captured fraction G0 day7",
+      "passed": true
+    },
+    {
+      "check": "state count G1 day2",
+      "passed": true
+    },
+    {
+      "check": "state captured fraction G1 day2",
+      "passed": true
+    },
+    {
+      "check": "state count G1 day7",
+      "passed": true
+    },
+    {
+      "check": "state captured fraction G1 day7",
+      "passed": true
+    },
+    {
+      "check": "state count G2 day2",
+      "passed": true
+    },
+    {
+      "check": "state captured fraction G2 day2",
+      "passed": true
+    },
+    {
+      "check": "state count G2 day7",
+      "passed": true
+    },
+    {
+      "check": "state captured fraction G2 day7",
+      "passed": true
+    },
+    {
+      "check": "independent same-graph ARI resolution_0.3",
+      "passed": true
+    },
+    {
+      "check": "independent same-graph ARI resolution_0.5",
+      "passed": true
+    },
+    {
+      "check": "independent same-graph ARI seed_17",
+      "passed": true
+    },
+    {
+      "check": "independent exact-depth graph ARI",
+      "passed": true
+    },
+    {
+      "check": "independent state-day NMI",
+      "passed": true
+    },
+    {
+      "check": "association has no p-values",
+      "passed": true
+    },
+    {
+      "check": "no states meet common-state coverage",
+      "passed": true
+    },
+    {
+      "check": "state temporal accounting non-estimability retained",
+      "passed": true
+    },
+    {
+      "check": "zero temporal common-state coverage",
+      "passed": true
+    },
+    {
+      "check": "unknown state estimates are missing not zero",
+      "passed": true
+    },
+    {
+      "check": "independent day7 means AAEL000200",
+      "passed": true
+    },
+    {
+      "check": "independent day7 effect AAEL000200",
+      "passed": true
+    },
+    {
+      "check": "technical direction fraction AAEL000200",
+      "passed": true
+    },
+    {
+      "check": "independent day7 means AAEL001704",
+      "passed": true
+    },
+    {
+      "check": "independent day7 effect AAEL001704",
+      "passed": true
+    },
+    {
+      "check": "technical direction fraction AAEL001704",
+      "passed": true
+    },
+    {
+      "check": "independent day7 means AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "independent day7 effect AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "technical direction fraction AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "independent day7 means AAEL015163",
+      "passed": true
+    },
+    {
+      "check": "independent day7 effect AAEL015163",
+      "passed": true
+    },
+    {
+      "check": "technical direction fraction AAEL015163",
+      "passed": true
+    },
+    {
+      "check": "independent day7 means AAEL017132",
+      "passed": true
+    },
+    {
+      "check": "independent day7 effect AAEL017132",
+      "passed": true
+    },
+    {
+      "check": "technical direction fraction AAEL017132",
+      "passed": true
+    },
+    {
+      "check": "independent day7 means AAEL019650",
+      "passed": true
+    },
+    {
+      "check": "independent day7 effect AAEL019650",
+      "passed": true
+    },
+    {
+      "check": "technical direction fraction AAEL019650",
+      "passed": true
+    },
+    {
+      "check": "MA unique gene-type observations",
+      "passed": true
+    },
+    {
+      "check": "MA descriptive highlight rule",
+      "passed": true
+    },
+    {
+      "check": "no revision inference columns",
+      "passed": true
+    },
+    {
+      "check": "revision preserves baseline effects midgut",
+      "passed": true
+    },
+    {
+      "check": "MA ratios independently recomputed midgut",
+      "passed": true
+    },
+    {
+      "check": "MA abundance arithmetic midgut",
+      "passed": true
+    },
+    {
+      "check": "revision preserves baseline effects fatbody",
+      "passed": true
+    },
+    {
+      "check": "MA ratios independently recomputed fatbody",
+      "passed": true
+    },
+    {
+      "check": "MA abundance arithmetic fatbody",
+      "passed": true
+    },
+    {
+      "check": "PNG/SVG present granulocyte_state_umap_main",
+      "passed": true
+    },
+    {
+      "check": "PNG/SVG present granulocyte_state_dotplot_main",
+      "passed": true
+    },
+    {
+      "check": "PNG/SVG present expression_granulocyte_MA_main",
+      "passed": true
+    },
+    {
+      "check": "PNG/SVG present expression_immune_effect_heatmap_main",
+      "passed": true
+    },
+    {
+      "check": "violin includes all day7 gene-cell observations",
+      "passed": true
+    },
+    {
+      "check": "violin retains fixed day7 states",
+      "passed": true
+    },
+    {
+      "check": "violin cell and gene IDs present",
+      "passed": true
+    },
+    {
+      "check": "violin raw gene counts identical",
+      "passed": true
+    },
+    {
+      "check": "violin library totals identical",
+      "passed": true
+    },
+    {
+      "check": "violin CP10K arithmetic",
+      "passed": true
+    },
+    {
+      "check": "violin log transform arithmetic",
+      "passed": true
+    },
+    {
+      "check": "violin count AAEL008658G1",
+      "passed": true
+    },
+    {
+      "check": "violin mean/detection AAEL008658G1",
+      "passed": true
+    },
+    {
+      "check": "violin count AAEL008658G2",
+      "passed": true
+    },
+    {
+      "check": "violin mean/detection AAEL008658G2",
+      "passed": true
+    },
+    {
+      "check": "violin count AAEL019650G1",
+      "passed": true
+    },
+    {
+      "check": "violin mean/detection AAEL019650G1",
+      "passed": true
+    },
+    {
+      "check": "violin count AAEL019650G2",
+      "passed": true
+    },
+    {
+      "check": "violin mean/detection AAEL019650G2",
+      "passed": true
+    },
+    {
+      "check": "violin count AAEL015163G1",
+      "passed": true
+    },
+    {
+      "check": "violin mean/detection AAEL015163G1",
+      "passed": true
+    },
+    {
+      "check": "violin count AAEL015163G2",
+      "passed": true
+    },
+    {
+      "check": "violin mean/detection AAEL015163G2",
+      "passed": true
+    },
+    {
+      "check": "violin count AAEL001704G1",
+      "passed": true
+    },
+    {
+      "check": "violin mean/detection AAEL001704G1",
+      "passed": true
+    },
+    {
+      "check": "violin count AAEL001704G2",
+      "passed": true
+    },
+    {
+      "check": "violin mean/detection AAEL001704G2",
+      "passed": true
+    },
+    {
+      "check": "violin PNG/SVG present",
+      "passed": true
+    },
+    {
+      "check": "association exact Day7 cells",
+      "passed": true
+    },
+    {
+      "check": "association fixed original profiles",
+      "passed": true
+    },
+    {
+      "check": "association original host totals",
+      "passed": true
+    },
+    {
+      "check": "association raw count columns identical",
+      "passed": true
+    },
+    {
+      "check": "association original CP10K arithmetic",
+      "passed": true
+    },
+    {
+      "check": "association coefficient observations unique",
+      "passed": true
+    },
+    {
+      "check": "association feature-exclusion ARI",
+      "passed": true
+    },
+    {
+      "check": "association Day7 feature-exclusion ARI",
+      "passed": true
+    },
+    {
+      "check": "association tested genes excluded from graph",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Pooled Day 7 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile-adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile + original-depth adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G1 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G2 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Pooled Day 7 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile-adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile + original-depth adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G1 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G2 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Pooled Day 7 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile-adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile + original-depth adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G1 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G2 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Pooled Day 7 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile-adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile + original-depth adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G1 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G2 Original 0",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Original 0",
+      "passed": true
+    },
+    {
+      "check": "association technical draw total 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Pooled Day 7 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile-adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile + original-depth adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G1 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G2 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Pooled Day 7 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile-adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile + original-depth adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G1 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G2 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Pooled Day 7 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile-adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile + original-depth adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G1 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G2 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Pooled Day 7 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile-adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile + original-depth adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G1 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G2 Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 17",
+      "passed": true
+    },
+    {
+      "check": "association technical draw total 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Pooled Day 7 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile-adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile + original-depth adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G1 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G2 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Pooled Day 7 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile-adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile + original-depth adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G1 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G2 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Pooled Day 7 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile-adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile + original-depth adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G1 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G2 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Pooled Day 7 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile-adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile + original-depth adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G1 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G2 Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 29",
+      "passed": true
+    },
+    {
+      "check": "association technical draw total 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Pooled Day 7 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile-adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile + original-depth adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G1 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G2 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Pooled Day 7 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile-adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile + original-depth adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G1 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G2 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Pooled Day 7 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile-adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile + original-depth adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G1 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G2 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Pooled Day 7 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile-adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile + original-depth adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G1 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G2 Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 43",
+      "passed": true
+    },
+    {
+      "check": "association technical draw total 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Pooled Day 7 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile-adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile + original-depth adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G1 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G2 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Pooled Day 7 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile-adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile + original-depth adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G1 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G2 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Pooled Day 7 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile-adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile + original-depth adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G1 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G2 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Pooled Day 7 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile-adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile + original-depth adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G1 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G2 Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 71",
+      "passed": true
+    },
+    {
+      "check": "association technical draw total 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Pooled Day 7 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile-adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Profile + original-depth adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G1 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Within G2 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Pooled Day 7 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile-adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Profile + original-depth adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G1 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Within G2 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL019650/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Pooled Day 7 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile-adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Profile + original-depth adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G1 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Within G2 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL015163 Leave-pair-gene-out profile-adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Pooled Day 7 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile-adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Profile + original-depth adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G1 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Within G2 Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "independent association AAEL008658/AAEL001704 Leave-pair-gene-out profile-adjusted ranks Exact1000 101",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL001704Leave-pair-gene-out profile-adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL001704Pooled Day 7",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL001704Profile + original-depth adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL001704Profile-adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL001704Within G1",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL001704Within G2",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL015163Leave-pair-gene-out profile-adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL015163Pooled Day 7",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL015163Profile + original-depth adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL015163Profile-adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL015163Within G1",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL008658/AAEL015163Within G2",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL001704Leave-pair-gene-out profile-adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL001704Pooled Day 7",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL001704Profile + original-depth adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL001704Profile-adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL001704Within G1",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL001704Within G2",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL015163Leave-pair-gene-out profile-adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL015163Pooled Day 7",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL015163Profile + original-depth adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL015163Profile-adjusted ranks",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL015163Within G1",
+      "passed": true
+    },
+    {
+      "check": "association technical summary AAEL019650/AAEL015163Within G2",
+      "passed": true
+    },
+    {
+      "check": "association no inference columns",
+      "passed": true
+    },
+    {
+      "check": "association source Gra-Cut acknowledged",
+      "passed": true
+    },
+    {
+      "check": "association chart has four unique pairs",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL015163 pooled_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL015163 within_G1_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL015163 within_G2_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL015163 profile_adjusted_rank_correlation",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL015163 profile_depth_adjusted_rank_correlation",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL015163 leave_four_genes_out_adjusted_r",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL001704 pooled_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL001704 within_G1_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL001704 within_G2_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL001704 profile_adjusted_rank_correlation",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL001704 profile_depth_adjusted_rank_correlation",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL019650/AAEL001704 leave_four_genes_out_adjusted_r",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL015163 pooled_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL015163 within_G1_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL015163 within_G2_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL015163 profile_adjusted_rank_correlation",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL015163 profile_depth_adjusted_rank_correlation",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL015163 leave_four_genes_out_adjusted_r",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL001704 pooled_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL001704 within_G1_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL001704 within_G2_rho",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL001704 profile_adjusted_rank_correlation",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL001704 profile_depth_adjusted_rank_correlation",
+      "passed": true
+    },
+    {
+      "check": "association chart coefficient AAEL008658/AAEL001704 leave_four_genes_out_adjusted_r",
+      "passed": true
+    },
+    {
+      "check": "association chart feature-exclusion aliases match",
+      "passed": true
+    },
+    {
+      "check": "association scatter figure PNG/SVG present",
+      "passed": true
+    }
+  ],
+  "meaning": "Internal source/count/effect/cluster arithmetic and explicit non-estimability checks. No biological state or time-effect validation."
+}

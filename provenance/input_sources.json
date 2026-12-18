@@ -1,0 +1,141 @@
+[
+  {
+    "path": "data/source_audit/raw_counts/GSM8625521/GSM8625521_TV_M2_raw_barcodes.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625521/suppl/GSM8625521_TV_M2_raw_barcodes.tsv.gz",
+    "sha256": "88029abf7221f7195fbb39b07340fd0476c3b85741cef8e8f1533ee69711329d",
+    "bytes": 2238622
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625521/GSM8625521_TV_M2_raw_features.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625521/suppl/GSM8625521_TV_M2_raw_features.tsv.gz",
+    "sha256": "6293df13cbc783f42e266340c69787bbf9d423cbb86bb529f3fa58b27a7cf98c",
+    "bytes": 117745
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625521/GSM8625521_TV_M2_raw_matrix.mtx.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625521/suppl/GSM8625521_TV_M2_raw_matrix.mtx.gz",
+    "sha256": "7fcd0d4b7a569369c4988dd5d3879afc4029f23eac744125772b49734f47ebe3",
+    "bytes": 53641102
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625522/GSM8625522_TV_M10_raw_barcodes.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625522/suppl/GSM8625522_TV_M10_raw_barcodes.tsv.gz",
+    "sha256": "cad48a4c8830578b95312908a7d97fb53fcffcd7699b4aa49143d6380f3f2b96",
+    "bytes": 2238623
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625522/GSM8625522_TV_M10_raw_features.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625522/suppl/GSM8625522_TV_M10_raw_features.tsv.gz",
+    "sha256": "9b6f73c8872357e8413ebebfccaa604496e592943e426387216cf610bd5818e0",
+    "bytes": 117746
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625522/GSM8625522_TV_M10_raw_matrix.mtx.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625522/suppl/GSM8625522_TV_M10_raw_matrix.mtx.gz",
+    "sha256": "4aa57e2e6e1922ebbcde7b92fa3aaf8f459fbda29abd9a7b8f01de501395842e",
+    "bytes": 128212167
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625523/GSM8625523_TV_F6_raw_barcodes.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625523/suppl/GSM8625523_TV_F6_raw_barcodes.tsv.gz",
+    "sha256": "632c2f750e86e0c43860d452c4bddb04f367c5dd8b50d3583d54c00da94149fb",
+    "bytes": 2238622
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625523/GSM8625523_TV_F6_raw_features.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625523/suppl/GSM8625523_TV_F6_raw_features.tsv.gz",
+    "sha256": "8404cde7615d3c195665426384034c1d654afc09c0bd40d0f4a5e2a9b8507522",
+    "bytes": 117745
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625523/GSM8625523_TV_F6_raw_matrix.mtx.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625523/suppl/GSM8625523_TV_F6_raw_matrix.mtx.gz",
+    "sha256": "4e506b4c62cf1174ec738130f7f5696423c95d79f124a2f3efff2918e555fb76",
+    "bytes": 224866422
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625524/GSM8625524_TV_F14_raw_barcodes.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625524/suppl/GSM8625524_TV_F14_raw_barcodes.tsv.gz",
+    "sha256": "35b437fe1af70bc321311b55728310703978dcc6d6587825ec68b5e9086f4801",
+    "bytes": 2238623
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625524/GSM8625524_TV_F14_raw_features.tsv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625524/suppl/GSM8625524_TV_F14_raw_features.tsv.gz",
+    "sha256": "3979d2260935c382948ccb48651c8f1c3f2d30c539c3cee4ac3369449e73088a",
+    "bytes": 117746
+  },
+  {
+    "path": "data/source_audit/raw_counts/GSM8625524/GSM8625524_TV_F14_raw_matrix.mtx.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8625nnn/GSM8625524/suppl/GSM8625524_TV_F14_raw_matrix.mtx.gz",
+    "sha256": "69d1240152fe0dafdb2df7d2683114634ab08c0f20e47b070c025b98a8dbb48a",
+    "bytes": 260236642
+  },
+  {
+    "path": "data/source_audit/midgut_obs.bin",
+    "url": "https://aedes-cell-atlas.pasteur.cloud/midgut/api/v0.2/annotations/obs",
+    "sha256": "3cc07baa81593d0f0e6d802d733a4ce14b831aba03a09c55cb07ab05d0b2c43e",
+    "bytes": 971276
+  },
+  {
+    "path": "data/source_audit/midgut_var.bin",
+    "url": "https://aedes-cell-atlas.pasteur.cloud/midgut/api/v0.2/annotations/var",
+    "sha256": "8c689d34b42fff59b7da1dc962ead3bf85f42a4a889aed44e9d50df92b920014",
+    "bytes": 1400328
+  },
+  {
+    "path": "data/source_audit/midgut_schema.json",
+    "url": "https://aedes-cell-atlas.pasteur.cloud/midgut/api/v0.2/schema",
+    "sha256": "042104d3e7f02bf54423b6bfa0c89dfc5e4f97ac57b31e8ead9060cb0ed25c18",
+    "bytes": 28268
+  },
+  {
+    "path": "data/source_audit/fatbody_obs.bin",
+    "url": "https://aedes-cell-atlas.pasteur.cloud/fatbody/api/v0.2/annotations/obs",
+    "sha256": "fa0993bc766a0804b9fb51f7c392572111e9528c252f147ff9cf4f4ad9c6718d",
+    "bytes": 1781584
+  },
+  {
+    "path": "data/source_audit/fatbody_var.bin",
+    "url": "https://aedes-cell-atlas.pasteur.cloud/fatbody/api/v0.2/annotations/var",
+    "sha256": "43d8f1d87037494916be14798e27853ffed3a33bbf6bd26bf1fa3915f87d2d3b",
+    "bytes": 1400328
+  },
+  {
+    "path": "data/source_audit/fatbody_schema.json",
+    "url": "https://aedes-cell-atlas.pasteur.cloud/fatbody/api/v0.2/schema",
+    "sha256": "6ce9edb24afca9b4c4fc3a0c786f17b2a7a145064924ec0ac54ec0ba832eebd9",
+    "bytes": 28282
+  },
+  {
+    "path": "data/source_audit/author_code/README.md",
+    "url": "https://gitlab.pasteur.fr/api/v4/projects/hlopezma%2Faedescellatlas/repository/files/README.md/raw?ref=main",
+    "sha256": "73f4460c69d97e631bcd6e7bb4d025a03d4ba3f3d34f3fbf4f82adfa819cd22b",
+    "bytes": 269
+  },
+  {
+    "path": "data/source_audit/author_code/midgut_integration.R",
+    "url": "https://gitlab.pasteur.fr/api/v4/projects/hlopezma%2Faedescellatlas/repository/files/midgut_integration.R/raw?ref=main",
+    "sha256": "9fed4dfd55865d7d05eb289fa083a6bc5bc4f383a6423e8789f0904b171e70e3",
+    "bytes": 11319
+  },
+  {
+    "path": "data/source_audit/author_code/fatbody_integration.R",
+    "url": "https://gitlab.pasteur.fr/api/v4/projects/hlopezma%2Faedescellatlas/repository/files/fatbody_integration.R/raw?ref=main",
+    "sha256": "c7886202251ea887b7e3442610ffb86ad98cc2b6d4cf7283e6792c343c59460e",
+    "bytes": 11469
+  },
+  {
+    "path": "provenance/paper_supplements.zip",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12366660/supplementaryFiles",
+    "sha256": "d162c2723ca6a15abfc5288ce6f7976e793e357af98a2f5d40b0bed17c5dad07",
+    "bytes": 37654120,
+    "members": {
+      "provenance/paper_supplements/mmc2.xlsx": "5da7a71d91ddb50aee2cffb76442ec5aacf6f60637f46b50e6477d5b9edd6c9a",
+      "provenance/paper_supplements/mmc3.xlsx": "9533fc9c7a9e4370bd5e1997b8bc05f389fce12a3c7d9126baf265aa4dedad9d",
+      "provenance/paper_supplements/mmc4.xlsx": "bd433815305311ea06fcb440fc991d619da93662868e41fae36847ff37af0100",
+      "provenance/paper_supplements/mmc8.xlsx": "a057dbec36121872eb96e8867060017b677ff8b29fdeb989e5ff8f418fe30701",
+      "provenance/paper_supplements/mmc7.xlsx": "4505525a8ea01a37c3bb283173d3048c2130376894ec6a792f605d185d4a27b4"
+    }
+  }
+]

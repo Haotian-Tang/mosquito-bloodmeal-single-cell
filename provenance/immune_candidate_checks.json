@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "source_gene_ids_unique": true,
+  "all_source_immune_members_present": true,
+  "decomposition_identity_max_error": 1.7763568394002505e-15,
+  "independent_baseline_granulocyte_mean_max_error": 1.0141373643079987e-05,
+  "independent_baseline_detection_max_error": 8.548717289613705e-15,
+  "LRIM16_detection_failure_preserved": true,
+  "zero_robust_reversals_preserved": true,
+  "granulocyte_target_qualification_does_not_change_cells": true,
+  "no_pvalue_or_FDR_columns_added": true,
+  "scope": "Internal identity/source/arithmetic checks; not external biological validation"
+}

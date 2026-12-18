@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "genes_excluded": [
+    "AAEL019650",
+    "AAEL008658",
+    "AAEL015163",
+    "AAEL001704"
+  ],
+  "genes_that_were_original_HVGs": [
+    "AAEL019650",
+    "AAEL008658",
+    "AAEL015163",
+    "AAEL001704"
+  ],
+  "HVG_count_after_exclusion": 1491,
+  "all_cell_ARI_to_original": 0.8503133791491119,
+  "Day7_ARI_to_original": 0.7173063363685547,
+  "all_cell_cluster_counts": {
+    "1": 1647,
+    "0": 1129,
+    "2": 907
+  },
+  "Day7_cluster_counts": {
+    "1": 1647,
+    "2": 907
+  },
+  "day_by_cluster": {
+    "2": {
+      "0": 1129,
+      "1": 0,
+      "2": 0
+    },
+    "7": {
+      "0": 0,
+      "1": 1647,
+      "2": 907
+    }
+  },
+  "labels_inferred_from_same_data": true,
+  "interpretation": "Direct tested-gene feature exclusion, not independent biological validation"
+}

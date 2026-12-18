@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "purpose": "Conventional distribution display for a same-library expression contrast, following exploratory granulocyte clustering",
+  "input": "results/revision/granulocyte_exploratory_states.h5ad",
+  "selection": "All original cells with day==7 and exploratory_state in G1/G2; include zero-count cells and all tails",
+  "labels": "Keep original exploratory_state labels fixed. No new clustering or use of UMAP coordinates",
+  "genes": [
+    {
+      "gene_id": "AAEL008658",
+      "label": "LRIM16"
+    },
+    {
+      "gene_id": "AAEL019650",
+      "label": "NimB2"
+    },
+    {
+      "gene_id": "AAEL015163",
+      "label": "Cuticle protein"
+    },
+    {
+      "gene_id": "AAEL001704",
+      "label": "CPLCA3"
+    }
+  ],
+  "panel_selection": "Previous hemocyte reference genes plus the selected cuticle-associated markers; chosen after the exploratory state results, not a discovery-validation panel",
+  "normalization": "CP10K = original integer selected-gene count / total integer host counts across all 19763 genes *10000; plot natural log1p(CP10K)",
+  "violin": "Matplotlib Gaussian KDE, bw_method=0.3, 100 evaluation points; each violin normalized to the same maximum width, not scaled by cell count",
+  "summary_overlay": "Black line is the 25th-to-75th percentile interval; white point is the median; quantiles computed on all cell log1p-CP10K values including zeros",
+  "axes": "Independent vertical limits in each facet, identical log1p CP10K units; labels report group cell counts, with detection fractions retained in the source table",
+  "verification": "Cell counts, linear CP10K means and detection fractions must match script 23 original Day7 G2-vs-G1 output; selected log1p values must agree with stored normalized X to float precision",
+  "replication": "A single Day-7 pooled library; cells are subsamples, not biological replicates",
+  "inference": "No p values, FDR, significance brackets, biological intervals, subtype validation, trajectory, or causal interpretation",
+  "interpretation_limit": "Cuticle-associated transcripts and lower reference immune-marker means can reflect genuine expression, ambient RNA, co-isolation or unresolved mixtures. The display does not diagnose the source"
+}

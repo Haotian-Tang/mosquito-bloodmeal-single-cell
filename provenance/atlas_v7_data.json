@@ -1,0 +1,248 @@
+{
+  "input": "data/processed/fatbody.h5ad",
+  "input_sha256": "e731b240ca9b50f3fd21b867b17804d9092654f09de5a9c6d219c90e5c78f699",
+  "embedding": "saved X_umap; not recomputed or integrated",
+  "n_plotted_cells": 27726,
+  "n_source_labels": 16,
+  "n_visual_groups": 9,
+  "day_counts": {
+    "2": 13400,
+    "7": 14326
+  },
+  "labels": [
+    {
+      "author_cell_type": "Epidermal_cell",
+      "n_day2": 286,
+      "n_day7": 1026,
+      "n_total": 1312,
+      "display_group": "Epidermal cells",
+      "display_color": "#7A7A7A"
+    },
+    {
+      "author_cell_type": "Fat_body_Yolk_cell_1",
+      "n_day2": 2058,
+      "n_day7": 2247,
+      "n_total": 4305,
+      "display_group": "Yolk cells",
+      "display_color": "#9B9F17"
+    },
+    {
+      "author_cell_type": "Fat_body_Yolk_cell_2",
+      "n_day2": 350,
+      "n_day7": 359,
+      "n_total": 709,
+      "display_group": "Yolk cells",
+      "display_color": "#9B9F17"
+    },
+    {
+      "author_cell_type": "Fat_body_Yolk_cell_3",
+      "n_day2": 61,
+      "n_day7": 39,
+      "n_total": 100,
+      "display_group": "Yolk cells",
+      "display_color": "#9B9F17"
+    },
+    {
+      "author_cell_type": "Fat_body_Yolk_cell_4",
+      "n_day2": 1,
+      "n_day7": 54,
+      "n_total": 55,
+      "display_group": "Yolk cells",
+      "display_color": "#9B9F17"
+    },
+    {
+      "author_cell_type": "Hemocyte_Granulocyte",
+      "n_day2": 1129,
+      "n_day7": 2554,
+      "n_total": 3683,
+      "display_group": "Granulocytes",
+      "display_color": "#E17C34"
+    },
+    {
+      "author_cell_type": "Hemocyte_Oenocytoid",
+      "n_day2": 77,
+      "n_day7": 153,
+      "n_total": 230,
+      "display_group": "Oenocytoids",
+      "display_color": "#D62728"
+    },
+    {
+      "author_cell_type": "Muscle_cell",
+      "n_day2": 392,
+      "n_day7": 643,
+      "n_total": 1035,
+      "display_group": "Muscle cells",
+      "display_color": "#56B4E9"
+    },
+    {
+      "author_cell_type": "Neuroendocrine_cell",
+      "n_day2": 103,
+      "n_day7": 401,
+      "n_total": 504,
+      "display_group": "Neuroendocrine cells",
+      "display_color": "#8C564B"
+    },
+    {
+      "author_cell_type": "Oenocyte",
+      "n_day2": 122,
+      "n_day7": 373,
+      "n_total": 495,
+      "display_group": "Oenocytes",
+      "display_color": "#B279A2"
+    },
+    {
+      "author_cell_type": "Oenocyte_like",
+      "n_day2": 0,
+      "n_day7": 39,
+      "n_total": 39,
+      "display_group": "Oenocytes",
+      "display_color": "#B279A2"
+    },
+    {
+      "author_cell_type": "Tracheoblast",
+      "n_day2": 814,
+      "n_day7": 808,
+      "n_total": 1622,
+      "display_group": "Tracheoblasts",
+      "display_color": "#009E73"
+    },
+    {
+      "author_cell_type": "Trophocyte_1",
+      "n_day2": 6350,
+      "n_day7": 1737,
+      "n_total": 8087,
+      "display_group": "Trophocytes",
+      "display_color": "#4C78A8"
+    },
+    {
+      "author_cell_type": "Trophocyte_2",
+      "n_day2": 1354,
+      "n_day7": 3161,
+      "n_total": 4515,
+      "display_group": "Trophocytes",
+      "display_color": "#4C78A8"
+    },
+    {
+      "author_cell_type": "Trophocyte_3",
+      "n_day2": 275,
+      "n_day7": 606,
+      "n_total": 881,
+      "display_group": "Trophocytes",
+      "display_color": "#4C78A8"
+    },
+    {
+      "author_cell_type": "Trophocyte_4",
+      "n_day2": 28,
+      "n_day7": 126,
+      "n_total": 154,
+      "display_group": "Trophocytes",
+      "display_color": "#4C78A8"
+    }
+  ],
+  "groups": [
+    {
+      "display_group": "Trophocytes",
+      "n_day2": 8007,
+      "n_day7": 5630,
+      "n_total": 13637,
+      "display_color": "#4C78A8"
+    },
+    {
+      "display_group": "Yolk cells",
+      "n_day2": 2470,
+      "n_day7": 2699,
+      "n_total": 5169,
+      "display_color": "#9B9F17"
+    },
+    {
+      "display_group": "Granulocytes",
+      "n_day2": 1129,
+      "n_day7": 2554,
+      "n_total": 3683,
+      "display_color": "#E17C34"
+    },
+    {
+      "display_group": "Oenocytoids",
+      "n_day2": 77,
+      "n_day7": 153,
+      "n_total": 230,
+      "display_color": "#D62728"
+    },
+    {
+      "display_group": "Oenocytes",
+      "n_day2": 122,
+      "n_day7": 412,
+      "n_total": 534,
+      "display_color": "#B279A2"
+    },
+    {
+      "display_group": "Epidermal cells",
+      "n_day2": 286,
+      "n_day7": 1026,
+      "n_total": 1312,
+      "display_color": "#7A7A7A"
+    },
+    {
+      "display_group": "Muscle cells",
+      "n_day2": 392,
+      "n_day7": 643,
+      "n_total": 1035,
+      "display_color": "#56B4E9"
+    },
+    {
+      "display_group": "Neuroendocrine cells",
+      "n_day2": 103,
+      "n_day7": 401,
+      "n_total": 504,
+      "display_color": "#8C564B"
+    },
+    {
+      "display_group": "Tracheoblasts",
+      "n_day2": 814,
+      "n_day7": 808,
+      "n_total": 1622,
+      "display_color": "#009E73"
+    }
+  ],
+  "main_figure": "results/evidence_v7/fatbody_full_atlas_umap.png",
+  "full_label_companion": "results/evidence_v7/fatbody_full_atlas_16_labels.png",
+  "visual_grouping_only": true,
+  "all_cells_plotted_once": true,
+  "drawing_order_seed": 47,
+  "granulocyte_bar": {
+    "scope": "11 types with at least 100 cells on each day; proportions renormalized within this compartment",
+    "common_types": [
+      "Epidermal_cell",
+      "Fat_body_Yolk_cell_1",
+      "Fat_body_Yolk_cell_2",
+      "Hemocyte_Granulocyte",
+      "Muscle_cell",
+      "Neuroendocrine_cell",
+      "Oenocyte",
+      "Tracheoblast",
+      "Trophocyte_1",
+      "Trophocyte_2",
+      "Trophocyte_3"
+    ],
+    "values": [
+      {
+        "day": 2,
+        "granulocyte_cells": 1129,
+        "common_11_type_cells": 13233,
+        "captured_fraction": 0.08531701050404292
+      },
+      {
+        "day": 7,
+        "granulocyte_cells": 2554,
+        "common_11_type_cells": 13915,
+        "captured_fraction": 0.18354293927416457
+      }
+    ]
+  },
+  "required_scope_caption": "UMAP: all 27,726 fat-body cells. Bar: 11 shared types (13,233 / 13,915 cells).",
+  "limitations": [
+    "Display groups summarize author labels, not new cell annotations.",
+    "Captured fractions are not absolute tissue cell counts.",
+    "UMAP and fraction bar intentionally have different scopes."
+  ]
+}

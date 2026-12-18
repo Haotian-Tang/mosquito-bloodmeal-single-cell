@@ -1,0 +1,28 @@
+{
+  "presentation_date": "2026-12-08",
+  "title": "Cell mixtures and immune expression after a mosquito bloodmeal",
+  "purpose": "Determine how captured cell types and expression profiles influence the interpretation of immune-gene effects and gene associations in public mosquito single-cell data.",
+  "question": "Do observed immune expression patterns and gene associations depend on the captured cell mixture?",
+  "aims": [
+    "Describe genome-wide effect sizes and compare immune-associated patterns across reference cell types.",
+    "Explore expression heterogeneity within inherited granulocytes and characterize provisional states with source-annotated genes.",
+    "Test dependence on molecular depth, clustering choices, and captured state proportions.",
+    "Compare pooled and within-profile immune–cuticle associations in the same day-7 library, including state-adjusted rank correlations and molecular-depth sensitivity."
+  ],
+  "main_talk_policy": "Use the new expression landscape and within-granulocyte exploration as main results. Retain QC, the three known gut genes, the LRIM16 single-gene composition example, and the external early-gut comparison as optional background or backup evidence.",
+  "effect_plot": {
+    "choice": "MA plot",
+    "interpretation": "Abundance versus a descriptive regularized log2 expression ratio.",
+    "reason": "One pooled library per tissue and day does not support biological time-effect p-values or a significance-based volcano axis.",
+    "sources": [
+      "https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html",
+      "https://doi.org/10.1038/s41467-021-21038-1"
+    ]
+  },
+  "scope": {
+    "inherited": "Author cell selection, reference cell identities, and source annotation.",
+    "own_analysis": "Composition accounting, descriptive effect landscape, candidate prioritization, and focused pooled-versus-conditional gene-association sensitivity. Recomputed clusters serve as exploratory profiles.",
+    "inference": "Observed-library association and hypothesis generation. No replicated temporal DEGs, causal mechanism, lineage, or validated new cell type."
+  },
+  "literature_context": "Vial et al. already described a Gra-Cut subcluster with increased cuticle transcripts and lower granulocyte markers. Recovering that pattern is reanalysis. The project extension quantifies conditional gene associations, composition effects, and technical sensitivity; it is not the first discovery of cuticle-associated granulocytes."
+}

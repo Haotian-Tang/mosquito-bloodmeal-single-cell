@@ -1,0 +1,428 @@
+{
+  "status": "PASS",
+  "checks": 82,
+  "results": [
+    {
+      "check": "included_input_hash:data/author_fatbody_cells.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/author_midgut_cells.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/author_midgut_genes.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/gene_annotation.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/gene_set_membership.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/gene_sets.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/processed/fatbody_counts.h5ad",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/processed/midgut_counts.h5ad",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/atlas_repository_tree.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/author_code/README.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/author_code/fatbody_integration.R",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/author_code/midgut_integration.R",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/code_record.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/fastq_manifest.tsv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/fatbody_obs.bin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/fatbody_schema.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/fatbody_var.bin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/filelist.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/matrix_dimensions.tsv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/midgut_config.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/midgut_obs.bin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/midgut_schema.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/midgut_var.bin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "included_input_hash:data/source_audit/sample_manifest.tsv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:validate_revision.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:03_temporal_effects.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:make_walkthrough.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:06_validate.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:22_final_figures.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:validate_portable.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:05_report.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:26_gene_associations.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:01_prepare.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:package_project.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:10_validate_extension.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:validate_final_analysis.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:35_build_revision_report.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:write_project_inventory.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:20_immune_candidates.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:make_final_walkthrough.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:25_profile_distributions.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:download_data.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:00_extract_supplements.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:02_explore.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:24_expression_landscape.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:21_external_comparison.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:07_composition_state.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:extension_report.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:common.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:23_cell_states.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:33_build_revision_guide.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:32_build_guide.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:08_scope_sensitivity.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:04_programs.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:30_build_final_report.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:atlas_decode.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "portable_python:run_all.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no symbolic links in portable content",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut gene count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut retained cell counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut frozen integer count content",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut input integer counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut atlas UMI totals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut atlas detected genes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut two pooled libraries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut one library per day",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut normalized alignment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut preserved raw layer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut normalization sums",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody gene count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody retained cell counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody frozen integer count content",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody input integer counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody atlas UMI totals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody atlas detected genes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody two pooled libraries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody one library per day",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody normalized alignment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody preserved raw layer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody normalization sums",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "four pooled libraries total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "42173 retained cells total",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "biological_replication": false,
+  "meaning": "File identity, packaged-count reconciliation and arithmetic checks; not biological validation",
+  "libraries": {
+    "anndata": "0.13.3.post0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scanpy": "1.12.4",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "tissue": "midgut",
+    "cells": 14447,
+    "genes": 19763,
+    "reference_types": 13,
+    "leiden_clusters": 10,
+    "cluster_reference_ARI": 0.24309549241677425,
+    "integration_applied": false,
+    "UMAP_input": "Uncorrected log-normalized host counts"
+  },
+  {
+    "tissue": "fatbody",
+    "cells": 27726,
+    "genes": 19763,
+    "reference_types": 16,
+    "leiden_clusters": 25,
+    "cluster_reference_ARI": 0.4550655856876514,
+    "integration_applied": false,
+    "UMAP_input": "Uncorrected log-normalized host counts"
+  }
+]

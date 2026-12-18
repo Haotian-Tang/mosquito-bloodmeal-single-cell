@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "question": "Does a pooled expression contrast arise from captured-cell composition or within-reference-type expression?",
+  "scope": "Within each tissue, fixed reference types with >=100 cells at both endpoints; renormalize proportions within this common compartment",
+  "units": "Mean per-cell CP10K on the linear scale",
+  "min_cells_original": 100,
+  "min_cells_depth_subset": 30,
+  "composition": "sum_k (p7-p2)*(mu7+mu2)/2",
+  "within_type": "sum_k (p7+p2)*(mu7-mu2)/2",
+  "reference": "symmetric midpoint proportions; also check day2 and day7 reference weights",
+  "expression_filter": "mean observed CP10K >=0.5 and >=10% detection in either endpoint",
+  "reversal": "observed and fixed-composition log2 ratios have opposite signs; both abs >=0.5; +1 pseudocount",
+  "hidden": "abs(observed log2 ratio)<0.25, abs(fixed-composition log2 ratio)>=0.5, opposing nonzero components",
+  "composition_dominated": "abs(observed log2 ratio)>=0.5 and abs(C)/(abs(C)+abs(W))>=0.75",
+  "within_type_dominated": "abs(observed log2 ratio)>=0.5 and abs(W)/(abs(C)+abs(W))>=0.75",
+  "depth_targets": [
+    500,
+    1000
+  ],
+  "rarefaction": "Exact per-cell multivariate hypergeometric subsampling; restrict original cells to total>=target",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "robust_reversal": "original reversal + same reversal in >=4/5 rarefactions at EACH target + both endpoint reference within-type contrasts oppose original observed direction",
+  "prior_illustrative_genes": [
+    "AAEL012340",
+    "AAEL002360",
+    "AAEL004522"
+  ],
+  "resampling_unit": "Technical molecules within observed cells; not biological replicates",
+  "pvalues": false,
+  "causal_attribution": false,
+  "external_validation": false
+}

@@ -1,0 +1,9 @@
+{
+  "source_article": "https://doi.org/10.1016/j.xgen.2025.100924",
+  "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366660/",
+  "source_observation": "The source paper described a cuticle-associated granulocyte population Gra-Cut, with lower granulocyte markers and cuticle-related transcripts including CPLCA3.",
+  "revision_interpretation": "Operational G2 is compatible with the published Gra-Cut-like expression pattern. This reanalysis does not establish a new population or independently validate equivalence of cell identities.",
+  "additional_project_question": "Explore pooled versus within-profile immune/cuticle gene associations rather than relabelling the known population as a novel discovery.",
+  "literature_first_claim": false,
+  "independent_state_validation": false
+}

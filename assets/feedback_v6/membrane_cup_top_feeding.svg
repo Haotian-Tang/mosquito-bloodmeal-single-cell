@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="560" viewBox="0 0 600 560" fill="none">
+  <title>Generic top-membrane blood cup with mosquito above</title>
+  <desc>Original conceptual membrane-feeding illustration. A mosquito stands above a sealed blood cup, its continuous legs resting on the top membrane and its proboscis entering through that membrane. This is not a representation of the study's exact Hemotek hardware or orientation.</desc>
+  <g stroke="#164678" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M126 285V461C126 493 474 493 474 461V285" fill="#EDF2F4" stroke-width="5"/>
+    <path d="M140 333V452C140 478 460 478 460 452V333Z" fill="#D98283" stroke="none"/>
+    <ellipse cx="300" cy="333" rx="160" ry="20" fill="#E4A2A1" stroke="#C75D61" stroke-width="2.5"/>
+    <g fill="#BB5057" stroke="#EBAFAC" stroke-width="3">
+      <ellipse cx="187" cy="374" rx="18" ry="10" transform="rotate(-20 187 374)"/>
+      <ellipse cx="263" cy="400" rx="19" ry="11" transform="rotate(24 263 400)"/>
+      <ellipse cx="345" cy="368" rx="18" ry="10" transform="rotate(-12 345 368)"/>
+      <ellipse cx="412" cy="412" rx="17" ry="10" transform="rotate(20 412 412)"/>
+      <ellipse cx="199" cy="439" rx="17" ry="9" transform="rotate(-8 199 439)"/>
+      <ellipse cx="329" cy="446" rx="18" ry="10" transform="rotate(-20 329 446)"/>
+    </g>
+    <path d="M147 316V438" stroke="white" stroke-width="6" opacity=".9"/>
+    <path d="M454 316V435" stroke="#B9CDD5" stroke-width="3"/>
+    <ellipse cx="300" cy="285" rx="174" ry="23" fill="#F8DEC2" stroke-width="5"/>
+    <ellipse cx="300" cy="285" rx="158" ry="16" stroke="#DC813A" stroke-width="3"/>
+    <path d="M139 295Q300 329 461 295" stroke="#187F89" stroke-width="8"/>
+    <g id="six-continuous-legs" stroke-width="4.7">
+      <path id="left-foreleg" d="M282 160 223 206 173 269"/>
+      <path id="right-foreleg" d="M292 168 254 221 217 267"/>
+      <path id="left-midleg" d="M301 157 311 221 278 265"/>
+      <path id="right-midleg" d="M309 163 349 216 333 264"/>
+      <path id="left-hindleg" d="M316 151 394 199 423 270"/>
+      <path id="right-hindleg" d="M320 158 412 226 452 277"/>
+    </g>
+    <path d="M299 133C318 92 366 46 407 41C428 39 419 62 400 80C369 110 332 134 303 142Z" fill="#DFEDF1" stroke-width="3.7"/>
+    <path d="M305 141C343 105 394 84 425 91C439 95 427 113 408 124C375 143 340 152 308 150Z" fill="#EFF5F7" stroke-width="3.7"/>
+    <g stroke="#9ABFCB" stroke-width="2">
+      <path d="M307 133 410 47M330 112 355 105M314 142 421 97M359 126 382 124"/>
+    </g>
+    <path d="M321 138C366 129 404 122 443 123L477 126C461 141 446 146 425 148L325 160Z" fill="#164678" stroke-width="3.5"/>
+    <g stroke="#6FB0BB" stroke-width="3">
+      <path d="m351 133 2 24m23-28 2 24m24-27 1 24m24-26 1 21m23-20 1 15"/>
+    </g>
+    <ellipse cx="300" cy="150" rx="28" ry="22" transform="rotate(-20 300 150)" fill="#164678" stroke-width="3.5"/>
+    <path d="M285 140Q295 131 310 137" stroke="#187F89" stroke-width="5"/>
+    <path d="M278 160 265 171" stroke-width="9"/>
+    <ellipse cx="253" cy="179" rx="14" ry="15" transform="rotate(30 253 179)" fill="#164678" stroke-width="3"/>
+    <circle cx="248" cy="178" r="4.3" fill="#CBE5E8" stroke="none"/>
+    <path d="M245 191 207 284" stroke-width="4"/>
+    <path d="M242 168 224 145 210 143M252 165 251 142 260 129" stroke-width="3"/>
+  </g>
+</svg>

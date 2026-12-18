@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "day": 7,
+  "states": {
+    "G1": 1464,
+    "G2": 1090
+  },
+  "genes": [
+    "AAEL008658",
+    "AAEL019650",
+    "AAEL015163",
+    "AAEL001704"
+  ],
+  "long_expression_rows": 10216,
+  "source_X_log1p_max_absolute_error": 3.0994593291922e-07,
+  "script23_linear_mean_max_absolute_error": 5.684341886080802e-14,
+  "script23_detection_max_absolute_error": 0.0,
+  "all_cells_and_zero_counts_retained": true,
+  "labels_refitted": false,
+  "coordinates_used": false,
+  "pvalues_computed": false,
+  "validated_subtypes": false,
+  "figure": "results/revision/granulocyte_day7_gene_violins.png",
+  "caption": "Same-Day-7 G1/G2 distributions using all 1,464 and 1,090 cells. Expression is log1p of raw-count CP10K. White points show medians and black bars show interquartile ranges; zero counts and tails are retained. Each violin has equal maximum width; facets use separate vertical limits. G1/G2 are fixed exploratory labels from one pooled library, not independently validated subtypes.",
+  "inputs": {
+    "results/revision/granulocyte_exploratory_states.h5ad": "df9bf5857e97b67b15595ce9aca9a1a69354eb43e0f3857094616a8890e67cde",
+    "results/revision/granulocyte_day7_G2_vs_G1_summary.csv": "eecbb87e3b12c2f887f6ba04d4af6d842a83a924d4c5dfb7025a2a06d1bbcaaf"
+  }
+}

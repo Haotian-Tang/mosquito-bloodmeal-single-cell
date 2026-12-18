@@ -1,0 +1,295 @@
+{
+  "status": "PASS",
+  "checks": 72,
+  "results": [
+    {
+      "check": "primary scope fixed at 100 cells",
+      "passed": true
+    },
+    {
+      "check": "two molecule targets and five fixed seeds",
+      "passed": true
+    },
+    {
+      "check": "no causal or inferential claim",
+      "passed": true
+    },
+    {
+      "check": "26 original/restricted/rarefied accounting identities",
+      "passed": true
+    },
+    {
+      "check": "identity error tolerance",
+      "passed": true
+    },
+    {
+      "check": "complete technical draw grid",
+      "passed": true
+    },
+    {
+      "check": "no duplicate gene-tissue-target-seed",
+      "passed": true
+    },
+    {
+      "check": "midgut all genes retained",
+      "passed": true
+    },
+    {
+      "check": "midgut exact decomposition",
+      "passed": true
+    },
+    {
+      "check": "midgut standardized delta is within component",
+      "passed": true
+    },
+    {
+      "check": "midgut finite primary effects",
+      "passed": true
+    },
+    {
+      "check": "midgut absolute share bounded",
+      "passed": true
+    },
+    {
+      "check": "midgut independent effect AAEL012340",
+      "passed": true
+    },
+    {
+      "check": "midgut independent composition AAEL012340",
+      "passed": true
+    },
+    {
+      "check": "midgut independent within AAEL012340",
+      "passed": true
+    },
+    {
+      "check": "midgut independent effect AAEL002360",
+      "passed": true
+    },
+    {
+      "check": "midgut independent composition AAEL002360",
+      "passed": true
+    },
+    {
+      "check": "midgut independent within AAEL002360",
+      "passed": true
+    },
+    {
+      "check": "midgut independent effect AAEL004522",
+      "passed": true
+    },
+    {
+      "check": "midgut independent composition AAEL004522",
+      "passed": true
+    },
+    {
+      "check": "midgut independent within AAEL004522",
+      "passed": true
+    },
+    {
+      "check": "midgut independent effect AAEL000549",
+      "passed": true
+    },
+    {
+      "check": "midgut independent composition AAEL000549",
+      "passed": true
+    },
+    {
+      "check": "midgut independent within AAEL000549",
+      "passed": true
+    },
+    {
+      "check": "midgut independent effect AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "midgut independent composition AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "midgut independent within AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "midgut independent effect AAEL023187",
+      "passed": true
+    },
+    {
+      "check": "midgut independent composition AAEL023187",
+      "passed": true
+    },
+    {
+      "check": "midgut independent within AAEL023187",
+      "passed": true
+    },
+    {
+      "check": "midgut reversal recurrence 500",
+      "passed": true
+    },
+    {
+      "check": "midgut reversal recurrence 1000",
+      "passed": true
+    },
+    {
+      "check": "midgut strict reversal result remains negative",
+      "passed": true
+    },
+    {
+      "check": "midgut scope consistency observed_log2_ratio",
+      "passed": true
+    },
+    {
+      "check": "midgut scope consistency standardized_log2_ratio",
+      "passed": true
+    },
+    {
+      "check": "midgut scope consistency composition_component",
+      "passed": true
+    },
+    {
+      "check": "midgut scope consistency within_type_component",
+      "passed": true
+    },
+    {
+      "check": "fatbody all genes retained",
+      "passed": true
+    },
+    {
+      "check": "fatbody exact decomposition",
+      "passed": true
+    },
+    {
+      "check": "fatbody standardized delta is within component",
+      "passed": true
+    },
+    {
+      "check": "fatbody finite primary effects",
+      "passed": true
+    },
+    {
+      "check": "fatbody absolute share bounded",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent effect AAEL012340",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent composition AAEL012340",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent within AAEL012340",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent effect AAEL002360",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent composition AAEL002360",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent within AAEL002360",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent effect AAEL004522",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent composition AAEL004522",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent within AAEL004522",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent effect AAEL000549",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent composition AAEL000549",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent within AAEL000549",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent effect AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent composition AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent within AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent effect AAEL023187",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent composition AAEL023187",
+      "passed": true
+    },
+    {
+      "check": "fatbody independent within AAEL023187",
+      "passed": true
+    },
+    {
+      "check": "fatbody reversal recurrence 500",
+      "passed": true
+    },
+    {
+      "check": "fatbody reversal recurrence 1000",
+      "passed": true
+    },
+    {
+      "check": "fatbody strict reversal result remains negative",
+      "passed": true
+    },
+    {
+      "check": "fatbody scope consistency observed_log2_ratio",
+      "passed": true
+    },
+    {
+      "check": "fatbody scope consistency standardized_log2_ratio",
+      "passed": true
+    },
+    {
+      "check": "fatbody scope consistency composition_component",
+      "passed": true
+    },
+    {
+      "check": "fatbody scope consistency within_type_component",
+      "passed": true
+    },
+    {
+      "check": "synthetic composition-only control",
+      "passed": true
+    },
+    {
+      "check": "synthetic within-only control",
+      "passed": true
+    },
+    {
+      "check": "report distinguishes reproduction and exploration",
+      "passed": true
+    },
+    {
+      "check": "negative reversal result disclosed",
+      "passed": true
+    },
+    {
+      "check": "not novel method or validated discovery",
+      "passed": true
+    }
+  ],
+  "interpretation": "Internal accounting and technical-sensitivity checks; not independent biological validation"
+}

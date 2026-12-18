@@ -1,0 +1,925 @@
+{
+  "status": "PASS",
+  "checks": 173,
+  "results": [
+    {
+      "check": "frozen_source:data/source_audit/midgut_obs.bin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_source:data/source_audit/midgut_var.bin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_source:data/source_audit/midgut_schema.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_source:data/source_audit/fatbody_obs.bin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_source:data/source_audit/fatbody_var.bin",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_source:data/source_audit/fatbody_schema.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_source:data/source_audit/author_code/README.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_source:data/source_audit/author_code/midgut_integration.R",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_source:data/source_audit/author_code/fatbody_integration.R",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_supplement:provenance/paper_supplements/mmc2.xlsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_supplement:provenance/paper_supplements/mmc3.xlsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_supplement:provenance/paper_supplements/mmc4.xlsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_supplement:provenance/paper_supplements/mmc8.xlsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_supplement:provenance/paper_supplements/mmc7.xlsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:validate_revision.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:03_temporal_effects.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:make_walkthrough.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:06_validate.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:22_final_figures.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:validate_portable.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:05_report.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:01_prepare.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:package_project.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:10_validate_extension.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:validate_final_analysis.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:35_build_revision_report.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:write_project_inventory.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:20_immune_candidates.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:make_final_walkthrough.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:25_profile_distributions.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:download_data.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:00_extract_supplements.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:02_explore.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:24_expression_landscape.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:21_external_comparison.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:07_composition_state.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:extension_report.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:common.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:23_cell_states.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:33_build_revision_guide.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:32_build_guide.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:08_scope_sensitivity.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:04_programs.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:30_build_final_report.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:atlas_decode.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "python_syntax:run_all.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "four independent pooled libraries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "author retained total",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exact author UMI and gene reconciliation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MT reconciliation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "published sets have unique members",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "134 gene sets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no contrast without minimum cells",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "23 eligible reference type contrasts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: unique cells/genes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: raw nonnegative integer counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: per-cell counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: log normalized values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: no inferential DE columns",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: finite primary effects",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: no duplicate gene-type pairs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: candidate definition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Enterocyte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Enterocyte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Enterocyte_like_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Enterocyte_like_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Enterocyte_like_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Enterocyte_like_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Enterocyte_like_4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Enterocyte_like_4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Enteroendocrine_cell_NPF",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Enteroendocrine_cell_NPF",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Enteroendocrine_cell_Orco",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Enteroendocrine_cell_Orco",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Hemocyte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Hemocyte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Intestinal_stem_cell_enteroblast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Intestinal_stem_cell_enteroblast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Visceral_muscle_cell_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Visceral_muscle_cell_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent effect Visceral_muscle_cell_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: independent CP10K Visceral_muscle_cell_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: program cell alignment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: program delta arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "midgut: UMAP finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: unique cells/genes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: raw nonnegative integer counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: per-cell counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: log normalized values",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: no inferential DE columns",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: finite primary effects",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: no duplicate gene-type pairs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: candidate definition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Epidermal_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Epidermal_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Fat_body_Yolk_cell_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Fat_body_Yolk_cell_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Fat_body_Yolk_cell_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Fat_body_Yolk_cell_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Fat_body_Yolk_cell_3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Fat_body_Yolk_cell_3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Hemocyte_Granulocyte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Hemocyte_Granulocyte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Hemocyte_Oenocytoid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Hemocyte_Oenocytoid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Muscle_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Muscle_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Neuroendocrine_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Neuroendocrine_cell",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Oenocyte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Oenocyte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Tracheoblast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Tracheoblast",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Trophocyte_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Trophocyte_1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Trophocyte_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Trophocyte_2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent effect Trophocyte_3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: independent CP10K Trophocyte_3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: program cell alignment",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: program delta arithmetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "fatbody: UMAP finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "population time-effect inference disabled",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "standalone embedded report figures",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "report no external script dependency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "report preserves design limits",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "gene explorer populated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SVG and PNG figure pairs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_cluster_reference_overlap.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_cluster_reference_overlap.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_qc_metrics_aligned.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:main_three_gene_story.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_temporal_program_thinned_heatmap.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_umap_author_cell_type.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_all_programs_Digestion.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_all_programs_Metabolism.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_umap_independent_leiden.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_temporal_program_heatmap.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_all_programs_Immunity.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_marker_heatmap.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_marker_heatmap.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_composition.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_umap_independent_leiden.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_temporal_program_thinned_heatmap.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_all_programs_Digestion.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_all_programs_Metabolism.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_temporal_program_heatmap.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_umap_timepoint.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_umap_timepoint.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_all_programs_Immunity.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_all_programs_Immune_family.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_pooled_MA.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:extension_immune_gene_contributors.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:01_retained_cells.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_extension_component_map.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_pooled_MA.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_program_depth_sensitivity.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_qc_metrics.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:extension_selected_examples_depth.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_extension_prior_gene_components.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_two_timepoint_program_profiles.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_extension_prior_gene_components.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_composition.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_two_timepoint_gene_profiles.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_all_programs_Immune_family.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_extension_component_map.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_qc_metrics_aligned.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_two_timepoint_program_profiles.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_qc_metrics.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:midgut_two_timepoint_gene_profiles.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "PNG signature:fatbody_umap_author_cell_type.png",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "biological_replication": false,
+  "internal_arithmetic_and_provenance_validation": true,
+  "external_biological_validation": false,
+  "optional_raw_sources_omitted": [
+    {
+      "path": "data/source_audit/raw_counts/GSM8625521/GSM8625521_TV_M2_raw_barcodes.tsv.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625521/GSM8625521_TV_M2_raw_features.tsv.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625521/GSM8625521_TV_M2_raw_matrix.mtx.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625522/GSM8625522_TV_M10_raw_barcodes.tsv.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625522/GSM8625522_TV_M10_raw_features.tsv.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625522/GSM8625522_TV_M10_raw_matrix.mtx.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625523/GSM8625523_TV_F6_raw_barcodes.tsv.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625523/GSM8625523_TV_F6_raw_features.tsv.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625523/GSM8625523_TV_F6_raw_matrix.mtx.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625524/GSM8625524_TV_F14_raw_barcodes.tsv.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625524/GSM8625524_TV_F14_raw_features.tsv.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    },
+    {
+      "path": "data/source_audit/raw_counts/GSM8625524/GSM8625524_TV_F14_raw_matrix.mtx.gz",
+      "reason": "Optional unfiltered source input not distributed; use --download for recovery and --require-raw to validate it"
+    }
+  ],
+  "all_original_raw_inputs_verified_in_this_run": false
+}

@@ -1,0 +1,9 @@
+{
+  "source": "Published Table S12",
+  "archive": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12366660/supplementaryFiles",
+  "article": "https://doi.org/10.1016/j.xgen.2025.100924",
+  "input_file": "mmc7.xlsx",
+  "method": "S12: Metabolism by KEGG Pathway, Immunity by SubClass. S7: Digestion by Group, Immune family by Family. Unique AAEL IDs.",
+  "programs": 134,
+  "annotations": 19805
+}

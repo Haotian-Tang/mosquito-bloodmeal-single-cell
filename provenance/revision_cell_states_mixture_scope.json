@@ -1,0 +1,11 @@
+{
+  "minimum_cells_per_state_day": 30,
+  "common_states": [],
+  "coverage": {
+    "2": 0.0,
+    "7": 0.0
+  },
+  "temporal_state_mixture_estimable": false,
+  "unobserved_state_means_imputed": false,
+  "reason": "No state is represented in both libraries."
+}

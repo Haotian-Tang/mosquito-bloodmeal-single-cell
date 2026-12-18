@@ -1,0 +1,18 @@
+{
+  "midgut": {
+    "sha256": "289495e1c0f8a688fc8629a29e321785de821bd4d9d97e8995f1a70667e7cddc",
+    "shape": [
+      14447,
+      19763
+    ],
+    "meaning": "Canonical CSR indptr/indices/integer values as little-endian int64, then newline-delimited ordered barcodes and genes. Independent of HDF5 serialization."
+  },
+  "fatbody": {
+    "sha256": "72236c41230e39da48457c58073d50f3c9787051bbc5b7407658b8fdb72b2281",
+    "shape": [
+      27726,
+      19763
+    ],
+    "meaning": "Canonical CSR indptr/indices/integer values as little-endian int64, then newline-delimited ordered barcodes and genes. Independent of HDF5 serialization."
+  }
+}

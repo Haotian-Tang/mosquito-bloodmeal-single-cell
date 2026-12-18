@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="680" height="420" viewBox="0 0 680 420" fill="none">
+  <title>Pool of exactly seven female mosquitoes</title>
+  <desc>Original vector sampling icon with exactly seven separate mosquito profiles, arranged four above and three below. No visible text is embedded.</desc>
+  <defs>
+    <g id="female-profile" stroke="#164678" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke-width="3.5">
+        <path d="M59 74 35 99 8 116M57 77 33 115 16 148M64 78 65 111 48 150M68 76 91 111 91 153M72 75 111 104 143 137M74 71 124 88 153 110"/>
+      </g>
+      <path d="M64 54C76 30 105 10 126 12C136 13 128 25 116 35C99 49 82 57 66 61Z" fill="#DFEDF1" stroke-width="2.7"/>
+      <path d="M68 59C87 45 113 34 130 38C140 41 129 51 118 56C100 64 84 67 69 66Z" fill="#EFF5F7" stroke-width="2.7"/>
+      <path d="M74 64C94 66 111 72 131 81L148 85C139 91 131 90 122 87L76 76Z" fill="#164678" stroke-width="2.5"/>
+      <ellipse cx="63" cy="65" rx="14" ry="11" fill="#164678" stroke-width="2"/>
+      <path d="M58 59Q63 56 69 60" stroke="#187F89" stroke-width="3"/>
+      <path d="M49 63 44 59" stroke-width="5"/>
+      <circle cx="41" cy="57" r="7.5" fill="#164678" stroke-width="2"/>
+      <path d="M34 54 7 39M40 49 33 34M45 49 50 32" stroke-width="2.6"/>
+    </g>
+  </defs>
+  <use id="female-1" xlink:href="#female-profile" x="15" y="18"/>
+  <use id="female-2" xlink:href="#female-profile" x="180" y="18"/>
+  <use id="female-3" xlink:href="#female-profile" x="345" y="18"/>
+  <use id="female-4" xlink:href="#female-profile" x="510" y="18"/>
+  <use id="female-5" xlink:href="#female-profile" x="97" y="224"/>
+  <use id="female-6" xlink:href="#female-profile" x="262" y="224"/>
+  <use id="female-7" xlink:href="#female-profile" x="427" y="224"/>
+</svg>

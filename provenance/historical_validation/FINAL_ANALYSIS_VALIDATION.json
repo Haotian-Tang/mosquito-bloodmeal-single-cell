@@ -1,0 +1,171 @@
+{
+  "status": "PASS",
+  "checks": 41,
+  "results": [
+    {
+      "check": "immune ranking IDs unique",
+      "passed": true
+    },
+    {
+      "check": "immune gate arithmetic",
+      "passed": true
+    },
+    {
+      "check": "passing IDs match full ranking",
+      "passed": true
+    },
+    {
+      "check": "passing count matches summary",
+      "passed": true
+    },
+    {
+      "check": "post-midterm protocol labelled",
+      "passed": true
+    },
+    {
+      "check": "no immune candidate significance columns",
+      "passed": true
+    },
+    {
+      "check": "LRIM16 500-UMI detection failure retained",
+      "passed": true
+    },
+    {
+      "check": "strict direction reversal result negative",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent mean AAEL000200 day2",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent detection AAEL000200 day2",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent mean AAEL000200 day7",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent detection AAEL000200 day7",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent mean AAEL008658 day2",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent detection AAEL008658 day2",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent mean AAEL008658 day7",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent detection AAEL008658 day7",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent mean AAEL017132 day2",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent detection AAEL017132 day2",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent mean AAEL017132 day7",
+      "passed": true
+    },
+    {
+      "check": "granulocyte independent detection AAEL017132 day7",
+      "passed": true
+    },
+    {
+      "check": "granulocyte depth qualification 500 day2",
+      "passed": true
+    },
+    {
+      "check": "granulocyte depth qualification 500 day7",
+      "passed": true
+    },
+    {
+      "check": "granulocyte depth qualification 1000 day2",
+      "passed": true
+    },
+    {
+      "check": "granulocyte depth qualification 1000 day7",
+      "passed": true
+    },
+    {
+      "check": "external frozen source data/external/elife-76132-supp3-v2.xlsx",
+      "passed": true
+    },
+    {
+      "check": "external frozen source data/external/elife-76132-supp4-v2.xlsx",
+      "passed": true
+    },
+    {
+      "check": "external frozen source data/external/elife-76132-supp5-v2.xlsx",
+      "passed": true
+    },
+    {
+      "check": "external frozen source data/external/elife-76132-supp6-v2.xlsx",
+      "passed": true
+    },
+    {
+      "check": "external frozen source data/external/elife-76132-supp9-v2.xlsx",
+      "passed": true
+    },
+    {
+      "check": "external endpoint 48h, no day7",
+      "passed": true
+    },
+    {
+      "check": "external independent TPM contrast AAEL012340",
+      "passed": true
+    },
+    {
+      "check": "external independent TPM contrast AAEL002360",
+      "passed": true
+    },
+    {
+      "check": "external independent TPM contrast AAEL004522",
+      "passed": true
+    },
+    {
+      "check": "external independent TPM contrast AAEL008658",
+      "passed": true
+    },
+    {
+      "check": "external contrasts explicitly contextual",
+      "passed": true
+    },
+    {
+      "check": "external anatomy ratio arithmetic",
+      "passed": true
+    },
+    {
+      "check": "figure pairs immune_candidates",
+      "passed": true
+    },
+    {
+      "check": "figure pairs external",
+      "passed": true
+    },
+    {
+      "check": "figure pairs final_figures",
+      "passed": true
+    },
+    {
+      "check": "final notebook executed cells",
+      "passed": true
+    },
+    {
+      "check": "final notebook has no captured errors",
+      "passed": true
+    }
+  ],
+  "meaning": "Independent final table/count arithmetic, source hashes and notebook checks. No biological time-effect validation."
+}

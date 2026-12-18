@@ -1,0 +1,4 @@
+# Minimal environment for reproduce.py --mode figures; Python 3.12
+numpy==2.5.3
+matplotlib==3.11.2
+Pillow==12.3.0

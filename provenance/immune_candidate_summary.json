@@ -1,0 +1,93 @@
+{
+  "source_immune_members": 603,
+  "members_in_count_matrix": 603,
+  "original_expression_detection_eligible": 151,
+  "original_eligible_and_effect_gate": 22,
+  "original_effect_eligible_with_informative_annotation": 17,
+  "passes_exploratory_screen": 9,
+  "passing_genes": [
+    "AAEL017132",
+    "AAEL000200",
+    "AAEL019650",
+    "AAEL002720",
+    "AAEL001420",
+    "AAEL007778",
+    "AAEL013063",
+    "AAEL001414",
+    "AAEL017536"
+  ],
+  "all_gene_robust_reversals_retained": 0,
+  "LRIM16_passes_screen": false,
+  "LRIM16_eligible_draw_fraction_500": 0.0,
+  "LRIM16_eligible_draw_fraction_1000": 1.0,
+  "granulocyte_all_cell_summary": {
+    "AAEL017132": {
+      "mean_CP10K_day2": 1.6539220572215705,
+      "mean_CP10K_day7": 0.5235877934197893,
+      "detected_fraction_day2": 0.3489813994685562,
+      "detected_fraction_day7": 0.15270164447924825
+    },
+    "AAEL000200": {
+      "mean_CP10K_day2": 1.6326916215641827,
+      "mean_CP10K_day7": 4.125023836153913,
+      "detected_fraction_day2": 0.3569530558015943,
+      "detected_fraction_day7": 0.6711041503523885
+    },
+    "AAEL008658": {
+      "mean_CP10K_day2": 8.247261060568706,
+      "mean_CP10K_day7": 9.580868141373642,
+      "detected_fraction_day2": 0.775022143489814,
+      "detected_fraction_day7": 0.8014878621769773
+    }
+  },
+  "granulocyte_depth_coverage": [
+    {
+      "target": 500,
+      "day": 2,
+      "n_qualified": 1129,
+      "n_all_granulocytes": 1129
+    },
+    {
+      "target": 500,
+      "day": 7,
+      "n_qualified": 2554,
+      "n_all_granulocytes": 2554
+    },
+    {
+      "target": 1000,
+      "day": 2,
+      "n_qualified": 1129,
+      "n_all_granulocytes": 1129
+    },
+    {
+      "target": 1000,
+      "day": 7,
+      "n_qualified": 2554,
+      "n_all_granulocytes": 2554
+    }
+  ],
+  "granulocyte_matched_subset_unchanged": true,
+  "interpretation": [
+    "Source immune-set genes do not show a uniform direction of expression change.",
+    "C-type lysozyme decreases and VLG-1 increases within the captured granulocyte reference type; the same marker panel is not granulocyte-specific.",
+    "LRIM16 has a stronger aggregate than fixed-mixture increase, but fails the prespecified inherited 500-UMI eligibility rule.",
+    "Passing these heuristic gates supports candidate prioritization under measured technical choices, not biological validation or FDR control.",
+    "Within-type changes may reflect cell states, capture, library effects, or endogenous-virus differences; no new granulocyte states or ambient-RNA correction are inferred."
+  ],
+  "figures": [
+    "immune_candidate_composition_and_depth.png",
+    "granulocyte_expression_and_detection.png",
+    "granulocyte_selected_genes_presentation.png",
+    "immune_candidate_reference_type_specificity.png"
+  ],
+  "inputs": {
+    "data/gene_sets.json": "cd7a98b812a8393e5a61408f2ada55baea3c4b978302512337b13adc022fcf52",
+    "data/gene_annotation.csv": "d89823b6fee4cb17848dc6f080027a4865d10a45c611f229ed37cf376c86b9e5",
+    "data/processed/fatbody_counts.h5ad": "3c170da8be59e9d4991c05b2047cc9bcd0166a9eba148c72bc5cdbaeb5743fc4",
+    "results/tables/fatbody_composition_state_decomposition.csv.gz": "d56a8d8ed47fda2bb64078d3c9b24aadb0b34bc06af3803855580705907c214c",
+    "results/tables/extension_exact_depth_draws.csv.gz": "3e55a87766abe6f9df39a11a13e7df3bc1e086528dbe0a4e61b7cceeccc553fb",
+    "results/tables/fatbody_all_temporal_effects.csv.gz": "6e187909af187dd97c10e6b95feae4f4ceb5989653abd9b03015b84306179722",
+    "results/tables/extension_summary.csv": "f86d1c390816dbb93a0a5b0ff420cd90c15890715e6f4480a0b43791586f27d3"
+  },
+  "reproduction": "python scripts/20_immune_candidates.py (from the self-contained final_project root)"
+}

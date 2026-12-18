@@ -1,0 +1,17 @@
+author_cell_type,n_day2,n_day7,n_total,display_group,display_color
+Epidermal_cell,286,1026,1312,Epidermal cells,#7A7A7A
+Fat_body_Yolk_cell_1,2058,2247,4305,Yolk cells,#9B9F17
+Fat_body_Yolk_cell_2,350,359,709,Yolk cells,#9B9F17
+Fat_body_Yolk_cell_3,61,39,100,Yolk cells,#9B9F17
+Fat_body_Yolk_cell_4,1,54,55,Yolk cells,#9B9F17
+Hemocyte_Granulocyte,1129,2554,3683,Granulocytes,#E17C34
+Hemocyte_Oenocytoid,77,153,230,Oenocytoids,#D62728
+Muscle_cell,392,643,1035,Muscle cells,#56B4E9
+Neuroendocrine_cell,103,401,504,Neuroendocrine cells,#8C564B
+Oenocyte,122,373,495,Oenocytes,#B279A2
+Oenocyte_like,0,39,39,Oenocytes,#B279A2
+Tracheoblast,814,808,1622,Tracheoblasts,#009E73
+Trophocyte_1,6350,1737,8087,Trophocytes,#4C78A8
+Trophocyte_2,1354,3161,4515,Trophocytes,#4C78A8
+Trophocyte_3,275,606,881,Trophocytes,#4C78A8
+Trophocyte_4,28,126,154,Trophocytes,#4C78A8

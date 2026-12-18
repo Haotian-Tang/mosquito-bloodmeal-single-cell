@@ -1,0 +1,389 @@
+{
+  "cells": 2554,
+  "profile_counts": {
+    "G1": 1464,
+    "G2": 1090
+  },
+  "primary_pair_results": [
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "LRIM16",
+      "cuticle_label": "CPLCA3",
+      "metric": "Pooled Day 7",
+      "exact1000_median": -0.12178545049395657,
+      "exact1000_min": -0.14678545566741444,
+      "exact1000_max": -0.12040042805645676,
+      "technical_draws": 5,
+      "original_coefficient": -0.1963521185386439,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "LRIM16",
+      "cuticle_label": "CPLCA3",
+      "metric": "Profile-adjusted ranks",
+      "exact1000_median": 0.016032404399978797,
+      "exact1000_min": -0.005007488967643024,
+      "exact1000_max": 0.026439345583146697,
+      "technical_draws": 5,
+      "original_coefficient": 0.031105169493624244,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "LRIM16",
+      "cuticle_label": "CPLCA3",
+      "metric": "Within G1",
+      "exact1000_median": 0.006268621145007166,
+      "exact1000_min": -0.018235695895434143,
+      "exact1000_max": 0.014529657237042911,
+      "technical_draws": 5,
+      "original_coefficient": 0.0032255328633150203,
+      "n_cells": 1464
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "LRIM16",
+      "cuticle_label": "CPLCA3",
+      "metric": "Within G2",
+      "exact1000_median": 0.015414918009614023,
+      "exact1000_min": -0.009925455115686913,
+      "exact1000_max": 0.0540017761773312,
+      "technical_draws": 5,
+      "original_coefficient": 0.057143914413308176,
+      "n_cells": 1090
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "LRIM16",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Pooled Day 7",
+      "exact1000_median": -0.14358303245460788,
+      "exact1000_min": -0.15898668532893176,
+      "exact1000_max": -0.12182075448753274,
+      "technical_draws": 5,
+      "original_coefficient": -0.19789432958000458,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "LRIM16",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Profile-adjusted ranks",
+      "exact1000_median": 0.014875041684771726,
+      "exact1000_min": 0.011211493439445368,
+      "exact1000_max": 0.03857397508220604,
+      "technical_draws": 5,
+      "original_coefficient": 0.02220967848662482,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "LRIM16",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Within G1",
+      "exact1000_median": -0.022354083349319664,
+      "exact1000_min": -0.042174296672085845,
+      "exact1000_max": 0.01899087701049342,
+      "technical_draws": 5,
+      "original_coefficient": -0.0308090360493622,
+      "n_cells": 1464
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "LRIM16",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Within G2",
+      "exact1000_median": 0.06146090988128734,
+      "exact1000_min": 0.03787409571268191,
+      "exact1000_max": 0.09460334975238247,
+      "technical_draws": 5,
+      "original_coefficient": 0.09167804267027267,
+      "n_cells": 1090
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "NimB2",
+      "cuticle_label": "CPLCA3",
+      "metric": "Pooled Day 7",
+      "exact1000_median": -0.2984554142400864,
+      "exact1000_min": -0.3151291241730238,
+      "exact1000_max": -0.2866777954736936,
+      "technical_draws": 5,
+      "original_coefficient": -0.3923083394068093,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "NimB2",
+      "cuticle_label": "CPLCA3",
+      "metric": "Profile-adjusted ranks",
+      "exact1000_median": -0.02085426315951003,
+      "exact1000_min": -0.03341137498207942,
+      "exact1000_max": -0.0103853813907278,
+      "technical_draws": 5,
+      "original_coefficient": -0.036538538468009946,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "NimB2",
+      "cuticle_label": "CPLCA3",
+      "metric": "Within G1",
+      "exact1000_median": -0.04891643470825588,
+      "exact1000_min": -0.0683268618858237,
+      "exact1000_max": -0.020867021565095265,
+      "technical_draws": 5,
+      "original_coefficient": -0.06228112255901809,
+      "n_cells": 1464
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "NimB2",
+      "cuticle_label": "CPLCA3",
+      "metric": "Within G2",
+      "exact1000_median": -0.032229800470207334,
+      "exact1000_min": -0.035861228289924565,
+      "exact1000_max": -0.0006709865770104239,
+      "technical_draws": 5,
+      "original_coefficient": -0.03296481469743021,
+      "n_cells": 1090
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "NimB2",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Pooled Day 7",
+      "exact1000_median": -0.3329738250037784,
+      "exact1000_min": -0.35028861564600455,
+      "exact1000_max": -0.3212483474552303,
+      "technical_draws": 5,
+      "original_coefficient": -0.3960037860980871,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "NimB2",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Profile-adjusted ranks",
+      "exact1000_median": -0.03424327243773021,
+      "exact1000_min": -0.040283613906219706,
+      "exact1000_max": -0.012966457709845227,
+      "technical_draws": 5,
+      "original_coefficient": -0.05272407052373968,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "NimB2",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Within G1",
+      "exact1000_median": -0.06563412283424654,
+      "exact1000_min": -0.08178479341307814,
+      "exact1000_max": -0.03357358661731194,
+      "technical_draws": 5,
+      "original_coefficient": -0.08833006719621442,
+      "n_cells": 1464
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "NimB2",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Within G2",
+      "exact1000_median": -0.004062718420479399,
+      "exact1000_min": -0.019449714488716977,
+      "exact1000_max": 0.0035753930033179202,
+      "technical_draws": 5,
+      "original_coefficient": -0.0021173916545799043,
+      "n_cells": 1090
+    }
+  ],
+  "additional_depth_adjustment": [
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "LRIM16",
+      "cuticle_label": "CPLCA3",
+      "metric": "Profile + original-depth adjusted ranks",
+      "exact1000_median": 0.008489893695723264,
+      "exact1000_min": -0.011780249655542372,
+      "exact1000_max": 0.02098816436419614,
+      "technical_draws": 5,
+      "original_coefficient": 0.006958700651645516,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "LRIM16",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Profile + original-depth adjusted ranks",
+      "exact1000_median": 0.008416576373895607,
+      "exact1000_min": 0.006112315334445668,
+      "exact1000_max": 0.03246718831990032,
+      "technical_draws": 5,
+      "original_coefficient": 0.004215921682283789,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "NimB2",
+      "cuticle_label": "CPLCA3",
+      "metric": "Profile + original-depth adjusted ranks",
+      "exact1000_median": -0.023252818628220026,
+      "exact1000_min": -0.03581754380250756,
+      "exact1000_max": -0.012526448377444615,
+      "technical_draws": 5,
+      "original_coefficient": -0.04427332818327868,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "NimB2",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Profile + original-depth adjusted ranks",
+      "exact1000_median": -0.035490707862922515,
+      "exact1000_min": -0.04279446593515958,
+      "exact1000_max": -0.014798774329952783,
+      "technical_draws": 5,
+      "original_coefficient": -0.05850177129008968,
+      "n_cells": 2554
+    }
+  ],
+  "feature_exclusion": {
+    "status": "complete",
+    "genes_excluded": [
+      "AAEL019650",
+      "AAEL008658",
+      "AAEL015163",
+      "AAEL001704"
+    ],
+    "genes_that_were_original_HVGs": [
+      "AAEL019650",
+      "AAEL008658",
+      "AAEL015163",
+      "AAEL001704"
+    ],
+    "HVG_count_after_exclusion": 1491,
+    "all_cell_ARI_to_original": 0.8503133791491119,
+    "Day7_ARI_to_original": 0.7173063363685547,
+    "all_cell_cluster_counts": {
+      "1": 1647,
+      "0": 1129,
+      "2": 907
+    },
+    "Day7_cluster_counts": {
+      "1": 1647,
+      "2": 907
+    },
+    "day_by_cluster": {
+      "2": {
+        "0": 1129,
+        "1": 0,
+        "2": 0
+      },
+      "7": {
+        "0": 0,
+        "1": 1647,
+        "2": 907
+      }
+    },
+    "labels_inferred_from_same_data": true,
+    "interpretation": "Direct tested-gene feature exclusion, not independent biological validation"
+  },
+  "feature_exclusion_coefficients": [
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "LRIM16",
+      "cuticle_label": "CPLCA3",
+      "metric": "Leave-pair-gene-out profile-adjusted ranks",
+      "exact1000_median": -0.049702199658364615,
+      "exact1000_min": -0.06023917223322882,
+      "exact1000_max": -0.04160147723028969,
+      "technical_draws": 5,
+      "original_coefficient": -0.09509112210849556,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL008658",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "LRIM16",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Leave-pair-gene-out profile-adjusted ranks",
+      "exact1000_median": -0.05121511137090569,
+      "exact1000_min": -0.07130050332352512,
+      "exact1000_max": -0.03952851555872414,
+      "technical_draws": 5,
+      "original_coefficient": -0.09651292469679021,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL001704",
+      "immune_label": "NimB2",
+      "cuticle_label": "CPLCA3",
+      "metric": "Leave-pair-gene-out profile-adjusted ranks",
+      "exact1000_median": -0.10496276270090636,
+      "exact1000_min": -0.1284718338306705,
+      "exact1000_max": -0.09509877453838322,
+      "technical_draws": 5,
+      "original_coefficient": -0.1851455747929046,
+      "n_cells": 2554
+    },
+    {
+      "immune_gene": "AAEL019650",
+      "cuticle_gene": "AAEL015163",
+      "immune_label": "NimB2",
+      "cuticle_label": "Cuticle AAEL015163",
+      "metric": "Leave-pair-gene-out profile-adjusted ranks",
+      "exact1000_median": -0.12799734608158087,
+      "exact1000_min": -0.16203821783503858,
+      "exact1000_max": -0.12115877782466679,
+      "technical_draws": 5,
+      "original_coefficient": -0.188630207483882,
+      "n_cells": 2554
+    }
+  ],
+  "interpretation": [
+    "All four pooled Day-7 coefficients are negative; within-profile coefficients and profile-adjusted rank coefficients are much closer to zero.",
+    "This is consistent with between-profile mixing contributing to the pooled pattern, not proof of a cell-intrinsic regulatory tradeoff.",
+    "No percentage of correlation explained is calculated. Conditional correlations do not add to a pooled Spearman coefficient.",
+    "The expression profiles and Gra-Cut-like pattern were already described in the source study; the contribution here is association sensitivity, not profile discovery.",
+    "Leaving the four tested genes out of graph features still attenuates the pooled negative associations, but conditional coefficients are more negative than with the original labels. The attenuation magnitude depends on the data-derived partition; associations cannot generally be described as vanishing."
+  ],
+  "limitations": [
+    "Ranks contain many ties from zero counts.",
+    "CP10K fractions share a denominator and can create compositional dependence.",
+    "Profile labels are inferred from the same expression data; conditioning can remove genuine between-profile biology and is circular as regulatory validation.",
+    "Leaving four genes out reduces direct feature reuse but does not make the profile labels independent, because other genes remain correlated.",
+    "A weaker conditional coefficient is not a percent of correlation explained, causal mediation, or evidence of no regulation.",
+    "The source of RNA can include biological expression, ambient RNA, co-isolation, or unresolved cell identity."
+  ],
+  "pvalues": false,
+  "biological_validation": false,
+  "figure": "results/revision/granulocyte_gene_association_scatter_summary.png",
+  "supporting_figure": "results/revision/granulocyte_gene_association_comparison.png",
+  "chart_table": "results/revision/granulocyte_gene_association_wide.csv",
+  "input_hashes": {
+    "results/revision/granulocyte_exploratory_states.h5ad": "df9bf5857e97b67b15595ce9aca9a1a69354eb43e0f3857094616a8890e67cde"
+  }
+}

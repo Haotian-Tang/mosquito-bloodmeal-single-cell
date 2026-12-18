@@ -1,0 +1,131 @@
+{
+  "presentation_date": "2026-12-08",
+  "main_content_slides": 9,
+  "visible_slides": 11,
+  "hidden_backup_slides": 4,
+  "talk_limit_seconds": 360,
+  "allocated_seconds": 342,
+  "qa_seconds": 240,
+  "slides": [
+    {
+      "slide": 1,
+      "title": "Interpreting immune RNA after a mosquito bloodmeal",
+      "seconds": 12,
+      "backup": false,
+      "english": "I asked why an immune-associated RNA signal changes after a mosquito bloodmeal. Does the sample contain a different mix of cells, or do similar cells express more RNA?",
+      "chinese": "主线：吸血后两个时间点的免疫相关 RNA 差异，来自捕获细胞构成，还是同类细胞内部的相对表达变化？本项目是公开数据再分析。"
+    },
+    {
+      "slide": 2,
+      "title": "Experimental design",
+      "seconds": 45,
+      "backup": false,
+      "english": "The source study fed female mosquitoes a rabbit red-cell meal through an artificial membrane. At days two and seven, seven females supplied paired midgut and fat-body preparations, pooled separately. This produced four libraries and forty-two thousand retained cells. The midgut digests blood and supports local defense. The fat body handles nutrients and systemic defense. I focus on its immune-cell mixture. Both days follow feeding, and there is just one pool per tissue and day.",
+      "chinese": "人工膜饲喂兔红细胞配制血餐。每个时间点示意图画出恰好7只雌蚊，每只提供配对中肠与腹部脂肪体，按组织分别混池。饲喂器上的蚊子只说明喂食过程，不是额外计入采样的个体。四个独立文库统一进入相同scRNA流程；右侧括号不表示将四个池混到一起。图中4个数字都是完整图谱QC后细胞数：中肠D2/D7为7512/6935，脂肪体13400/14326，共42173。第4页UMAP使用全部脂肪体细胞，右侧比例和后续分解仍使用11类共同细胞。D2为消化接近完成、卵黄生成下降阶段，D7为较晚组织稳态阶段；没有未吸血对照，也没有产卵条件。腹部脂肪体制备含附着组织。"
+    },
+    {
+      "slide": 3,
+      "title": "Research question",
+      "seconds": 30,
+      "backup": false,
+      "english": "Do changes between days two and seven reflect different captured cell proportions, or different expression within types? I compare immune-associated fat-body examples with a digestive midgut example. Expression is relative: I normalize every cell to ten thousand captured molecules, called CP10K.",
+      "chinese": "这页直接解释more mRNA or more cells。左边：表达该基因的类型比例增加，即使每个细胞不变，总体均值也会上升。右边：构成不变，同类细胞内部相对表达上升。固定细胞构成后的比较用两天比例的平均值作共同权重。CP10K是每细胞宿主UMI总数缩放到1万，避免把更深测序当更高相对表达。这不是绝对mRNA测量。图中细胞和RNA点是解释性示意，不是实际计数。"
+    },
+    {
+      "slide": 4,
+      "title": "Captured cell composition",
+      "seconds": 35,
+      "backup": false,
+      "english": "The left region is almost entirely day seven; the right region is day two. Cell names identify the authors' reference classes, with granulocytes highlighted. Each day used a separate pooled library, so time and library effects cannot be separated. The fraction bar still compares eleven shared types and shows eight point five versus eighteen point four percent.",
+      "chinese": "已逐细胞核对时间：在UMAP1最大中间空隙3.0021到6.3394的中点4.6707划分，左侧为14326个Day7细胞加1个Day2的Oenocyte（99.993%为D7），右侧13399个细胞均为D2。所以标签保持左Day7、右Day2，不翻转坐标，也不声称左侧绝对无例外。全部27726细胞原样保留。细胞类别名直接标在代表性区域旁，同一类可有多个分散区域；这是9个展示类别对16个作者标签的可视合并，不是新聚类。粒细胞两个主要区域加粗标注并突出显示。日期与文库完全重合，不能把左右分离当作时间因果、分化轨迹或细胞移动。右侧比例仍是11类共同范围1129/13233和2554/13915，NimB2/VLG1分解不变。"
+    },
+    {
+      "slide": 5,
+      "title": "Expression within cell types",
+      "seconds": 40,
+      "backup": false,
+      "english": "NimB2 is a marker used to identify hemocytes, the insect immune blood cells. VLG-one is a Vago-like gene linked to stress and virus interactions. Its mechanism is unresolved, so I do not call it an antiviral activator. Here, NimB2 is concentrated in granulocytes. VLG-one rises in granulocytes and in nutrient-associated trophocytes. I show three types, while the calculation retains eleven.",
+      "chinese": "这张补上实际表达的中间证据。NimB2在粒细胞26.45到36.86，TP1为0.19到0.85，TP2为0.23到0.44；VLG1相应为1.63到4.13、2.00到5.15、3.66到12.31。均值包括未检出细胞的零值，使用线性CP10K，不是log后均值。这里只展示免疫粒细胞和两个主要营养型细胞参考群，计算保留全部11类，完整数据在results/evidence_v5/all_11_type_accounting.csv。左右基因轴范围不同，不能通过横向条长直接比较两个基因的绝对大小。"
+    },
+    {
+      "slide": 6,
+      "title": "Actual versus same-mixture means",
+      "seconds": 50,
+      "backup": false,
+      "english": "This page uses NimB2 alone to show the calculation. Each cell type receives its average proportion across the two days. The actual mean rises from two point four eight to seven point three five. With the same mix, it rises from three point eight zero to five point five eight. The remaining one point seven eight is the within-type term. Subtracting it from the actual increase gives the three point zero nine mixture term. We reweight averages, not measured RNA counts.",
+      "chinese": "这一页直接说明1.78从哪里来。每类共同权重pbar=(p2+p7)/2，粒细胞为13.443%，其他十类也各用自己的平均比例，并非每类1/11。NimB2实际均值2.478852到7.345383；固定构成均值3.800940到5.579175，差1.778235。D2粒细胞权重从8.53%提高到13.44%，因此基线均值上移；D7从18.35%降到13.44%，因此终点均值下移。VLG1固定构成差3.773187。两组柱分别比较实际构成与共同构成下的D2/D7，不是连续轨迹。"
+    },
+    {
+      "slide": 7,
+      "title": "Sources of RNA change",
+      "seconds": 40,
+      "backup": false,
+      "english": "The remaining same-mix increase is the within-type term, shown in teal. Subtract it from the actual increase to obtain the mixture term, shown in orange. For NimB2, four point eight seven minus one point seven eight gives three point zero nine. For VLG-one, the net mixture term is zero point six one, while three point seven seven remains within types. Matching molecule depth preserves this distinction. These are descriptive accounting terms, not causal effects.",
+      "chinese": "本页是主结果：比较两个总体增加相近的免疫相关基因。NimB2总变化约+4.87=构成项+3.09与类型内项+1.78；VLG1约+4.38=+0.61与+3.77。单位均为线性平均每细胞CP10K。这个对称中点算术恒等式不提供因果解释或显著性。NimB2不独属于粒细胞，不能把构成项全部归给粒细胞增加。类型内项也可能包含未拆分状态及文库差异。全部27148个细胞均符合500和1000UMI匹配条件，每深度5次抽样，两基因均保持正方向及C/W大小关系。"
+    },
+    {
+      "slide": 8,
+      "title": "Digestive comparator: Lipase 1",
+      "seconds": 40,
+      "backup": false,
+      "english": "The same question also matters for digestion. Lipase one encodes a lipid-breakdown enzyme. Its midgut RNA mean falls from eleven point three eight to about zero point zero one. Fixing the cell mix leaves almost the same decline. Of the eleven point three seven unit decrease, eleven point one four belongs to the within-type term. This is consistent with the later post-digestion stage. We measured RNA, not enzyme activity.",
+      "chinese": "这页补上消化例子。Lipase1 AAEL012340的来源注释是lipase1 precursor，参与脂质分解。共同中肠范围为6类、D2为6876细胞、D7为6497。观察均值11.381952到0.011433，固定构成11.155154到0.011758；总差−11.370519=构成−0.227124+类型内−11.143396。不是脂肪体的数据或11类分母。该方向在所有500/1000UMI抽样保留，但中肠深度筛选改变D2子集，且微小构成项可变号，不能沿用脂肪体同一27148细胞的说法。RNA下降不等于已直接测到酶活性下降，亦不证明时间因果。"
+    },
+    {
+      "slide": 9,
+      "title": "Conclusion",
+      "seconds": 45,
+      "backup": false,
+      "english": "The observed post-bloodmeal RNA changes have different components. NimB2 has a larger cell-mixture term, whereas most of the VLG-one increase remains within cell types. In the midgut, the digestive Lipase-one decline also remains mainly within types. Our added analysis quantifies these distinctions beyond recovering the atlas. Independent pools, direct cell counts and functional measurements are needed before inferring reproducible immune or digestive activity changes.",
+      "chinese": "结论覆盖已展示的脂肪体与中肠例子：NimB2较大的构成项、VLG1较大的类型内上升、Lipase1主要保留的类型内下降。对VLG1只陈述数据和已知应激/病毒相关背景，不据此称免疫增强。Lipase1 RNA变化不等于已测酶活性。新增工作是量化不同来源，而非首次发现新细胞亚群。"
+    },
+    {
+      "slide": 10,
+      "title": "References",
+      "seconds": 2,
+      "backup": false,
+      "english": "These are the study, data and analysis-method references.",
+      "chinese": "文献页只短暂停留，不逐条朗读。"
+    },
+    {
+      "slide": 11,
+      "title": "Thank you",
+      "seconds": 3,
+      "backup": false,
+      "english": "Thank you. I am happy to take questions.",
+      "chinese": "停留此页，进入4分钟Q&A。后面四页隐藏备份。"
+    },
+    {
+      "slide": 12,
+      "title": "Matched molecule depth",
+      "seconds": 0,
+      "backup": true,
+      "english": "All cells in the common compartment qualify at 500 and 1,000 UMIs. Each depth uses five exact molecule subsamples and the same midpoint cell-type weights. Both genes retain positive observed and fixed-mixture contrasts. NimB2 retains the larger mixture term and VLG-1 the larger within-type term in every draw.",
+      "chinese": "UMI可近似理解为被检测到的RNA分子标记。抽稀仅重新抽原有细胞中的分子，不是重新取蚊子。两图纵轴是带+1的log2比例，不应把它当成未经正则化的倍数。"
+    },
+    {
+      "slide": 13,
+      "title": "Biological replication and p values",
+      "seconds": 0,
+      "backup": true,
+      "english": "For fat body there is one pooled library at each day. Cells and molecule draws are not independent mosquito pools. Standard replicated time-effect DESeq2 analysis is therefore not supported. A cell-level p value would address a different and narrower question, and cannot establish a reproducible time effect.",
+      "chinese": "缺少独立生物学重复，不是缺少伪重复。Pseudobulk按独立样本汇总已有细胞，不创造新样本。MA图可展示效应，volcano的显著性轴需要有效检验，不能把500/1000UMI抽样当生物重复。"
+    },
+    {
+      "slide": 14,
+      "title": "MA expression landscape",
+      "seconds": 0,
+      "backup": true,
+      "english": "This is supporting whole-transcriptome context within granulocytes. It uses summed-count CPM, unlike the mean per-cell CP10K decomposition in the main talk. The highlighted 229 day-two and 247 day-seven candidates are not significant DEGs.",
+      "chinese": "CPM将同类细胞原始counts先汇总再按总counts缩放到百万；主讲分解使用每细胞CP10K再取均值，不能混用两种单位。MA横轴为两天CPM的算术平均值，用log刻度显示；纵轴为log2[(D7CPM+1)/(D2CPM+1)]。"
+    },
+    {
+      "slide": 15,
+      "title": "Exact accounting and normalization",
+      "seconds": 0,
+      "backup": true,
+      "english": "This is an exact symmetric accounting identity on linear relative-expression means. It is not a causal mediation model or an estimate of biological variance. Within-type change can include unmeasured substate mixtures. The reference proportions are the mean of day-two and day-seven proportions.",
+      "chinese": "CP10K_gi=10000×count_gi/该细胞全部宿主基因UMI。每类型μ取线性CP10K均值；共同类型比例在共同区间内重新归一。ΣC+ΣW等于观察到的均值差。该算式不提供p值、不证明调控方向，也不表示绝对RNA分子数。"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "gene_id": "AAEL012340",
+  "label": "Lipase 1",
+  "function": "Lipid breakdown",
+  "tissue": "Midgut",
+  "observed_day2": 11.381952172281368,
+  "observed_day7": 0.0114327981720289,
+  "fixed_day2": 11.15515369687202,
+  "fixed_day7": 0.0117581471706348,
+  "observed_change": -11.37051937410934,
+  "mixture": -0.2271238244079529,
+  "within": -11.143395549701385,
+  "units": "Linear mean per-cell host CP10K",
+  "common_types": 6,
+  "day2_cells": 6876,
+  "day7_cells": 6497,
+  "reference_types": [
+    "Enterocyte",
+    "Enterocyte_like_1",
+    "Enterocyte_like_2",
+    "Enteroendocrine_cell_Orco",
+    "Intestinal_stem_cell_enteroblast",
+    "Visceral_muscle_cell_1"
+  ],
+  "depth_draws": 10,
+  "within_decline_preserved_in_all_depth_draws": true,
+  "depth_caveat": "Midgut molecule-depth qualification changes the day-2 cell subset. The small mixture term changes sign at 1000 UMIs; do not claim identical component values.",
+  "coverage": [
+    {
+      "scope": "original common compartment",
+      "target": 0,
+      "day": 2,
+      "included_cells": 6876
+    },
+    {
+      "scope": "original common compartment",
+      "target": 0,
+      "day": 7,
+      "included_cells": 6497
+    },
+    {
+      "scope": "depth-qualified common compartment",
+      "target": 500,
+      "day": 2,
+      "included_cells": 6699
+    },
+    {
+      "scope": "depth-qualified common compartment",
+      "target": 500,
+      "day": 7,
+      "included_cells": 6497
+    },
+    {
+      "scope": "depth-qualified common compartment",
+      "target": 1000,
+      "day": 2,
+      "included_cells": 1664
+    },
+    {
+      "scope": "depth-qualified common compartment",
+      "target": 1000,
+      "day": 7,
+      "included_cells": 6497
+    }
+  ],
+  "functions": {
+    "NimB2": "Mosquito hemocyte marker",
+    "VLG1": "Vago-like gene linked to stress and virus interactions",
+    "Lipase1": "Enzyme involved in lipid breakdown"
+  },
+  "functional_sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366660/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12302559/"
+  ],
+  "limitations": [
+    "Relative RNA, not enzyme activity",
+    "Descriptive contrast between two pooled libraries",
+    "VLG-1 is not an established antiviral activator"
+  ],
+  "source_sha256": {
+    "results/tables/midgut_prior_gene_decomposition.csv": "b93cde98467082f7df3efd454df12873fc8f551ae9e8ca4c679834085bda075a",
+    "results/tables/extension_cell_type_contributions.csv.gz": "a433f2f696101938e884e6f48e25db5e8dad5a04dd408b4fade0e09817b48ba1"
+  }
+}

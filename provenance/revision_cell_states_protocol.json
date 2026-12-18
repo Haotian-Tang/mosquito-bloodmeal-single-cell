@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "scope": "Only inherited Hemocyte_Granulocyte cells from both original fat-body libraries",
+  "purpose": "Describe expression heterogeneity within a shared reference type and audit its association with day/library and depth",
+  "normalization": "Per-cell host counts to 10000, log1p for clustering; no scaling, regression or day integration",
+  "embedding": {
+    "HVG": 1500,
+    "HVG_method": "Seurat dispersion",
+    "exclude_mitochondrial_HVG": true,
+    "PCs": 20,
+    "neighbors": 15,
+    "UMAP_min_dist": 0.4,
+    "seed": 42
+  },
+  "Leiden": {
+    "resolution": 0.4,
+    "seed": 42,
+    "implementation": "igraph",
+    "iterations": 2
+  },
+  "stability": "Same original graph at resolutions 0.3 and 0.5, and original resolution at seed17; report ARI to primary labels",
+  "marker_units": "Linear mean per-cell CP10K, detection fractions, and +1-pseudocount log2 state-versus-other captured granulocyte ratios",
+  "marker_eligibility": "State detection >=20%, state minus other detection >=10 percentage points, mean CP10K >=0.5, ratio >=0.5, informative source annotation; mitochondrial genes excluded",
+  "within_day_check": "Compare each state with other captured granulocytes separately within each library only when both groups have >=30 cells; no p-values",
+  "marker_panel": "Two eligible annotated markers per state, preferring positive directions in both assessable days when available; rank effect then detection difference then ID. Append previous immune panel and published NimB2/SPARC reference markers, keeping all reasons in CSV.",
+  "depth_check": {
+    "target": 1000,
+    "seeds": [
+      17,
+      29,
+      43,
+      71,
+      101
+    ],
+    "sampling": "Exact multivariate hypergeometric within each eligible cell",
+    "profile_labels": "Fixed original states for all five draws",
+    "clustering_check": "First draw only: original fixed HVG panel, re-fit 20PC/15-neighbor graph and Leiden0.4, no UMAP; report ARI"
+  },
+  "associations": "Descriptive NMI and Cramer V for state/day, variance fraction of log UMI between states and PC/depth Pearson correlations; no population tests",
+  "inference": {
+    "pvalues": false,
+    "FDR": false,
+    "biological_confidence_intervals": false,
+    "validated_cell_types": false,
+    "trajectory": false,
+    "independent_replicates": false
+  },
+  "annotation_source": "Frozen data/gene_annotation.csv extracted from the source article supplemental tables",
+  "limitations": [
+    "Day and library are confounded.",
+    "Clustering stability does not establish biological states.",
+    "Marker ranking on the same clustered data is descriptive and circular as validation.",
+    "Fixed-state depth checks do not prove cell identities or remove day/library effects."
+  ]
+}
